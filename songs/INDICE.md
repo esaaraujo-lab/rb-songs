@@ -1,6 +1,6 @@
 # Índice RBS por estilo — rb-songs
 
-6736 músicas. `Elton Matic` primeiro e intacta; estilo explícito (USRI/nome) vence a pasta; BPM é só apoio; resíduo no fim, sem chute. Links relativos a `songs/`.
+6737 músicas. `Elton Matic` primeiro e intacta; estilo explícito (USRI/nome) vence a pasta; BPM é só apoio; resíduo no fim, sem chute. Links relativos a `songs/`.
 
 INFO (20/12/2026): título da Song no USRI = nome do arquivo em todas as RB40 (campo de 40 caracteres; nome completo no texto quando passa disso), links/website/ftp removidos, autor/direitos preservados no texto. 908 MIDI/Reason sem USRI ficam só pelo nome do arquivo.
 
@@ -12,7 +12,7 @@ Remasterização da biblioteca (20/12/2026): 5.509 faixas com preset do estilo c
 
 ```
 songs/
-├── Elton Matic/ (119) ── BlackTie/ (16) · Terracota/ (2)
+├── Elton Matic/ (120) ── BlackTie/ (16) · Terracota/ (3)
 ├── Trance/ (2205)
 ├── Hard Techno Schranz/ (1548)
 ├── Drum & Bass/ (669)
@@ -85,6 +85,7 @@ songs/
 - [Black Tie - WhenIRock.rbs](Elton%20Matic/Black%20Tie%20-%20WhenIRock.rbs) — 145 BPM
 - [Bumbo.rbs](Elton%20Matic/Bumbo.rbs) — 176 BPM
 - [Cancan.rbs](Elton%20Matic/Cancan.rbs) — 160 BPM
+- [Eb@ss (Circuito Fechado Remix).rbs](Elton%20Matic/Terracota/Eb%40ss%20%28Circuito%20Fechado%20Remix%29.rbs) — 174 BPM · origem: Elton Matic · pasta
 - [Eb@ss Rmx.rbs](Elton%20Matic/Eb%40ss%20Rmx.rbs) — 180 BPM
 - [Eb@ss.rbs](Elton%20Matic/Eb%40ss.rbs) — 180 BPM
 - [Elton Matic aka Black Tie - Atomic Cannon (DJ Mix).rbs](Elton%20Matic/BlackTie/Elton%20Matic%20aka%20Black%20Tie%20-%20Atomic%20Cannon%20%28DJ%20Mix%29.rbs) — 158 BPM · origem: Elton Matic · pasta
