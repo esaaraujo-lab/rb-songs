@@ -2,6 +2,8 @@
 
 6736 músicas. `Elton Matic` primeiro e intacta; estilo explícito (USRI/nome) vence a pasta; BPM é só apoio; resíduo no fim, sem chute. Links relativos a `songs/`.
 
+INFO (20/12/2026): título da Song no USRI = nome do arquivo em todas as RB40 (campo de 40 caracteres; nome completo no texto quando passa disso), links/website/ftp removidos, autor/direitos preservados no texto. 908 MIDI/Reason sem USRI ficam só pelo nome do arquivo.
+
 Backup dos originais (antes da 2ª reclassificação e da remasterização da biblioteca, 20/12/2026): branch e tag `backup/pre-reclassificacao-remasterizacao-20261220` no commit `fd62381` — todas as RBS recuperáveis byte a byte.
 
 Árvore de pastas (todas as músicas dentro de pasta de estilo, nenhuma solta, nenhuma vazia):
