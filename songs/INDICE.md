@@ -1,6 +1,7 @@
 # Índice RBS por estilo — rb-songs
 
-6709 músicas. `Elton Matic` primeiro e intacta; estilo explícito (USRI/nome) vence a pasta; BPM é só apoio; resíduo no fim, sem chute. Links relativos a `songs/`.
+6735 músicas. `Elton Matic` primeiro e intacta; estilo explícito (USRI/nome) vence a pasta; BPM é só apoio; resíduo no fim, sem chute. Links relativos a `songs/`.
+
 
 
 
@@ -58,6 +59,30 @@
 - [Cancan.rbs](Elton%20Matic/Cancan.rbs) — 160 BPM
 - [Eb@ss Rmx.rbs](Elton%20Matic/Eb%40ss%20Rmx.rbs) — 180 BPM
 - [Eb@ss.rbs](Elton%20Matic/Eb%40ss.rbs) — 180 BPM
+- [Elton Matic aka Black Tie - Atomic Cannon (DJ Mix).rbs](Elton%20Matic/BlackTie/Elton%20Matic%20aka%20Black%20Tie%20-%20Atomic%20Cannon%20%28DJ%20Mix%29.rbs) — 158 BPM · origem: Elton Matic · pasta
+- [Elton Matic aka Black Tie - Atomic Cannon (DJ Mix).rbs](Elton%20Matic/Elton%20Matic%20aka%20Black%20Tie%20-%20Atomic%20Cannon%20%28DJ%20Mix%29.rbs) — 158 BPM · origem: Elton Matic · pasta
+- [Elton Matic aka Black Tie - Atomic Cannon (Normal Mix).rbs](Elton%20Matic/BlackTie/Elton%20Matic%20aka%20Black%20Tie%20-%20Atomic%20Cannon%20%28Normal%20Mix%29.rbs) — 158 BPM · origem: Elton Matic · pasta
+- [Elton Matic aka Black Tie - Black Tie (707 FX Mix).rbs](Elton%20Matic/BlackTie/Elton%20Matic%20aka%20Black%20Tie%20-%20Black%20Tie%20%28707%20FX%20Mix%29.rbs) — 155 BPM · origem: Elton Matic · pasta
+- [Elton Matic aka Black Tie - Black Tie (707 FX Mix).rbs](Elton%20Matic/Elton%20Matic%20aka%20Black%20Tie%20-%20Black%20Tie%20%28707%20FX%20Mix%29.rbs) — 155 BPM · origem: Elton Matic · pasta
+- [Elton Matic aka Black Tie - Black Tie (DJ Mix 150).rbs](Elton%20Matic/BlackTie/Elton%20Matic%20aka%20Black%20Tie%20-%20Black%20Tie%20%28DJ%20Mix%20150%29.rbs) — 150 BPM · origem: Elton Matic · pasta
+- [Elton Matic aka Black Tie - Black Tie (DJ Mix A3).rbs](Elton%20Matic/BlackTie/Elton%20Matic%20aka%20Black%20Tie%20-%20Black%20Tie%20%28DJ%20Mix%20A3%29.rbs) — 150 BPM · origem: Elton Matic · pasta
+- [Elton Matic aka Black Tie - Black Tie (DJ Mix Basslines 303).rbs](Elton%20Matic/BlackTie/Elton%20Matic%20aka%20Black%20Tie%20-%20Black%20Tie%20%28DJ%20Mix%20Basslines%20303%29.rbs) — 155 BPM · origem: Elton Matic · pasta
+- [Elton Matic aka Black Tie - Black Tie (DJ Mix Blips).rbs](Elton%20Matic/BlackTie/Elton%20Matic%20aka%20Black%20Tie%20-%20Black%20Tie%20%28DJ%20Mix%20Blips%29.rbs) — 150 BPM · origem: Elton Matic · pasta
+- [Elton Matic aka Black Tie - Black Tie (DJ Mix PETDuo 155).rbs](Elton%20Matic/BlackTie/Elton%20Matic%20aka%20Black%20Tie%20-%20Black%20Tie%20%28DJ%20Mix%20PETDuo%20155%29.rbs) — 155 BPM · origem: Elton Matic · pasta
+- [Elton Matic aka Black Tie - Black Tie (DJ Mix) (FX Dedicado).rbs](Elton%20Matic/BlackTie/Elton%20Matic%20aka%20Black%20Tie%20-%20Black%20Tie%20%28DJ%20Mix%29%20%28FX%20Dedicado%29.rbs) — 155 BPM · origem: Elton Matic · pasta
+- [Elton Matic aka Black Tie - Black Tie (DJ Mix) (FX Dedicado).rbs](Elton%20Matic/Elton%20Matic%20aka%20Black%20Tie%20-%20Black%20Tie%20%28DJ%20Mix%29%20%28FX%20Dedicado%29.rbs) — 155 BPM · origem: Elton Matic · pasta
+- [Elton Matic aka Black Tie - Black Tie (DJ Mix) Ragga (FX Dedicado).rbs](Elton%20Matic/BlackTie/Elton%20Matic%20aka%20Black%20Tie%20-%20Black%20Tie%20%28DJ%20Mix%29%20Ragga%20%28FX%20Dedicado%29.rbs) — 155 BPM · origem: Elton Matic · pasta
+- [Elton Matic aka Black Tie - Black Tie (DJ Mix) Ragga (FX Dedicado).rbs](Elton%20Matic/Elton%20Matic%20aka%20Black%20Tie%20-%20Black%20Tie%20%28DJ%20Mix%29%20Ragga%20%28FX%20Dedicado%29.rbs) — 155 BPM · origem: Elton Matic · pasta
+- [Elton Matic aka Black Tie - Black Tie (DJ Mix).rbs](Elton%20Matic/Elton%20Matic%20aka%20Black%20Tie%20-%20Black%20Tie%20%28DJ%20Mix%29.rbs) — 155 BPM · origem: Elton Matic · pasta
+- [Elton Matic aka Black Tie - Black Tie (Normal Mix).rbs](Elton%20Matic/BlackTie/Elton%20Matic%20aka%20Black%20Tie%20-%20Black%20Tie%20%28Normal%20Mix%29.rbs) — 150 BPM · origem: Elton Matic · pasta
+- [Elton Matic aka Black Tie - Black Tie.rbs](Elton%20Matic/Elton%20Matic%20aka%20Black%20Tie%20-%20Black%20Tie.rbs) — 150 BPM · origem: Elton Matic · pasta
+- [Elton Matic aka Black Tie - Leave My Body (303 Adaptation).rbs](Elton%20Matic/BlackTie/Elton%20Matic%20aka%20Black%20Tie%20-%20Leave%20My%20Body%20%28303%20Adaptation%29.rbs) — 127 BPM · origem: Elton Matic · pasta
+- [Elton Matic aka Black Tie - Leave My Body (Hard Techno).rbs](Elton%20Matic/BlackTie/Elton%20Matic%20aka%20Black%20Tie%20-%20Leave%20My%20Body%20%28Hard%20Techno%29.rbs) — 155 BPM · origem: Elton Matic · pasta
+- [Elton Matic aka Black Tie - Leave My Body (Hard Techno).rbs](Elton%20Matic/Elton%20Matic%20aka%20Black%20Tie%20-%20Leave%20My%20Body%20%28Hard%20Techno%29.rbs) — 155 BPM · origem: Elton Matic · pasta
+- [Elton Matic aka Black Tie - Leave My Body (PETDuo Remix) (FX Dedicado).rbs](Elton%20Matic/BlackTie/Elton%20Matic%20aka%20Black%20Tie%20-%20Leave%20My%20Body%20%28PETDuo%20Remix%29%20%28FX%20Dedicado%29.rbs) — 155 BPM · origem: Elton Matic · pasta
+- [Elton Matic aka Black Tie - Leave My Body (PETDuo Remix) (FX Dedicado).rbs](Elton%20Matic/Elton%20Matic%20aka%20Black%20Tie%20-%20Leave%20My%20Body%20%28PETDuo%20Remix%29%20%28FX%20Dedicado%29.rbs) — 155 BPM · origem: Elton Matic · pasta
+- [Elton Matic aka Black Tie - Leave My Body (PETDuo Remix).rbs](Elton%20Matic/BlackTie/Elton%20Matic%20aka%20Black%20Tie%20-%20Leave%20My%20Body%20%28PETDuo%20Remix%29.rbs) — 155 BPM · origem: Elton Matic · pasta
+- [Elton Matic aka Black Tie - Leave My Body (PETDuo Remix).rbs](Elton%20Matic/Elton%20Matic%20aka%20Black%20Tie%20-%20Leave%20My%20Body%20%28PETDuo%20Remix%29.rbs) — 155 BPM · origem: Elton Matic · pasta
 - [EpilogueKsGroove-Snowfall.rbs](Elton%20Matic/EpilogueKsGroove-Snowfall.rbs) — 85 BPM
 - [H@rd B@ss.rbs](Elton%20Matic/H%40rd%20B%40ss.rbs) — 160 BPM
 - [ikki-LifesgoodKsgroove.rbs](Elton%20Matic/ikki-LifesgoodKsgroove.rbs) — 122 BPM
@@ -94,8 +119,10 @@
 - [Piano Bar.rbs](Elton%20Matic/Piano%20Bar.rbs) — 170 BPM
 - [Plateu .rbs](Elton%20Matic/Plateu%20.rbs) — 184 BPM
 - [São Paulo.rbs](Elton%20Matic/S%C3%A3o%20Paulo.rbs) — 144 BPM
+- [Terracota.rbs](Elton%20Matic/Terracota/Terracota.rbs) — 170 BPM · origem: Elton Matic · pasta
 - [Terracotta 4-Binha v2.rbs](Elton%20Matic/Terracotta%204-Binha%20v2.rbs) — 170 BPM
 - [Terracotta 4-Binha.rbs](Elton%20Matic/Terracotta%204-Binha.rbs) — 170 BPM
+- [Terracotta x 4-Binha (PCF Suave).rbs](Elton%20Matic/BlackTie/Terracotta%20x%204-Binha%20%28PCF%20Suave%29.rbs) — 170 BPM · origem: Elton Matic · pasta
 - [Visceral.rbs](Elton%20Matic/Visceral.rbs) — 160 BPM
 
 ## Trance (2199)
