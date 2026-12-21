@@ -9,21 +9,22 @@ Backup dos originais (antes da 2ª reclassificação e da remasterização da bi
 ```
 songs/
 ├── Elton Matic/ (118) ── BlackTie/ (16) · Terracota/ (1)
-├── Trance/ (2199)
-├── Hard Techno Schranz/ (1706)
-├── Drum & Bass/ (660)
-├── Acid/ (582)
+├── Trance/ (2205)
+├── Hard Techno Schranz/ (1548)
+├── Drum & Bass/ (669)
+├── Acid/ (587)
 ├── Techno/ (392)
-├── Minimal Techno/ (262)
-├── Hard Techno/ (209, inclui 200 demos Black Tie)
-├── House/ (207)
-├── Electro/ (135)
-├── Goa Psytrance/ (102)
+├── Minimal Techno/ (261)
+├── Hard Techno/ (210, inclui 200 demos Black Tie)
+├── House/ (264)
+├── Electro/ (148)
+├── Goa Psytrance/ (105)
 ├── Ambient/ (80)
-├── Hardcore/ (72)
-├── Hip-Hop/ (9) — destino Rap/Hip-Hop da reclassificação
+├── Hardcore/ (83)
+├── Hip-Hop/ (63) — destino Rap/Hip-Hop da reclassificação
 └── Downtempo/ (2)
 ```
+
 
 
 
@@ -148,7 +149,7 @@ songs/
 - [Terracotta x 4-Binha (PCF Suave).rbs](Elton%20Matic/BlackTie/Terracotta%20x%204-Binha%20%28PCF%20Suave%29.rbs) — 170 BPM · origem: Elton Matic · pasta
 - [Visceral.rbs](Elton%20Matic/Visceral.rbs) — 160 BPM
 
-## Trance (2199)
+## Trance (2205)
 - [#010.rbs](Trance/%23010.rbs) — 140 BPM · origem: Trance · alta
 - [(unfinished) Mudokon Warior.rbs](Trance/%28unfinished%29%20Mudokon%20Warior.rbs) — 119 BPM · origem: Trance · pasta
 - [(unfinished) the Night of the Cyber Slayer.rbs](Trance/%28unfinished%29%20the%20Night%20of%20the%20Cyber%20Slayer.rbs) — 240 BPM · origem: Trance · alta
@@ -317,6 +318,7 @@ songs/
 - [Another_brick_in_the_wall.rbs](Trance/Another_brick_in_the_wall.rbs) — 110 BPM · origem: Trance · pasta
 - [Another_Step.rbs](Trance/Another_Step.rbs) — 140 BPM · origem: Trance · alta
 - [ANTIBASS kills 338.rbs](Trance/ANTIBASS%20kills%20338.rbs) · origem: Trance · pasta
+- [Apadravya-HopeSpurtin.rbs](Trance/Apadravya-HopeSpurtin.rbs) — 140 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [APaThy.rbs](Trance/APaThy.rbs) · origem: Trance · pasta
 - [APHRODITE.rbs](Trance/APHRODITE.rbs) — 146 BPM · origem: Trance · pasta
 - [APOCALYPSE.rbs](Trance/APOCALYPSE.rbs) — 145 BPM · origem: Trance · pasta
@@ -397,6 +399,7 @@ songs/
 - [badrain-Dispashion.rbs](Trance/badrain-Dispashion.rbs) — 130 BPM · origem: Trance · pasta
 - [badrain-Testeron.rbs](Trance/badrain-Testeron.rbs) — 145 BPM · origem: Trance · pasta
 - [BadTrack1.rbs](Trance/BadTrack1.rbs) — 137 BPM · origem: Trance · pasta
+- [Balanced_Formula_AXIOM.rbs](Trance/Balanced_Formula_AXIOM.rbs) — 132 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Basalt.rbs](Trance/Basalt.rbs) · origem: Trance · pasta
 - [Base of Love.rbs](Trance/Base%20of%20Love.rbs) · origem: Trance · pasta
 - [Base_of_Love.rbs](Trance/Base_of_Love.rbs) — 145 BPM · origem: Trance · pasta
@@ -753,7 +756,10 @@ songs/
 - [DJJuicy-EndingTheLifeLongDr.rbs](Trance/DJJuicy-EndingTheLifeLongDr.rbs) — 140 BPM · origem: Trance · pasta
 - [DJKami-MagicinthemindEvilMI.rbs](Trance/DJKami-MagicinthemindEvilMI.rbs) — 160 BPM · origem: Trance · pasta
 - [DJKami-StarDust.rbs](Trance/DJKami-StarDust.rbs) — 148 BPM · origem: Trance · alta
+- [DJKamiUnReal-AuralHarmony.rbs](Trance/DJKamiUnReal-AuralHarmony.rbs) — 140 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [DJKamiUnReal-AuralHarmonyv2.rbs](Trance/DJKamiUnReal-AuralHarmonyv2.rbs) — 140 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [djmadboysid-BlastfromthePas.rbs](Trance/djmadboysid-BlastfromthePas.rbs) — 140 BPM · origem: Trance · pasta
+- [djmadboysid-JourneytotheUnh.rbs](Trance/djmadboysid-JourneytotheUnh.rbs) — 140 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [djmadboysid-SupersonicLifef.rbs](Trance/djmadboysid-SupersonicLifef.rbs) — 120 BPM · origem: Trance · pasta
 - [djmadboysid-ZippingthruHype.rbs](Trance/djmadboysid-ZippingthruHype.rbs) — 140 BPM · origem: Trance · pasta
 - [DJManne-Bionic.rbs](Trance/DJManne-Bionic.rbs) — 139 BPM · origem: Trance · pasta
@@ -832,12 +838,14 @@ songs/
 - [DRUFFIX-manumausonxtc.rbs](Trance/DRUFFIX-manumausonxtc.rbs) — 68 BPM · origem: Trance · pasta
 - [drug.rbs](Trance/drug.rbs) — 101 BPM · origem: Trance · pasta
 - [drume.rbs](Trance/drume.rbs) — 255 BPM · origem: Trance · pasta
+- [drumudriver-drum1.rbs](Trance/drumudriver-drum1.rbs) — 138 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [drumudriver-flying.rbs](Trance/drumudriver-flying.rbs) — 136 BPM · origem: Trance · pasta
 - [DSB Remix.rbs](Trance/DSB%20Remix.rbs) · origem: Trance · pasta
 - [dschang-dschangel.rbs](Trance/dschang-dschangel.rbs) — 147 BPM · origem: Trance · pasta
 - [dubbin_doh_tb92CL.rbs](Trance/dubbin_doh_tb92CL.rbs) · origem: Trance · pasta
 - [dubbin_dom_tb909.rbs](Trance/dubbin_dom_tb909.rbs) · origem: Trance · pasta
 - [DubmasterG-GreyCityHopmsmsh.rbs](Trance/DubmasterG-GreyCityHopmsmsh.rbs) — 140 BPM · origem: Trance · alta
+- [DubmasterG-WideWorld.rbs](Trance/DubmasterG-WideWorld.rbs) — 140 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [DubmasterG-WideWorldMetalli.rbs](Trance/DubmasterG-WideWorldMetalli.rbs) — 140 BPM · origem: Trance · pasta
 - [duncjam-thechase.rbs](Trance/duncjam-thechase.rbs) — 139 BPM · origem: Trance · pasta
 - [Dunno - Frank Mitzkatis.rbs](Trance/Dunno%20-%20Frank%20Mitzkatis.rbs) — 140 BPM · origem: Trance · pasta
@@ -1009,6 +1017,7 @@ songs/
 - [fuck you!.rbs](Trance/fuck%20you%21.rbs) — 120 BPM · origem: Trance · pasta
 - [FullOn_remix.rbs](Trance/FullOn_remix.rbs) · origem: Trance · pasta
 - [fully relaxed.rbs](Trance/fully%20relaxed.rbs) · origem: Trance · pasta
+- [Funny Bone.rbs](Trance/Funny%20Bone.rbs) — 138 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [funny honny hipsong.rbs](Trance/funny%20honny%20hipsong.rbs) — 111 BPM · origem: Trance · pasta
 - [Fusion-TadPiecePastYonder.rbs](Trance/Fusion-TadPiecePastYonder.rbs) — 127 BPM · origem: Trance · pasta
 - [Fusion-TracersII.rbs](Trance/Fusion-TracersII.rbs) — 140 BPM · origem: Trance · pasta
@@ -1187,7 +1196,6 @@ songs/
 - [JackPlug-pepe.rbs](Trance/JackPlug-pepe.rbs) — 118 BPM · origem: Trance · pasta
 - [jerado-dynamo.rbs](Trance/jerado-dynamo.rbs) — 140 BPM · origem: Trance · pasta
 - [jerado-etw2.rbs](Trance/jerado-etw2.rbs) — 140 BPM · origem: Trance · pasta
-- [jerado-wedowhatwewant.rbs](Trance/jerado-wedowhatwewant.rbs) — 180 BPM · origem: Trance · pasta
 - [jerado-willenlos.rbs](Trance/jerado-willenlos.rbs) — 144 BPM · origem: Trance · pasta
 - [jesuspark-astralia.rbs](Trance/jesuspark-astralia.rbs) — 120 BPM · origem: Trance · pasta
 - [jesuspark-chill.rbs](Trance/jesuspark-chill.rbs) — 143 BPM · origem: Trance · pasta
@@ -1218,6 +1226,7 @@ songs/
 - [Jupiter.rbs](Trance/Jupiter.rbs) — 129 BPM · origem: Trance · pasta
 - [Jupiter2 (Outer Moon Mix).rbs](Trance/Jupiter2%20%28Outer%20Moon%20Mix%29.rbs) — 142 BPM · origem: Trance · pasta
 - [Just Chillin'.rbs](Trance/Just%20Chillin%27.rbs) — 136 BPM · origem: Trance · pasta
+- [Kaeb-Saav.rbs](Trance/Kaeb-Saav.rbs) — 130 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Kaizen-Chicago.rbs](Trance/Kaizen-Chicago.rbs) — 270 BPM · origem: Trance · pasta
 - [Kaizen-Glitzerball.rbs](Trance/Kaizen-Glitzerball.rbs) — 129 BPM · origem: Trance · pasta
 - [Kaizen-Nackt.rbs](Trance/Kaizen-Nackt.rbs) · origem: Trance · pasta
@@ -1227,7 +1236,6 @@ songs/
 - [Kaplunk-Earth.rbs](Trance/Kaplunk-Earth.rbs) — 128 BPM · origem: Trance · pasta
 - [kAUSTiK-PeanutButterTheRand.rbs](Trance/kAUSTiK-PeanutButterTheRand.rbs) — 140 BPM · origem: Trance · pasta
 - [kAUSTiK-SmellslikeSoundTast.rbs](Trance/kAUSTiK-SmellslikeSoundTast.rbs) — 140 BPM · origem: Trance · alta
-- [kAUSTiK-soDa.rbs](Trance/kAUSTiK-soDa.rbs) — 320 BPM · origem: Trance · pasta
 - [kazan.rbs](Trance/kazan.rbs) — 136 BPM · origem: Trance · pasta
 - [Keen_and_Finicky.rbs](Trance/Keen_and_Finicky.rbs) — 113 BPM · origem: Trance · pasta
 - [Keep On.rbs](Trance/Keep%20On.rbs) — 145 BPM · origem: Trance · pasta
@@ -1294,6 +1302,7 @@ songs/
 - [LazerBill-Purification.rbs](Trance/LazerBill-Purification.rbs) — 70 BPM · origem: Trance · pasta
 - [LazerBill-ReclaimTheSofa.rbs](Trance/LazerBill-ReclaimTheSofa.rbs) — 135 BPM · origem: Trance · pasta
 - [LazerBill-SillyLittleThing.rbs](Trance/LazerBill-SillyLittleThing.rbs) — 120 BPM · origem: Trance · pasta
+- [LazerBill-TheSelkie.rbs](Trance/LazerBill-TheSelkie.rbs) — 150 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [LazerBill-Tranceiver.rbs](Trance/LazerBill-Tranceiver.rbs) — 130 BPM · origem: Trance · pasta
 - [LazerBill-TwoShortPlanks.rbs](Trance/LazerBill-TwoShortPlanks.rbs) — 130 BPM · origem: Trance · pasta
 - [LazerBill-ValuedTime.rbs](Trance/LazerBill-ValuedTime.rbs) — 140 BPM · origem: Trance · pasta
@@ -1351,7 +1360,6 @@ songs/
 - [MacAK-Schlicht.rbs](Trance/MacAK-Schlicht.rbs) — 140 BPM · origem: Trance · pasta
 - [machinery.rbs](Trance/machinery.rbs) — 140 BPM · origem: Trance · pasta
 - [Mad Mantra.rbs](Trance/Mad%20Mantra.rbs) · origem: Trance · pasta
-- [madcreator-ghostofdarkness.rbs](Trance/madcreator-ghostofdarkness.rbs) — 201 BPM · origem: Trance · pasta
 - [Magic Mountain!!!.rbs](Trance/Magic%20Mountain%21%21%21.rbs) · origem: Trance · pasta
 - [MagnussonSchroe-Autopoiesis.rbs](Trance/MagnussonSchroe-Autopoiesis.rbs) — 100 BPM · origem: Trance · pasta
 - [Majik Motion.rbs](Trance/Majik%20Motion.rbs) — 148 BPM · origem: Trance · pasta
@@ -1374,7 +1382,6 @@ songs/
 - [mashsmelo-DarkAngel.rbs](Trance/mashsmelo-DarkAngel.rbs) — 140 BPM · origem: Trance · pasta
 - [mashsmelo-DreamlandDreamedi.rbs](Trance/mashsmelo-DreamlandDreamedi.rbs) — 140 BPM · origem: Trance · pasta
 - [mashsmelo-DrGigglermashedit.rbs](Trance/mashsmelo-DrGigglermashedit.rbs) — 130 BPM · origem: Trance · pasta
-- [mashsmelo-EinzweiAluwerkmas.rbs](Trance/mashsmelo-EinzweiAluwerkmas.rbs) — 180 BPM · origem: Trance · pasta
 - [mashsmelo-flavor.rbs](Trance/mashsmelo-flavor.rbs) — 140 BPM · origem: Trance · pasta
 - [mashsmelo-FlowerPalace.rbs](Trance/mashsmelo-FlowerPalace.rbs) — 145 BPM · origem: Trance · pasta
 - [mashsmelo-Gaiamashmix.rbs](Trance/mashsmelo-Gaiamashmix.rbs) — 155 BPM · origem: Trance · pasta
@@ -1527,6 +1534,7 @@ songs/
 - [mrbond-24daysrmxofolo.rbs](Trance/mrbond-24daysrmxofolo.rbs) — 140 BPM · origem: Trance · pasta
 - [MrGreen goes for a drive.rbs](Trance/MrGreen%20goes%20for%20a%20drive.rbs) · origem: Trance · pasta
 - [MrPsycho-Chimaera.rbs](Trance/MrPsycho-Chimaera.rbs) — 139 BPM · origem: Trance · pasta
+- [MrPsycho-FeelTheBazz.rbs](Trance/MrPsycho-FeelTheBazz.rbs) — 155 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [MrRogers-tidalwave.rbs](Trance/MrRogers-tidalwave.rbs) — 140 BPM · origem: Trance · pasta
 - [Mrs informed - DJ nStuff.rbs](Trance/Mrs%20informed%20-%20DJ%20nStuff.rbs) · origem: Trance · pasta
 - [mrspliff-newphase04.rbs](Trance/mrspliff-newphase04.rbs) — 126 BPM · origem: Trance · pasta
@@ -1535,6 +1543,7 @@ songs/
 - [MrZteefaz-Magicman.rbs](Trance/MrZteefaz-Magicman.rbs) — 113 BPM · origem: Trance · pasta
 - [Msb.rbs](Trance/Msb.rbs) — 140 BPM · origem: Trance · pasta
 - [mtak-R4400_faint.rbs](Trance/mtak-R4400_faint.rbs) — 180 BPM · origem: Trance · pasta
+- [mtak-R4600Flickertail.rbs](Trance/mtak-R4600Flickertail.rbs) — 138 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [murka.rbs](Trance/murka.rbs) — 140 BPM · origem: Trance · pasta
 - [murphy-antropicrelief.rbs](Trance/murphy-antropicrelief.rbs) — 140 BPM · origem: Trance · pasta
 - [Mushrooms.rbs](Trance/Mushrooms.rbs) — 140 BPM · origem: Trance · alta
@@ -1721,12 +1730,10 @@ songs/
 - [Raindrops (remix).rbs](Trance/Raindrops%20%28remix%29.rbs) · origem: Trance · pasta
 - [Raindrops.rbs](Trance/Raindrops.rbs) · origem: Trance · pasta
 - [Rainy Nose.rbs](Trance/Rainy%20Nose.rbs) — 86 BPM · origem: Trance · pasta
-- [RamDeF.rbs](Trance/RamDeF.rbs) — 175 BPM · origem: Trance · pasta
 - [randomize-theghosttrack.rbs](Trance/randomize-theghosttrack.rbs) — 66 BPM · origem: Trance · pasta
 - [rapid-eye-movements.rbs](Trance/rapid-eye-movements.rbs) — 140 BPM · origem: Trance · pasta
 - [rasch-anna.rbs](Trance/rasch-anna.rbs) — 126 BPM · origem: Trance · pasta
 - [rasch-RePumP.rbs](Trance/rasch-RePumP.rbs) — 140 BPM · origem: Trance · pasta
-- [RaVeRY-WRATH.rbs](Trance/RaVeRY-WRATH.rbs) — 189 BPM · origem: Trance · pasta
 - [Raving_in_Russia.rbs](Trance/Raving_in_Russia.rbs) — 143 BPM · origem: Trance · pasta
 - [razmer.rbs](Trance/razmer.rbs) — 115 BPM · origem: Trance · pasta
 - [RB-SEMx.rbs](Trance/RB-SEMx.rbs) — 132 BPM · origem: Trance · pasta
@@ -1800,6 +1807,7 @@ songs/
 - [sadness(dubbed remix from space).rbs](Trance/sadness%28dubbed%20remix%20from%20space%29.rbs) · origem: Trance · pasta
 - [SaHaRa made by Martin Beck.rbs](Trance/SaHaRa%20made%20by%20Martin%20Beck.rbs) · origem: Trance · pasta
 - [SANTA AND THE PIMP.rbs](Trance/SANTA%20AND%20THE%20PIMP.rbs) — 144 BPM · origem: Trance · pasta
+- [SantasLittleHelper.rbs](Trance/SantasLittleHelper.rbs) — 140 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Sanxion.rbs](Trance/Sanxion.rbs) — 130 BPM · origem: Trance · pasta
 - [sanzo01.rbs](Trance/sanzo01.rbs) — 143 BPM · origem: Trance · pasta
 - [sanzo03.rbs](Trance/sanzo03.rbs) — 100 BPM · origem: Trance · pasta
@@ -1814,7 +1822,6 @@ songs/
 - [schweeb(ferget the spaces version).rbs](Trance/schweeb%28ferget%20the%20spaces%20version%29.rbs) · origem: Trance · pasta
 - [schweeb(old).rbs](Trance/schweeb%28old%29.rbs) · origem: Trance · pasta
 - [schweeb(transe mit cookii...mix).rbs](Trance/schweeb%28transe%20mit%20cookii...mix%29.rbs) · origem: Trance · pasta
-- [schweeb_fux0redMORE__.rbs](Trance/schweeb_fux0redMORE__.rbs) — 180 BPM · origem: Trance · pasta
 - [schweebDUBstylee.rbs](Trance/schweebDUBstylee.rbs) · origem: Trance · pasta
 - [scoap-.rbs](Trance/scoap-.rbs) — 129 BPM · origem: Trance · pasta
 - [scoap-deadflame.rbs](Trance/scoap-deadflame.rbs) — 88 BPM · origem: Trance · pasta
@@ -1924,6 +1931,7 @@ songs/
 - [spoil-gummi.rbs](Trance/spoil-gummi.rbs) — 140 BPM · origem: Trance · pasta
 - [spoil-inviernospoileddiscom.rbs](Trance/spoil-inviernospoileddiscom.rbs) — 120 BPM · origem: Trance · pasta
 - [spoil-kreis039spoilmix.rbs](Trance/spoil-kreis039spoilmix.rbs) — 177 BPM · origem: Trance · pasta
+- [spoil-whitelight.rbs](Trance/spoil-whitelight.rbs) — 140 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [spoil-worried.rbs](Trance/spoil-worried.rbs) — 130 BPM · origem: Trance · pasta
 - [spring_bird.rbs](Trance/spring_bird.rbs) — 140 BPM · origem: Trance · pasta
 - [Spring_On_Mars_RMX.rbs](Trance/Spring_On_Mars_RMX.rbs) — 138 BPM · origem: Trance · pasta
@@ -2011,7 +2019,6 @@ songs/
 - [TAT-Herzschlag.rbs](Trance/TAT-Herzschlag.rbs) — 90 BPM · origem: Trance · pasta
 - [TAT-Upndown.rbs](Trance/TAT-Upndown.rbs) — 145 BPM · origem: Trance · pasta
 - [Taubenbalz.rbs](Trance/Taubenbalz.rbs) · origem: Trance · pasta
-- [TB-909e-SLC-HardTrancy-TB.rbs](Trance/TB-909e-SLC-HardTrancy-TB.rbs) — 172 BPM · origem: Trance · alta
 - [TB.rbs](Trance/TB.rbs) — 140 BPM · origem: Trance · pasta
 - [Tech'r'Us2 - Boldy.rbs](Trance/Tech%27r%27Us2%20-%20Boldy.rbs) — 136 BPM · origem: Trance · pasta
 - [teleportation_on_the_earth.rbs](Trance/teleportation_on_the_earth.rbs) — 138 BPM · origem: Trance · pasta
@@ -2032,7 +2039,6 @@ songs/
 - [ThaCnaT-dbCALMAtranciddnb.rbs](Trance/ThaCnaT-dbCALMAtranciddnb.rbs) — 151 BPM · origem: Trance · alta
 - [ThaCnaT-DOGMADASMENTIREdubm.rbs](Trance/ThaCnaT-DOGMADASMENTIREdubm.rbs) — 84 BPM · origem: Trance · pasta
 - [ThaCnaT-DOGMADASMENTIREsadm.rbs](Trance/ThaCnaT-DOGMADASMENTIREsadm.rbs) — 72 BPM · origem: Trance · pasta
-- [ThaCnaT-fiordalisoelettrico.rbs](Trance/ThaCnaT-fiordalisoelettrico.rbs) — 178 BPM · origem: Trance · pasta
 - [ThaCnaT-goldrauschindub.rbs](Trance/ThaCnaT-goldrauschindub.rbs) — 123 BPM · origem: Trance · pasta
 - [ThaCnaT-HardFloorPausaRemix.rbs](Trance/ThaCnaT-HardFloorPausaRemix.rbs) — 109 BPM · origem: Trance · alta
 - [ThaCnaT-KatinAfrique.rbs](Trance/ThaCnaT-KatinAfrique.rbs) — 147 BPM · origem: Trance · pasta
@@ -2129,7 +2135,9 @@ songs/
 - [Think quickly.rbs](Trance/Think%20quickly.rbs) — 137 BPM · origem: Trance · pasta
 - [thom-clouds.rbs](Trance/thom-clouds.rbs) — 120 BPM · origem: Trance · pasta
 - [thom-fuelon.rbs](Trance/thom-fuelon.rbs) — 145 BPM · origem: Trance · pasta
+- [thom-lostinsound.rbs](Trance/thom-lostinsound.rbs) — 127 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [thomvsedik-Desertion.rbs](Trance/thomvsedik-Desertion.rbs) — 113 BPM · origem: Trance · pasta
+- [thonge-AproachingAmbiguity.rbs](Trance/thonge-AproachingAmbiguity.rbs) — 140 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [thonge-Asmallbagofshinysilv.rbs](Trance/thonge-Asmallbagofshinysilv.rbs) — 100 BPM · origem: Trance · pasta
 - [thunder.rbs](Trance/thunder.rbs) — 145 BPM · origem: Trance · pasta
 - [TID-AlienV.rbs](Trance/TID-AlienV.rbs) — 90 BPM · origem: Trance · pasta
@@ -2188,7 +2196,6 @@ songs/
 - [trance2000.rbs](Trance/trance2000.rbs) — 150 BPM · origem: Trance · alta
 - [trance3.rbs](Trance/trance3.rbs) — 140 BPM · origem: Trance · alta
 - [Trance_Parts.rbs](Trance/Trance_Parts.rbs) — 140 BPM · origem: Trance · alta
-- [tranceattack.rbs](Trance/tranceattack.rbs) — 200 BPM · origem: Trance · pasta
 - [Trancedive.rbs](Trance/Trancedive.rbs) — 155 BPM · origem: Trance · pasta
 - [TRANCELAW-ExTaSy.rbs](Trance/TRANCELAW-ExTaSy.rbs) — 150 BPM · origem: Trance · pasta
 - [TRANCELAW-InspirationDeex.rbs](Trance/TRANCELAW-InspirationDeex.rbs) — 148 BPM · origem: Trance · pasta
@@ -2349,14 +2356,12 @@ songs/
 - [Zendatta-JetSet.rbs](Trance/Zendatta-JetSet.rbs) — 134 BPM · origem: Trance · pasta
 - [Zendatta-MorningBreezeZenpo.rbs](Trance/Zendatta-MorningBreezeZenpo.rbs) — 130 BPM · origem: Trance · pasta
 
-## Hard Techno Schranz (1706)
+## Hard Techno Schranz (1548)
 - [ Dymogenol Cow.rbs](Hard%20Techno%20Schranz/%20Dymogenol%20Cow.rbs) — 213 BPM · origem: Hard Techno Schranz · pasta
-- [#008.rbs](Hard%20Techno%20Schranz/%23008.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
 - [01_Wax and Rain.rbs](Hard%20Techno%20Schranz/01_Wax%20and%20Rain.rbs) · origem: Hard Techno Schranz · pasta
 - [06_HarMoNY2.rbs](Hard%20Techno%20Schranz/06_HarMoNY2.rbs) · origem: Hard Techno Schranz · pasta
 - [07_cumulous.rbs](Hard%20Techno%20Schranz/07_cumulous.rbs) · origem: Hard Techno Schranz · pasta
 - [09_Vomit Monster.rbs](Hard%20Techno%20Schranz/09_Vomit%20Monster.rbs) · origem: Hard Techno Schranz · pasta
-- [100.rbs](Hard%20Techno%20Schranz/100.rbs) — 100 BPM · origem: Hard Techno Schranz · pasta
 - [10_Isotherms.rbs](Hard%20Techno%20Schranz/10_Isotherms.rbs) · origem: Hard Techno Schranz · pasta
 - [11_feelit.rbs](Hard%20Techno%20Schranz/11_feelit.rbs) · origem: Hard Techno Schranz · pasta
 - [125-DigitalHarmony.rbs](Hard%20Techno%20Schranz/125-DigitalHarmony.rbs) — 149 BPM · origem: Hard Techno Schranz · pasta
@@ -2364,8 +2369,6 @@ songs/
 - [125-TheSilverNation.rbs](Hard%20Techno%20Schranz/125-TheSilverNation.rbs) — 155 BPM · origem: Hard Techno Schranz · pasta
 - [137-137120010.rbs](Hard%20Techno%20Schranz/137-137120010.rbs) — 160 BPM · origem: Hard Techno Schranz · pasta
 - [13_VERRY CHERRY 2.rbs](Hard%20Techno%20Schranz/13_VERRY%20CHERRY%202.rbs) · origem: Hard Techno Schranz · pasta
-- [13AM-13amstyle.rbs](Hard%20Techno%20Schranz/13AM-13amstyle.rbs) — 164 BPM · origem: Hard Techno Schranz · pasta
-- [13AM-Air.rbs](Hard%20Techno%20Schranz/13AM-Air.rbs) — 145 BPM · origem: Hard Techno Schranz · pasta
 - [13AM-Loveme.rbs](Hard%20Techno%20Schranz/13AM-Loveme.rbs) — 155 BPM · origem: Hard Techno Schranz · pasta
 - [13AM-Thesummerismagic.rbs](Hard%20Techno%20Schranz/13AM-Thesummerismagic.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
 - [140.rbs](Hard%20Techno%20Schranz/140.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
@@ -2382,9 +2385,7 @@ songs/
 - [24_Diced.rbs](Hard%20Techno%20Schranz/24_Diced.rbs) · origem: Hard Techno Schranz · pasta
 - [260499 shot.rbs](Hard%20Techno%20Schranz/260499%20shot.rbs) — 143 BPM · origem: Hard Techno Schranz · pasta
 - [2pint-GiveUsaSnog.rbs](Hard%20Techno%20Schranz/2pint-GiveUsaSnog.rbs) — 134 BPM · origem: Hard Techno Schranz · pasta
-- [3 April.rbs](Hard%20Techno%20Schranz/3%20April.rbs) — 110 BPM · origem: Hard Techno Schranz · pasta
 - [303type-starwars.rbs](Hard%20Techno%20Schranz/303type-starwars.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
-- [32XMAX.rbs](Hard%20Techno%20Schranz/32XMAX.rbs) — 128 BPM · origem: Hard Techno Schranz · pasta
 - [339 1e.rbs](Hard%20Techno%20Schranz/339%201e.rbs) · origem: Hard Techno Schranz · pasta
 - [339 2e.rbs](Hard%20Techno%20Schranz/339%202e.rbs) · origem: Hard Techno Schranz · pasta
 - [3tCKX.rbs](Hard%20Techno%20Schranz/3tCKX.rbs) · origem: Hard Techno Schranz · pasta
@@ -2392,7 +2393,6 @@ songs/
 - [4 steps - Dirk Buerger.rbs](Hard%20Techno%20Schranz/4%20steps%20-%20Dirk%20Buerger.rbs) · origem: Hard Techno Schranz · pasta
 - [4eyedAmbience.rbs](Hard%20Techno%20Schranz/4eyedAmbience.rbs) · origem: Hard Techno Schranz · pasta
 - [5150.rbs](Hard%20Techno%20Schranz/5150.rbs) · origem: Hard Techno Schranz · pasta
-- [531-Thedrumandthebass.rbs](Hard%20Techno%20Schranz/531-Thedrumandthebass.rbs) — 174 BPM · origem: Hard Techno Schranz · pasta
 - [531-thesimplestomper.rbs](Hard%20Techno%20Schranz/531-thesimplestomper.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
 - [531-Whatever.rbs](Hard%20Techno%20Schranz/531-Whatever.rbs) — 160 BPM · origem: Hard Techno Schranz · pasta
 - [6666.rbs](Hard%20Techno%20Schranz/6666.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
@@ -2403,7 +2403,6 @@ songs/
 - [97121901.rbs](Hard%20Techno%20Schranz/97121901.rbs) · origem: Hard Techno Schranz · pasta
 - [98021706.rbs](Hard%20Techno%20Schranz/98021706.rbs) · origem: Hard Techno Schranz · pasta
 - [98021901.rbs](Hard%20Techno%20Schranz/98021901.rbs) · origem: Hard Techno Schranz · pasta
-- [99012701.rbs](Hard%20Techno%20Schranz/99012701.rbs) — 170 BPM · origem: Hard Techno Schranz · pasta
 - [=SPEED=.rbs](Hard%20Techno%20Schranz/%3DSPEED%3D.rbs) · origem: Hard Techno Schranz · pasta
 - [_Ghostbusters.rbs](Hard%20Techno%20Schranz/_Ghostbusters.rbs) — 120 BPM · origem: Hard Techno Schranz · pasta
 - [a Riff.rbs](Hard%20Techno%20Schranz/a%20Riff.rbs) · origem: Hard Techno Schranz · pasta
@@ -2420,7 +2419,6 @@ songs/
 - [AchtungAchtung.rbs](Hard%20Techno%20Schranz/AchtungAchtung.rbs) — 174 BPM · origem: Hard Techno Schranz · pasta
 - [Acidface.rbs](Hard%20Techno%20Schranz/Acidface.rbs) · origem: Hard Techno Schranz · pasta
 - [AcidLoops.rbs](Hard%20Techno%20Schranz/AcidLoops.rbs) · origem: Hard Techno Schranz · pasta
-- [Acperience.rbs](Hard%20Techno%20Schranz/Acperience.rbs) — 125 BPM · origem: Hard Techno Schranz · pasta
 - [Acrid.rbs](Hard%20Techno%20Schranz/Acrid.rbs) · origem: Hard Techno Schranz · pasta
 - [Action-NoSun.rbs](Hard%20Techno%20Schranz/Action-NoSun.rbs) — 144 BPM · origem: Hard Techno Schranz · pasta
 - [ACTION.rbs](Hard%20Techno%20Schranz/ACTION.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
@@ -2451,10 +2449,8 @@ songs/
 - [alphaprojects-Natureworld.rbs](Hard%20Techno%20Schranz/alphaprojects-Natureworld.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [Always Never - Cyb3rPunk.rbs](Hard%20Techno%20Schranz/Always%20Never%20-%20Cyb3rPunk.rbs) · origem: Hard Techno Schranz · pasta
 - [Amar_S-MondayMorning1140AM.rbs](Hard%20Techno%20Schranz/Amar_S-MondayMorning1140AM.rbs) — 166 BPM · origem: Hard Techno Schranz · pasta
-- [AMB for Lamb.rbs](Hard%20Techno%20Schranz/AMB%20for%20Lamb.rbs) — 103 BPM · origem: Hard Techno Schranz · pasta
 - [Ambienceer.rbs](Hard%20Techno%20Schranz/Ambienceer.rbs) · origem: Hard Techno Schranz · pasta
 - [Amo Te (B-B pro Romano).rbs](Hard%20Techno%20Schranz/Amo%20Te%20%28B-B%20pro%20Romano%29.rbs) — 155 BPM · origem: Hard Techno Schranz · pasta
-- [Amplifire.rbs](Hard%20Techno%20Schranz/Amplifire.rbs) — 164 BPM · origem: Hard Techno Schranz · pasta
 - [Analog Power.rbs](Hard%20Techno%20Schranz/Analog%20Power.rbs) · origem: Hard Techno Schranz · pasta
 - [AnalogAss.rbs](Hard%20Techno%20Schranz/AnalogAss.rbs) · origem: Hard Techno Schranz · pasta
 - [AnalogeKlange.rbs](Hard%20Techno%20Schranz/AnalogeKlange.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
@@ -2463,15 +2459,12 @@ songs/
 - [AngiHiet.rbs](Hard%20Techno%20Schranz/AngiHiet.rbs) · origem: Hard Techno Schranz · pasta
 - [AnkhMorph - Ogg & Majestic.rbs](Hard%20Techno%20Schranz/AnkhMorph%20-%20Ogg%20%26%20Majestic.rbs) · origem: Hard Techno Schranz · pasta
 - [Anomaly 2.0.rbs](Hard%20Techno%20Schranz/Anomaly%202.0.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
-- [anonymousunion-binary.rbs](Hard%20Techno%20Schranz/anonymousunion-binary.rbs) — 131 BPM · origem: Hard Techno Schranz · pasta
 - [anonymousunion-handclap.rbs](Hard%20Techno%20Schranz/anonymousunion-handclap.rbs) — 141 BPM · origem: Hard Techno Schranz · pasta
 - [anonymousunion-mips.rbs](Hard%20Techno%20Schranz/anonymousunion-mips.rbs) — 137 BPM · origem: Hard Techno Schranz · pasta
 - [anonymousunion-ostream.rbs](Hard%20Techno%20Schranz/anonymousunion-ostream.rbs) — 146 BPM · origem: Hard Techno Schranz · pasta
-- [anonymousunion-pipepipe.rbs](Hard%20Techno%20Schranz/anonymousunion-pipepipe.rbs) — 129 BPM · origem: Hard Techno Schranz · pasta
 - [AnswerTheFollowingQuestion.rbs](Hard%20Techno%20Schranz/AnswerTheFollowingQuestion.rbs) — 145 BPM · origem: Hard Techno Schranz · pasta
 - [Antiloop Beauty and the Beast (Dj LoOp ReMiX).rbs](Hard%20Techno%20Schranz/Antiloop%20Beauty%20and%20the%20Beast%20%28Dj%20LoOp%20ReMiX%29.rbs) · origem: Hard Techno Schranz · pasta
 - [Antoine-ComeandRide.rbs](Hard%20Techno%20Schranz/Antoine-ComeandRide.rbs) — 120 BPM · origem: Hard Techno Schranz · pasta
-- [Apadravya-HopeSpurtin.rbs](Hard%20Techno%20Schranz/Apadravya-HopeSpurtin.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [Area 51 (ORBIT 2.0! REMIX).rbs](Hard%20Techno%20Schranz/Area%2051%20%28ORBIT%202.0%21%20REMIX%29.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
 - [Area 51 Remix.rbs](Hard%20Techno%20Schranz/Area%2051%20Remix.rbs) · origem: Hard Techno Schranz · pasta
 - [Area 51(Roswell remix).rbs](Hard%20Techno%20Schranz/Area%2051%28Roswell%20remix%29.rbs) · origem: Hard Techno Schranz · pasta
@@ -2515,8 +2508,6 @@ songs/
 - [bagheera-kraftwork.rbs](Hard%20Techno%20Schranz/bagheera-kraftwork.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [Balabipe2.rbs](Hard%20Techno%20Schranz/Balabipe2.rbs) — 168 BPM · origem: Hard Techno Schranz · pasta
 - [Balanced_Formula.rbs](Hard%20Techno%20Schranz/Balanced_Formula.rbs) — 132 BPM · origem: Hard Techno Schranz · pasta
-- [Balanced_Formula_AXIOM.rbs](Hard%20Techno%20Schranz/Balanced_Formula_AXIOM.rbs) — 132 BPM · origem: Hard Techno Schranz · pasta
-- [Banana.rbs](Hard%20Techno%20Schranz/Banana.rbs) — 130 BPM · origem: Hard Techno Schranz · pasta
 - [Bassing - Thies 'I-Go' Edeling.rbs](Hard%20Techno%20Schranz/Bassing%20-%20Thies%20%27I-Go%27%20Edeling.rbs) · origem: Hard Techno Schranz · pasta
 - [Basskillsbass.rbs](Hard%20Techno%20Schranz/Basskillsbass.rbs) · origem: Hard Techno Schranz · pasta
 - [batakon-downfall.rbs](Hard%20Techno%20Schranz/batakon-downfall.rbs) — 149 BPM · origem: Hard Techno Schranz · pasta
@@ -2564,12 +2555,9 @@ songs/
 - [Blue Nine.rbs](Hard%20Techno%20Schranz/Blue%20Nine.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [Blue Zone.rbs](Hard%20Techno%20Schranz/Blue%20Zone.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [Blue.rbs](Hard%20Techno%20Schranz/Blue.rbs) · origem: Hard Techno Schranz · pasta
-- [Blue_Mars.rbs](Hard%20Techno%20Schranz/Blue_Mars.rbs) — 114 BPM · origem: Hard Techno Schranz · pasta
 - [Bluebird.rbs](Hard%20Techno%20Schranz/Bluebird.rbs) · origem: Hard Techno Schranz · pasta
 - [BlueEagle - Luis Fernández.rbs](Hard%20Techno%20Schranz/BlueEagle%20-%20Luis%20Fern%C3%A1ndez.rbs) · origem: Hard Techno Schranz · pasta
 - [Bohemian.rbs](Hard%20Techno%20Schranz/Bohemian.rbs) · origem: Hard Techno Schranz · pasta
-- [BOND VIRUS.rbs](Hard%20Techno%20Schranz/BOND%20VIRUS.rbs) — 120 BPM · origem: Hard Techno Schranz · pasta
-- [Boomerang.rbs](Hard%20Techno%20Schranz/Boomerang.rbs) — 130 BPM · origem: Hard Techno Schranz · pasta
 - [booster-moonlightshadowremi.rbs](Hard%20Techno%20Schranz/booster-moonlightshadowremi.rbs) — 155 BPM · origem: Hard Techno Schranz · pasta
 - [BOOsTER-RefinemeRMX.rbs](Hard%20Techno%20Schranz/BOOsTER-RefinemeRMX.rbs) — 145 BPM · origem: Hard Techno Schranz · pasta
 - [BOOWY-Ansatuken.rbs](Hard%20Techno%20Schranz/BOOWY-Ansatuken.rbs) — 141 BPM · origem: Hard Techno Schranz · pasta
@@ -2592,18 +2580,15 @@ songs/
 - [Bump_Or_Grind.rbs](Hard%20Techno%20Schranz/Bump_Or_Grind.rbs) — 165 BPM · origem: Hard Techno Schranz · pasta
 - [Burning.rbs](Hard%20Techno%20Schranz/Burning.rbs) · origem: Hard Techno Schranz · pasta
 - [CaFeSiO4.rbs](Hard%20Techno%20Schranz/CaFeSiO4.rbs) · origem: Hard Techno Schranz · pasta
-- [Calm.rbs](Hard%20Techno%20Schranz/Calm.rbs) — 130 BPM · origem: Hard Techno Schranz · pasta
 - [campuZilla returns.rbs](Hard%20Techno%20Schranz/campuZilla%20returns.rbs) — 144 BPM · origem: Hard Techno Schranz · pasta
 - [Cancan.rbs](Hard%20Techno%20Schranz/Cancan.rbs) — 160 BPM · origem: Hard Techno Schranz · pasta
 - [Capella.rbs](Hard%20Techno%20Schranz/Capella.rbs) · origem: Hard Techno Schranz · pasta
-- [Carpe Dance.rbs](Hard%20Techno%20Schranz/Carpe%20Dance.rbs) — 125 BPM · origem: Hard Techno Schranz · pasta
 - [Catch-Fetch 22.rbs](Hard%20Techno%20Schranz/Catch-Fetch%2022.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [Caterpillar-LemonJuice.rbs](Hard%20Techno%20Schranz/Caterpillar-LemonJuice.rbs) — 143 BPM · origem: Hard Techno Schranz · pasta
 - [Caterpillar-SoulDesender.rbs](Hard%20Techno%20Schranz/Caterpillar-SoulDesender.rbs) — 111 BPM · origem: Hard Techno Schranz · pasta
 - [Cats-eye - m0rph1n3.rbs](Hard%20Techno%20Schranz/Cats-eye%20-%20m0rph1n3.rbs) · origem: Hard Techno Schranz · pasta
 - [cayenne-945.rbs](Hard%20Techno%20Schranz/cayenne-945.rbs) — 135 BPM · origem: Hard Techno Schranz · pasta
 - [cdp-DansSong.rbs](Hard%20Techno%20Schranz/cdp-DansSong.rbs) — 160 BPM · origem: Hard Techno Schranz · pasta
-- [cdp-highway101.rbs](Hard%20Techno%20Schranz/cdp-highway101.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [cdp-nonefornothing.rbs](Hard%20Techno%20Schranz/cdp-nonefornothing.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [CDT 1 - Dirk Buerger.rbs](Hard%20Techno%20Schranz/CDT%201%20-%20Dirk%20Buerger.rbs) · origem: Hard Techno Schranz · pasta
 - [CELEBRATION.rbs](Hard%20Techno%20Schranz/CELEBRATION.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
@@ -2619,9 +2604,7 @@ songs/
 - [Chatting Droids.rbs](Hard%20Techno%20Schranz/Chatting%20Droids.rbs) · origem: Hard Techno Schranz · pasta
 - [Checking Out.rbs](Hard%20Techno%20Schranz/Checking%20Out.rbs) · origem: Hard Techno Schranz · pasta
 - [Chelyabinsk-65.rbs](Hard%20Techno%20Schranz/Chelyabinsk-65.rbs) · origem: Hard Techno Schranz · pasta
-- [CHEM 4-7.rbs](Hard%20Techno%20Schranz/CHEM%204-7.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
 - [chemical hearts.rbs](Hard%20Techno%20Schranz/chemical%20hearts.rbs) · origem: Hard Techno Schranz · pasta
-- [Chigic-Pygic.rbs](Hard%20Techno%20Schranz/Chigic-Pygic.rbs) — 116 BPM · origem: Hard Techno Schranz · pasta
 - [child.rbs](Hard%20Techno%20Schranz/child.rbs) — 160 BPM · origem: Hard Techno Schranz · pasta
 - [Chocolate Cake.rbs](Hard%20Techno%20Schranz/Chocolate%20Cake.rbs) · origem: Hard Techno Schranz · pasta
 - [CHOPPER.rbs](Hard%20Techno%20Schranz/CHOPPER.rbs) · origem: Hard Techno Schranz · pasta
@@ -2650,7 +2633,6 @@ songs/
 - [cortex-SearchLight.rbs](Hard%20Techno%20Schranz/cortex-SearchLight.rbs) — 139 BPM · origem: Hard Techno Schranz · pasta
 - [cortex-SnakeCharmer.rbs](Hard%20Techno%20Schranz/cortex-SnakeCharmer.rbs) — 134 BPM · origem: Hard Techno Schranz · pasta
 - [Cosmonaut.rbs](Hard%20Techno%20Schranz/Cosmonaut.rbs) · origem: Hard Techno Schranz · pasta
-- [Course Mode.rbs](Hard%20Techno%20Schranz/Course%20Mode.rbs) — 135 BPM · origem: Hard Techno Schranz · pasta
 - [CP2.rbs](Hard%20Techno%20Schranz/CP2.rbs) · origem: Hard Techno Schranz · pasta
 - [CP3.rbs](Hard%20Techno%20Schranz/CP3.rbs) · origem: Hard Techno Schranz · pasta
 - [CP4.rbs](Hard%20Techno%20Schranz/CP4.rbs) · origem: Hard Techno Schranz · pasta
@@ -2660,23 +2642,18 @@ songs/
 - [crash-needforspeed.rbs](Hard%20Techno%20Schranz/crash-needforspeed.rbs) — 138 BPM · origem: Hard Techno Schranz · pasta
 - [crash-rollinbasses.rbs](Hard%20Techno%20Schranz/crash-rollinbasses.rbs) — 135 BPM · origem: Hard Techno Schranz · pasta
 - [CRASHE.rbs](Hard%20Techno%20Schranz/CRASHE.rbs) · origem: Hard Techno Schranz · pasta
-- [crazy_party.rbs](Hard%20Techno%20Schranz/crazy_party.rbs) — 152 BPM · origem: Hard Techno Schranz · pasta
 - [CrazyDance.rbs](Hard%20Techno%20Schranz/CrazyDance.rbs) — 195 BPM · origem: Hard Techno Schranz · pasta
 - [Creating.rbs](Hard%20Techno%20Schranz/Creating.rbs) · origem: Hard Techno Schranz · pasta
-- [Crematory.rbs](Hard%20Techno%20Schranz/Crematory.rbs) — 145 BPM · origem: Hard Techno Schranz · pasta
 - [Creutzfeldt-Jakob.rbs](Hard%20Techno%20Schranz/Creutzfeldt-Jakob.rbs) — 144 BPM · origem: Hard Techno Schranz · pasta
 - [crippled.rbs](Hard%20Techno%20Schranz/crippled.rbs) — 138 BPM · origem: Hard Techno Schranz · pasta
 - [Critical Cell.rbs](Hard%20Techno%20Schranz/Critical%20Cell.rbs) — 135 BPM · origem: Hard Techno Schranz · pasta
 - [Crystal Minefields (Chronovariant Mix).rbs](Hard%20Techno%20Schranz/Crystal%20Minefields%20%28Chronovariant%20Mix%29.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
-- [CrystalBlueEyes.rbs](Hard%20Techno%20Schranz/CrystalBlueEyes.rbs) — 135 BPM · origem: Hard Techno Schranz · pasta
 - [crystalminefieldsremix.rbs](Hard%20Techno%20Schranz/crystalminefieldsremix.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
 - [Cut this air - Luke Skywalker.rbs](Hard%20Techno%20Schranz/Cut%20this%20air%20-%20Luke%20Skywalker.rbs) · origem: Hard Techno Schranz · pasta
-- [cyberlove.rbs](Hard%20Techno%20Schranz/cyberlove.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [CyberPrimitives.rbs](Hard%20Techno%20Schranz/CyberPrimitives.rbs) · origem: Hard Techno Schranz · pasta
 - [Cyberwarfare.rbs](Hard%20Techno%20Schranz/Cyberwarfare.rbs) · origem: Hard Techno Schranz · pasta
 - [D4M4G3R-w0h.rbs](Hard%20Techno%20Schranz/D4M4G3R-w0h.rbs) — 186 BPM · origem: Hard Techno Schranz · pasta
 - [Dacite.rbs](Hard%20Techno%20Schranz/Dacite.rbs) · origem: Hard Techno Schranz · pasta
-- [daftnoiz.rbs](Hard%20Techno%20Schranz/daftnoiz.rbs) — 118 BPM · origem: Hard Techno Schranz · pasta
 - [DAMNIT.rbs](Hard%20Techno%20Schranz/DAMNIT.rbs) · origem: Hard Techno Schranz · pasta
 - [DaNcE Ya Ass OFF.rbs](Hard%20Techno%20Schranz/DaNcE%20Ya%20Ass%20OFF.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
 - [DanceworldReMX.rbs](Hard%20Techno%20Schranz/DanceworldReMX.rbs) — 145 BPM · origem: Hard Techno Schranz · pasta
@@ -2691,7 +2668,6 @@ songs/
 - [Das wird Was.rbs](Hard%20Techno%20Schranz/Das%20wird%20Was.rbs) · origem: Hard Techno Schranz · pasta
 - [Daydream (tbx).rbs](Hard%20Techno%20Schranz/Daydream%20%28tbx%29.rbs) · origem: Hard Techno Schranz · pasta
 - [Daydreams - Day dream.rbs](Hard%20Techno%20Schranz/Daydreams%20-%20Day%20dream.rbs) · origem: Hard Techno Schranz · pasta
-- [DayKnight-CircularReasoning.rbs](Hard%20Techno%20Schranz/DayKnight-CircularReasoning.rbs) — 110 BPM · origem: Hard Techno Schranz · pasta
 - [DB&B Greenshift-remix.rbs](Hard%20Techno%20Schranz/DB%26B%20Greenshift-remix.rbs) · origem: Hard Techno Schranz · pasta
 - [Dbultra.rbs](Hard%20Techno%20Schranz/Dbultra.rbs) · origem: Hard Techno Schranz · pasta
 - [Decognized.rbs](Hard%20Techno%20Schranz/Decognized.rbs) · origem: Hard Techno Schranz · pasta
@@ -2714,7 +2690,6 @@ songs/
 - [demo1.rbs](Hard%20Techno%20Schranz/demo1.rbs) — 146 BPM · origem: Hard Techno Schranz · pasta
 - [demonjester-arabba.rbs](Hard%20Techno%20Schranz/demonjester-arabba.rbs) — 128 BPM · origem: Hard Techno Schranz · pasta
 - [demonjester-native.rbs](Hard%20Techno%20Schranz/demonjester-native.rbs) — 131 BPM · origem: Hard Techno Schranz · pasta
-- [dEPa-1diciannove9.rbs](Hard%20Techno%20Schranz/dEPa-1diciannove9.rbs) — 118 BPM · origem: Hard Techno Schranz · pasta
 - [dEPa-Laras.rbs](Hard%20Techno%20Schranz/dEPa-Laras.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [dEPa-OnthemoonRmx.rbs](Hard%20Techno%20Schranz/dEPa-OnthemoonRmx.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [Der Lokführer.rbs](Hard%20Techno%20Schranz/Der%20Lokf%C3%BChrer.rbs) · origem: Hard Techno Schranz · pasta
@@ -2726,12 +2701,10 @@ songs/
 - [dEViL_s_hELLriDE_hELLs_hEAVeN.rbs](Hard%20Techno%20Schranz/dEViL_s_hELLriDE_hELLs_hEAVeN.rbs) · origem: Hard Techno Schranz · pasta
 - [Deviltail-neurotic_rmx.rbs](Hard%20Techno%20Schranz/Deviltail-neurotic_rmx.rbs) — 158 BPM · origem: Hard Techno Schranz · pasta
 - [devoluti.rbs](Hard%20Techno%20Schranz/devoluti.rbs) — 78 BPM · origem: Hard Techno Schranz · pasta
-- [Dextervsghett-abottleofpill.rbs](Hard%20Techno%20Schranz/Dextervsghett-abottleofpill.rbs) — 138 BPM · origem: Hard Techno Schranz · pasta
 - [Dhamika-CarpeDiem.rbs](Hard%20Techno%20Schranz/Dhamika-CarpeDiem.rbs) — 155 BPM · origem: Hard Techno Schranz · pasta
 - [Dhamika-ColdWinterDay.rbs](Hard%20Techno%20Schranz/Dhamika-ColdWinterDay.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [Dhamika-TimeForChanges.rbs](Hard%20Techno%20Schranz/Dhamika-TimeForChanges.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
 - [Dhamika-Unexpected.rbs](Hard%20Techno%20Schranz/Dhamika-Unexpected.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
-- [DiBurn.rbs](Hard%20Techno%20Schranz/DiBurn.rbs) — 126 BPM · origem: Hard Techno Schranz · pasta
 - [Die Herdplatte.rbs](Hard%20Techno%20Schranz/Die%20Herdplatte.rbs) — 166 BPM · origem: Hard Techno Schranz · pasta
 - [dieingplanet.rbs](Hard%20Techno%20Schranz/dieingplanet.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
 - [DigEerieDoo.rbs](Hard%20Techno%20Schranz/DigEerieDoo.rbs) · origem: Hard Techno Schranz · pasta
@@ -2741,7 +2714,6 @@ songs/
 - [discoteka.rbs](Hard%20Techno%20Schranz/discoteka.rbs) — 135 BPM · origem: Hard Techno Schranz · pasta
 - [distortion.rbs](Hard%20Techno%20Schranz/distortion.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [Divine_Radian-openforprojec.rbs](Hard%20Techno%20Schranz/Divine_Radian-openforprojec.rbs) — 142 BPM · origem: Hard Techno Schranz · pasta
-- [Dizzybeat-The Pursuit of Ecstacy.rbs](Hard%20Techno%20Schranz/Dizzybeat-The%20Pursuit%20of%20Ecstacy.rbs) — 136 BPM · origem: Hard Techno Schranz · pasta
 - [DJ593-Degenerate.rbs](Hard%20Techno%20Schranz/DJ593-Degenerate.rbs) — 146 BPM · origem: Hard Techno Schranz · pasta
 - [DjArtis-Sweepster1.rbs](Hard%20Techno%20Schranz/DjArtis-Sweepster1.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [DJBrain-LatxCity.rbs](Hard%20Techno%20Schranz/DJBrain-LatxCity.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
@@ -2756,7 +2728,6 @@ songs/
 - [DjElemental-BlackHoletunnel.rbs](Hard%20Techno%20Schranz/DjElemental-BlackHoletunnel.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
 - [DjElemental-MisticFrenzy.rbs](Hard%20Techno%20Schranz/DjElemental-MisticFrenzy.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
 - [DjElemental-MorphAse.rbs](Hard%20Techno%20Schranz/DjElemental-MorphAse.rbs) — 160 BPM · origem: Hard Techno Schranz · pasta
-- [DjElemental-PhobiaA.rbs](Hard%20Techno%20Schranz/DjElemental-PhobiaA.rbs) — 160 BPM · origem: Hard Techno Schranz · pasta
 - [DjEllipse-TheTitanProject.rbs](Hard%20Techno%20Schranz/DjEllipse-TheTitanProject.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [DJFranklin-Confusion.rbs](Hard%20Techno%20Schranz/DJFranklin-Confusion.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [DJFranklin-Danceworld.rbs](Hard%20Techno%20Schranz/DJFranklin-Danceworld.rbs) — 145 BPM · origem: Hard Techno Schranz · pasta
@@ -2772,17 +2743,13 @@ songs/
 - [DJKami-UltraKnife.rbs](Hard%20Techno%20Schranz/DJKami-UltraKnife.rbs) — 153 BPM · origem: Hard Techno Schranz · pasta
 - [DJKami-Youknowitstruesweetm.rbs](Hard%20Techno%20Schranz/DJKami-Youknowitstruesweetm.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [DJKami-Zindgi.rbs](Hard%20Techno%20Schranz/DJKami-Zindgi.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
-- [DJKamiUnReal-AuralHarmony.rbs](Hard%20Techno%20Schranz/DJKamiUnReal-AuralHarmony.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
-- [DJKamiUnReal-AuralHarmonyv2.rbs](Hard%20Techno%20Schranz/DJKamiUnReal-AuralHarmonyv2.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [DJKhanDJW-SunEnergy.rbs](Hard%20Techno%20Schranz/DJKhanDJW-SunEnergy.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
 - [DjKLaiNiNg-MovingontheTop.rbs](Hard%20Techno%20Schranz/DjKLaiNiNg-MovingontheTop.rbs) — 159 BPM · origem: Hard Techno Schranz · pasta
 - [DJLunacy-breathmyloveshortc.rbs](Hard%20Techno%20Schranz/DJLunacy-breathmyloveshortc.rbs) — 141 BPM · origem: Hard Techno Schranz · pasta
 - [DJLunacy-CelebrateYourRelig.rbs](Hard%20Techno%20Schranz/DJLunacy-CelebrateYourRelig.rbs) — 142 BPM · origem: Hard Techno Schranz · pasta
 - [DJLunacy-HIGHERLEVEL.rbs](Hard%20Techno%20Schranz/DJLunacy-HIGHERLEVEL.rbs) — 142 BPM · origem: Hard Techno Schranz · pasta
 - [DJLunacy-TheWayWeGo.rbs](Hard%20Techno%20Schranz/DJLunacy-TheWayWeGo.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
-- [djmadboysid-JourneytotheUnh.rbs](Hard%20Techno%20Schranz/djmadboysid-JourneytotheUnh.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [djmadboysid-MindlessTimeTra.rbs](Hard%20Techno%20Schranz/djmadboysid-MindlessTimeTra.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
-- [DJManne-SyntheticDreams.rbs](Hard%20Techno%20Schranz/DJManne-SyntheticDreams.rbs) — 133 BPM · origem: Hard Techno Schranz · pasta
 - [djmarlboro-demosong.rbs](Hard%20Techno%20Schranz/djmarlboro-demosong.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [djmarlboro-sun2000.rbs](Hard%20Techno%20Schranz/djmarlboro-sun2000.rbs) — 145 BPM · origem: Hard Techno Schranz · pasta
 - [DJPetrolium-wee.rbs](Hard%20Techno%20Schranz/DJPetrolium-wee.rbs) — 170 BPM · origem: Hard Techno Schranz · pasta
@@ -2801,7 +2768,6 @@ songs/
 - [DJSummerstream-AirFlight.rbs](Hard%20Techno%20Schranz/DJSummerstream-AirFlight.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [DJTjocksmock-Gubbfettuppjob.rbs](Hard%20Techno%20Schranz/DJTjocksmock-Gubbfettuppjob.rbs) — 128 BPM · origem: Hard Techno Schranz · pasta
 - [DJTjocksmock-TerryEricsson.rbs](Hard%20Techno%20Schranz/DJTjocksmock-TerryEricsson.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
-- [DjVision-IDontKnowWhatitis.rbs](Hard%20Techno%20Schranz/DjVision-IDontKnowWhatitis.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [djvision-loneliness.rbs](Hard%20Techno%20Schranz/djvision-loneliness.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [DjVision-MidnightExpress.rbs](Hard%20Techno%20Schranz/DjVision-MidnightExpress.rbs) — 135 BPM · origem: Hard Techno Schranz · pasta
 - [DjVision-Resurrection.rbs](Hard%20Techno%20Schranz/DjVision-Resurrection.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
@@ -2840,9 +2806,7 @@ songs/
 - [Drulla.rbs](Hard%20Techno%20Schranz/Drulla.rbs) · origem: Hard Techno Schranz · pasta
 - [DrumMachine.rbs](Hard%20Techno%20Schranz/DrumMachine.rbs) — 182 BPM · origem: Hard Techno Schranz · pasta
 - [Drummin.rbs](Hard%20Techno%20Schranz/Drummin.rbs) · origem: Hard Techno Schranz · pasta
-- [drumudriver-drum1.rbs](Hard%20Techno%20Schranz/drumudriver-drum1.rbs) — 138 BPM · origem: Hard Techno Schranz · pasta
 - [dtr-THEREBIRTHWAY.rbs](Hard%20Techno%20Schranz/dtr-THEREBIRTHWAY.rbs) — 170 BPM · origem: Hard Techno Schranz · pasta
-- [DubmasterG-WideWorld.rbs](Hard%20Techno%20Schranz/DubmasterG-WideWorld.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [duma.rbs](Hard%20Techno%20Schranz/duma.rbs) · origem: Hard Techno Schranz · pasta
 - [DUSK.rbs](Hard%20Techno%20Schranz/DUSK.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [DWM-Peanuts.rbs](Hard%20Techno%20Schranz/DWM-Peanuts.rbs) — 156 BPM · origem: Hard Techno Schranz · pasta
@@ -2850,7 +2814,6 @@ songs/
 - [eamv-FreeJazz.rbs](Hard%20Techno%20Schranz/eamv-FreeJazz.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [eamv-OManipulador.rbs](Hard%20Techno%20Schranz/eamv-OManipulador.rbs) — 129 BPM · origem: Hard Techno Schranz · pasta
 - [Early_Summer.rbs](Hard%20Techno%20Schranz/Early_Summer.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
-- [Earth_3000.rbs](Hard%20Techno%20Schranz/Earth_3000.rbs) — 166 BPM · origem: Hard Techno Schranz · pasta
 - [easier_faster_is_shorter.rbs](Hard%20Techno%20Schranz/easier_faster_is_shorter.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [Easy Way - Goldio.rbs](Hard%20Techno%20Schranz/Easy%20Way%20-%20Goldio.rbs) · origem: Hard Techno Schranz · pasta
 - [Echo_of_Love.rbs](Hard%20Techno%20Schranz/Echo_of_Love.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
@@ -2870,7 +2833,6 @@ songs/
 - [Ehring-Drop.rbs](Hard%20Techno%20Schranz/Ehring-Drop.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [Ehring-Drop2.rbs](Hard%20Techno%20Schranz/Ehring-Drop2.rbs) — 142 BPM · origem: Hard Techno Schranz · pasta
 - [Eiertanz.rbs](Hard%20Techno%20Schranz/Eiertanz.rbs) · origem: Hard Techno Schranz · pasta
-- [ej404-death.rbs](Hard%20Techno%20Schranz/ej404-death.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [ej404-rebirth.rbs](Hard%20Techno%20Schranz/ej404-rebirth.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [EK-connecting269.rbs](Hard%20Techno%20Schranz/EK-connecting269.rbs) — 142 BPM · origem: Hard Techno Schranz · pasta
 - [EK-EKblueDrive_III.rbs](Hard%20Techno%20Schranz/EK-EKblueDrive_III.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
@@ -2888,10 +2850,7 @@ songs/
 - [emceewang-chilloutbreaker.rbs](Hard%20Techno%20Schranz/emceewang-chilloutbreaker.rbs) — 165 BPM · origem: Hard Techno Schranz · pasta
 - [emceewang-list.rbs](Hard%20Techno%20Schranz/emceewang-list.rbs) — 152 BPM · origem: Hard Techno Schranz · pasta
 - [Emdot-Necrovoltage.rbs](Hard%20Techno%20Schranz/Emdot-Necrovoltage.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
-- [Emdot-Spelunktishous.rbs](Hard%20Techno%20Schranz/Emdot-Spelunktishous.rbs) — 108 BPM · origem: Hard Techno Schranz · pasta
 - [emilnitrate-ISeeYou.rbs](Hard%20Techno%20Schranz/emilnitrate-ISeeYou.rbs) — 138 BPM · origem: Hard Techno Schranz · pasta
-- [emilnitrate-LetsSeeWhatHapp.rbs](Hard%20Techno%20Schranz/emilnitrate-LetsSeeWhatHapp.rbs) — 125 BPM · origem: Hard Techno Schranz · pasta
-- [emilnitrate-Phreak.rbs](Hard%20Techno%20Schranz/emilnitrate-Phreak.rbs) — 125 BPM · origem: Hard Techno Schranz · pasta
 - [EnergY TrAiN.rbs](Hard%20Techno%20Schranz/EnergY%20TrAiN.rbs) — 152 BPM · origem: Hard Techno Schranz · pasta
 - [ENERGY.rbs](Hard%20Techno%20Schranz/ENERGY.rbs) — 160 BPM · origem: Hard Techno Schranz · pasta
 - [Energy_2001.rbs](Hard%20Techno%20Schranz/Energy_2001.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
@@ -2909,19 +2868,13 @@ songs/
 - [EreminEdik-Kochari.rbs](Hard%20Techno%20Schranz/EreminEdik-Kochari.rbs) — 165 BPM · origem: Hard Techno Schranz · pasta
 - [EreminEdik-TikTilDance.rbs](Hard%20Techno%20Schranz/EreminEdik-TikTilDance.rbs) — 155 BPM · origem: Hard Techno Schranz · pasta
 - [Estie Louder.rbs](Hard%20Techno%20Schranz/Estie%20Louder.rbs) · origem: Hard Techno Schranz · pasta
-- [et2000.rbs](Hard%20Techno%20Schranz/et2000.rbs) — 126 BPM · origem: Hard Techno Schranz · pasta
 - [Eternal Darkness - Robert van Dijk.rbs](Hard%20Techno%20Schranz/Eternal%20Darkness%20-%20Robert%20van%20Dijk.rbs) · origem: Hard Techno Schranz · pasta
-- [etronic-Oslo8Solo.rbs](Hard%20Techno%20Schranz/etronic-Oslo8Solo.rbs) — 132 BPM · origem: Hard Techno Schranz · pasta
-- [etronic-unlove.rbs](Hard%20Techno%20Schranz/etronic-unlove.rbs) — 128 BPM · origem: Hard Techno Schranz · pasta
 - [euroenergy.rbs](Hard%20Techno%20Schranz/euroenergy.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
 - [EuroPopPartI - Thies 'I-Go' Edeling.rbs](Hard%20Techno%20Schranz/EuroPopPartI%20-%20Thies%20%27I-Go%27%20Edeling.rbs) · origem: Hard Techno Schranz · pasta
 - [EuroPro.rbs](Hard%20Techno%20Schranz/EuroPro.rbs) — 139 BPM · origem: Hard Techno Schranz · pasta
 - [Evolution III.rbs](Hard%20Techno%20Schranz/Evolution%20III.rbs) · origem: Hard Techno Schranz · pasta
 - [Ex-Geoid.rbs](Hard%20Techno%20Schranz/Ex-Geoid.rbs) · origem: Hard Techno Schranz · pasta
-- [Ex2k-BeyondtheHorizon.rbs](Hard%20Techno%20Schranz/Ex2k-BeyondtheHorizon.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
-- [Ex2k-Deliverance.rbs](Hard%20Techno%20Schranz/Ex2k-Deliverance.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
 - [Ex2k-Vindicated.rbs](Hard%20Techno%20Schranz/Ex2k-Vindicated.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
-- [eXitus-SoulofaMachine.rbs](Hard%20Techno%20Schranz/eXitus-SoulofaMachine.rbs) — 160 BPM · origem: Hard Techno Schranz · pasta
 - [Expander.rbs](Hard%20Techno%20Schranz/Expander.rbs) · origem: Hard Techno Schranz · pasta
 - [Experimental.rbs](Hard%20Techno%20Schranz/Experimental.rbs) · origem: Hard Techno Schranz · pasta
 - [eXTRATERRESTRiAl sYMPHONy.rbs](Hard%20Techno%20Schranz/eXTRATERRESTRiAl%20sYMPHONy.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
@@ -2952,7 +2905,6 @@ songs/
 - [Flatland.rbs](Hard%20Techno%20Schranz/Flatland.rbs) · origem: Hard Techno Schranz · pasta
 - [FLATLINERS.rbs](Hard%20Techno%20Schranz/FLATLINERS.rbs) · origem: Hard Techno Schranz · pasta
 - [Flight.rbs](Hard%20Techno%20Schranz/Flight.rbs) · origem: Hard Techno Schranz · pasta
-- [FlipDog-LifeofCorrigan.rbs](Hard%20Techno%20Schranz/FlipDog-LifeofCorrigan.rbs) — 132 BPM · origem: Hard Techno Schranz · pasta
 - [Float.rbs](Hard%20Techno%20Schranz/Float.rbs) · origem: Hard Techno Schranz · pasta
 - [Floating.rbs](Hard%20Techno%20Schranz/Floating.rbs) — 130 BPM · origem: Hard Techno Schranz · pasta
 - [Flooming.rbs](Hard%20Techno%20Schranz/Flooming.rbs) · origem: Hard Techno Schranz · pasta
@@ -2975,38 +2927,30 @@ songs/
 - [foulalander-BASSTRIBE.rbs](Hard%20Techno%20Schranz/foulalander-BASSTRIBE.rbs) — 136 BPM · origem: Hard Techno Schranz · pasta
 - [foulalander-Crux.rbs](Hard%20Techno%20Schranz/foulalander-Crux.rbs) — 131 BPM · origem: Hard Techno Schranz · pasta
 - [foulalander-Cyrix.rbs](Hard%20Techno%20Schranz/foulalander-Cyrix.rbs) — 135 BPM · origem: Hard Techno Schranz · pasta
-- [foulalander-DBkommt.rbs](Hard%20Techno%20Schranz/foulalander-DBkommt.rbs) — 152 BPM · origem: Hard Techno Schranz · pasta
 - [foulalander-Harm.rbs](Hard%20Techno%20Schranz/foulalander-Harm.rbs) — 136 BPM · origem: Hard Techno Schranz · pasta
 - [foulalander-Macro.rbs](Hard%20Techno%20Schranz/foulalander-Macro.rbs) — 138 BPM · origem: Hard Techno Schranz · pasta
 - [foulalander-Magnata.rbs](Hard%20Techno%20Schranz/foulalander-Magnata.rbs) — 134 BPM · origem: Hard Techno Schranz · pasta
 - [foulalander-Molan.rbs](Hard%20Techno%20Schranz/foulalander-Molan.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
-- [foulalander-monojunk.rbs](Hard%20Techno%20Schranz/foulalander-monojunk.rbs) — 137 BPM · origem: Hard Techno Schranz · pasta
 - [foulalander-Mutar.rbs](Hard%20Techno%20Schranz/foulalander-Mutar.rbs) — 146 BPM · origem: Hard Techno Schranz · pasta
 - [foulalander-Racoon.rbs](Hard%20Techno%20Schranz/foulalander-Racoon.rbs) — 138 BPM · origem: Hard Techno Schranz · pasta
 - [foulalander-Rust.rbs](Hard%20Techno%20Schranz/foulalander-Rust.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [foulalander-Rustrmx.rbs](Hard%20Techno%20Schranz/foulalander-Rustrmx.rbs) — 138 BPM · origem: Hard Techno Schranz · pasta
 - [foulalander-Sitmod.rbs](Hard%20Techno%20Schranz/foulalander-Sitmod.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
-- [foulalander-Trium.rbs](Hard%20Techno%20Schranz/foulalander-Trium.rbs) — 129 BPM · origem: Hard Techno Schranz · pasta
 - [foulalander-Trop.rbs](Hard%20Techno%20Schranz/foulalander-Trop.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
-- [foulalander-Valron.rbs](Hard%20Techno%20Schranz/foulalander-Valron.rbs) — 139 BPM · origem: Hard Techno Schranz · pasta
 - [foulalander-Zotak.rbs](Hard%20Techno%20Schranz/foulalander-Zotak.rbs) — 135 BPM · origem: Hard Techno Schranz · pasta
 - [Frankey.rbs](Hard%20Techno%20Schranz/Frankey.rbs) · origem: Hard Techno Schranz · pasta
 - [Fredom in a Natural World-(by Dj D).rbs](Hard%20Techno%20Schranz/Fredom%20in%20a%20Natural%20World-%28by%20Dj%20D%29.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [FriendsofoLO-JoJosPowerbing.rbs](Hard%20Techno%20Schranz/FriendsofoLO-JoJosPowerbing.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [FriendsofoLO-Oxm25rmx.rbs](Hard%20Techno%20Schranz/FriendsofoLO-Oxm25rmx.rbs) — 148 BPM · origem: Hard Techno Schranz · pasta
-- [FriendsofoLO-SecretSunoLOsN.rbs](Hard%20Techno%20Schranz/FriendsofoLO-SecretSunoLOsN.rbs) — 131 BPM · origem: Hard Techno Schranz · pasta
 - [Fritz - Dirk Buerger.rbs](Hard%20Techno%20Schranz/Fritz%20-%20Dirk%20Buerger.rbs) · origem: Hard Techno Schranz · pasta
 - [Frostyrb2.rbs](Hard%20Techno%20Schranz/Frostyrb2.rbs) — 250 BPM · origem: Hard Techno Schranz · pasta
 - [Fudge-AlaskanSky.rbs](Hard%20Techno%20Schranz/Fudge-AlaskanSky.rbs) — 132 BPM · origem: Hard Techno Schranz · pasta
 - [FullOn.rbs](Hard%20Techno%20Schranz/FullOn.rbs) · origem: Hard Techno Schranz · pasta
 - [Fumestic.rbs](Hard%20Techno%20Schranz/Fumestic.rbs) · origem: Hard Techno Schranz · pasta
-- [Funkie Fresh.rbs](Hard%20Techno%20Schranz/Funkie%20Fresh.rbs) — 116 BPM · origem: Hard Techno Schranz · pasta
 - [Funkorama.rbs](Hard%20Techno%20Schranz/Funkorama.rbs) · origem: Hard Techno Schranz · pasta
 - [funkpeff.rbs](Hard%20Techno%20Schranz/funkpeff.rbs) · origem: Hard Techno Schranz · pasta
 - [funkphen.rbs](Hard%20Techno%20Schranz/funkphen.rbs) · origem: Hard Techno Schranz · pasta
 - [FunkyDipSausAfterABadMeal.rbs](Hard%20Techno%20Schranz/FunkyDipSausAfterABadMeal.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
-- [Funny Bone.rbs](Hard%20Techno%20Schranz/Funny%20Bone.rbs) — 138 BPM · origem: Hard Techno Schranz · pasta
-- [Fusion-FeverishPace.rbs](Hard%20Techno%20Schranz/Fusion-FeverishPace.rbs) — 160 BPM · origem: Hard Techno Schranz · pasta
 - [Fusion-kewlnamehere.rbs](Hard%20Techno%20Schranz/Fusion-kewlnamehere.rbs) — 160 BPM · origem: Hard Techno Schranz · pasta
 - [Futura - Luis Fernández.rbs](Hard%20Techno%20Schranz/Futura%20-%20Luis%20Fern%C3%A1ndez.rbs) · origem: Hard Techno Schranz · pasta
 - [G-DuB.....Glycose!!.rbs](Hard%20Techno%20Schranz/G-DuB.....Glycose%21%21.rbs) · origem: Hard Techno Schranz · pasta
@@ -3039,22 +2983,15 @@ songs/
 - [Ghosts.rbs](Hard%20Techno%20Schranz/Ghosts.rbs) · origem: Hard Techno Schranz · pasta
 - [GINYU-PsylicibeVibe.rbs](Hard%20Techno%20Schranz/GINYU-PsylicibeVibe.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
 - [GINYU-Quantiplexer.rbs](Hard%20Techno%20Schranz/GINYU-Quantiplexer.rbs) — 130 BPM · origem: Hard Techno Schranz · pasta
-- [GINYU-SpacetafarianK2mix.rbs](Hard%20Techno%20Schranz/GINYU-SpacetafarianK2mix.rbs) — 85 BPM · origem: Hard Techno Schranz · pasta
 - [GiovanniC-the2ndReBirth.rbs](Hard%20Techno%20Schranz/GiovanniC-the2ndReBirth.rbs) — 155 BPM · origem: Hard Techno Schranz · pasta
 - [Gizmo.rbs](Hard%20Techno%20Schranz/Gizmo.rbs) · origem: Hard Techno Schranz · pasta
-- [glaxxo-fastsalbutamol.rbs](Hard%20Techno%20Schranz/glaxxo-fastsalbutamol.rbs) — 124 BPM · origem: Hard Techno Schranz · pasta
 - [GLl-0K 2003.rbs](Hard%20Techno%20Schranz/GLl-0K%202003.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [gn0me-riseagain.rbs](Hard%20Techno%20Schranz/gn0me-riseagain.rbs) — 130 BPM · origem: Hard Techno Schranz · pasta
-- [gn0me-russianwinter.rbs](Hard%20Techno%20Schranz/gn0me-russianwinter.rbs) — 180 BPM · origem: Hard Techno Schranz · pasta
-- [gn0me-theugly.rbs](Hard%20Techno%20Schranz/gn0me-theugly.rbs) — 191 BPM · origem: Hard Techno Schranz · pasta
-- [gn0me-wakinghours.rbs](Hard%20Techno%20Schranz/gn0me-wakinghours.rbs) — 151 BPM · origem: Hard Techno Schranz · pasta
 - [go_home.rbs](Hard%20Techno%20Schranz/go_home.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
 - [Goaphenia92nd.rbs](Hard%20Techno%20Schranz/Goaphenia92nd.rbs) · origem: Hard Techno Schranz · pasta
 - [GodRestYeMerryGentlemen.rbs](Hard%20Techno%20Schranz/GodRestYeMerryGentlemen.rbs) — 160 BPM · origem: Hard Techno Schranz · pasta
-- [Goerch-BlackMoon.rbs](Hard%20Techno%20Schranz/Goerch-BlackMoon.rbs) — 155 BPM · origem: Hard Techno Schranz · pasta
 - [GoldCode-ToTheClub.rbs](Hard%20Techno%20Schranz/GoldCode-ToTheClub.rbs) — 135 BPM · origem: Hard Techno Schranz · pasta
 - [GoMike.rbs](Hard%20Techno%20Schranz/GoMike.rbs) · origem: Hard Techno Schranz · pasta
-- [gonna_make_you_sweat.rbs](Hard%20Techno%20Schranz/gonna_make_you_sweat.rbs) — 114 BPM · origem: Hard Techno Schranz · pasta
 - [Good King Wensceslas.rbs](Hard%20Techno%20Schranz/Good%20King%20Wensceslas.rbs) — 152 BPM · origem: Hard Techno Schranz · pasta
 - [GoodOlBoys.rbs](Hard%20Techno%20Schranz/GoodOlBoys.rbs) · origem: Hard Techno Schranz · pasta
 - [Gravitational Entry.rbs](Hard%20Techno%20Schranz/Gravitational%20Entry.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
@@ -3069,7 +3006,6 @@ songs/
 - [groovechild-discordiatweake.rbs](Hard%20Techno%20Schranz/groovechild-discordiatweake.rbs) — 135 BPM · origem: Hard Techno Schranz · pasta
 - [groovechild-shadowform.rbs](Hard%20Techno%20Schranz/groovechild-shadowform.rbs) — 139 BPM · origem: Hard Techno Schranz · pasta
 - [groovechild-skyslap.rbs](Hard%20Techno%20Schranz/groovechild-skyslap.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
-- [groovechild-spaceface.rbs](Hard%20Techno%20Schranz/groovechild-spaceface.rbs) — 129 BPM · origem: Hard Techno Schranz · pasta
 - [GrooveX.rbs](Hard%20Techno%20Schranz/GrooveX.rbs) · origem: Hard Techno Schranz · pasta
 - [GrooveZapper.rbs](Hard%20Techno%20Schranz/GrooveZapper.rbs) · origem: Hard Techno Schranz · pasta
 - [Gundolf-NoSpecificTitle.rbs](Hard%20Techno%20Schranz/Gundolf-NoSpecificTitle.rbs) — 145 BPM · origem: Hard Techno Schranz · pasta
@@ -3097,9 +3033,7 @@ songs/
 - [Honey chase.rbs](Hard%20Techno%20Schranz/Honey%20chase.rbs) — 160 BPM · origem: Hard Techno Schranz · pasta
 - [Hop Scotch.rbs](Hard%20Techno%20Schranz/Hop%20Scotch.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [hope.rbs](Hard%20Techno%20Schranz/hope.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
-- [hostile [suedhang].rbs](Hard%20Techno%20Schranz/hostile%20%5Bsuedhang%5D.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [HOSTILE.rbs](Hard%20Techno%20Schranz/HOSTILE.rbs) · origem: Hard Techno Schranz · pasta
-- [Hour wasted.rbs](Hard%20Techno%20Schranz/Hour%20wasted.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [HuffWuff.rbs](Hard%20Techno%20Schranz/HuffWuff.rbs) · origem: Hard Techno Schranz · pasta
 - [Hyper_Force.rbs](Hard%20Techno%20Schranz/Hyper_Force.rbs) — 141 BPM · origem: Hard Techno Schranz · pasta
 - [Hypno Velocity.rbs](Hard%20Techno%20Schranz/Hypno%20Velocity.rbs) · origem: Hard Techno Schranz · pasta
@@ -3109,7 +3043,6 @@ songs/
 - [HySpin-Mindgames.rbs](Hard%20Techno%20Schranz/HySpin-Mindgames.rbs) — 155 BPM · origem: Hard Techno Schranz · pasta
 - [I feel love - Moses.rbs](Hard%20Techno%20Schranz/I%20feel%20love%20-%20Moses.rbs) · origem: Hard Techno Schranz · pasta
 - [I'm gorgeous!.rbs](Hard%20Techno%20Schranz/I%27m%20gorgeous%21.rbs) · origem: Hard Techno Schranz · pasta
-- [I'm out of sync.rbs](Hard%20Techno%20Schranz/I%27m%20out%20of%20sync.rbs) — 126 BPM · origem: Hard Techno Schranz · pasta
 - [Icetwea - Tronix.rbs](Hard%20Techno%20Schranz/Icetwea%20-%20Tronix.rbs) · origem: Hard Techno Schranz · pasta
 - [IchFressEuchAusDerHand.rbs](Hard%20Techno%20Schranz/IchFressEuchAusDerHand.rbs) · origem: Hard Techno Schranz · pasta
 - [id-condition1.rbs](Hard%20Techno%20Schranz/id-condition1.rbs) — 141 BPM · origem: Hard Techno Schranz · pasta
@@ -3120,14 +3053,11 @@ songs/
 - [id-stresshead.rbs](Hard%20Techno%20Schranz/id-stresshead.rbs) — 139 BPM · origem: Hard Techno Schranz · pasta
 - [id-thunderbox.rbs](Hard%20Techno%20Schranz/id-thunderbox.rbs) — 142 BPM · origem: Hard Techno Schranz · pasta
 - [idlebumski-Fong.rbs](Hard%20Techno%20Schranz/idlebumski-Fong.rbs) — 139 BPM · origem: Hard Techno Schranz · pasta
-- [idlebumski-Ponsonby.rbs](Hard%20Techno%20Schranz/idlebumski-Ponsonby.rbs) — 130 BPM · origem: Hard Techno Schranz · pasta
 - [ignition.rbs](Hard%20Techno%20Schranz/ignition.rbs) — 155 BPM · origem: Hard Techno Schranz · pasta
 - [ikki-control.rbs](Hard%20Techno%20Schranz/ikki-control.rbs) — 270 BPM · origem: Hard Techno Schranz · pasta
 - [ikki-loschicosestanbien.rbs](Hard%20Techno%20Schranz/ikki-loschicosestanbien.rbs) — 157 BPM · origem: Hard Techno Schranz · pasta
-- [ikki-melodystar.rbs](Hard%20Techno%20Schranz/ikki-melodystar.rbs) — 128 BPM · origem: Hard Techno Schranz · pasta
 - [implant.rbs](Hard%20Techno%20Schranz/implant.rbs) — 165 BPM · origem: Hard Techno Schranz · pasta
 - [In Finish.rbs](Hard%20Techno%20Schranz/In%20Finish.rbs) · origem: Hard Techno Schranz · pasta
-- [INDIRECT1.rbs](Hard%20Techno%20Schranz/INDIRECT1.rbs) — 125 BPM · origem: Hard Techno Schranz · pasta
 - [Inesthesia.rbs](Hard%20Techno%20Schranz/Inesthesia.rbs) · origem: Hard Techno Schranz · pasta
 - [Inflow.rbs](Hard%20Techno%20Schranz/Inflow.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [Inner-G.rbs](Hard%20Techno%20Schranz/Inner-G.rbs) · origem: Hard Techno Schranz · pasta
@@ -3142,7 +3072,6 @@ songs/
 - [ItXlan-InToTheLight.rbs](Hard%20Techno%20Schranz/ItXlan-InToTheLight.rbs) — 135 BPM · origem: Hard Techno Schranz · pasta
 - [JackPlug-ComputerControlled.rbs](Hard%20Techno%20Schranz/JackPlug-ComputerControlled.rbs) — 160 BPM · origem: Hard Techno Schranz · pasta
 - [JackPlug-threefour.rbs](Hard%20Techno%20Schranz/JackPlug-threefour.rbs) — 152 BPM · origem: Hard Techno Schranz · pasta
-- [JackPlug-VeggieNoodles.rbs](Hard%20Techno%20Schranz/JackPlug-VeggieNoodles.rbs) — 160 BPM · origem: Hard Techno Schranz · pasta
 - [JadE.rbs](Hard%20Techno%20Schranz/JadE.rbs) — 132 BPM · origem: Hard Techno Schranz · pasta
 - [Jalic.rbs](Hard%20Techno%20Schranz/Jalic.rbs) — 126 BPM · origem: Hard Techno Schranz · pasta
 - [jam_x_remix.rbs](Hard%20Techno%20Schranz/jam_x_remix.rbs) — 162 BPM · origem: Hard Techno Schranz · pasta
@@ -3154,20 +3083,17 @@ songs/
 - [jerado-loop2wasct24rmx.rbs](Hard%20Techno%20Schranz/jerado-loop2wasct24rmx.rbs) — 145 BPM · origem: Hard Techno Schranz · pasta
 - [jerado-pushenergy.rbs](Hard%20Techno%20Schranz/jerado-pushenergy.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [jesuspark-harvest.rbs](Hard%20Techno%20Schranz/jesuspark-harvest.rbs) — 168 BPM · origem: Hard Techno Schranz · pasta
-- [jesuspark-suavenavaja.rbs](Hard%20Techno%20Schranz/jesuspark-suavenavaja.rbs) — 162 BPM · origem: Hard Techno Schranz · pasta
 - [Jiggle_Quest.rbs](Hard%20Techno%20Schranz/Jiggle_Quest.rbs) · origem: Hard Techno Schranz · pasta
 - [Jo-L.rbs](Hard%20Techno%20Schranz/Jo-L.rbs) — 170 BPM · origem: Hard Techno Schranz · pasta
 - [JoaoG-malus.rbs](Hard%20Techno%20Schranz/JoaoG-malus.rbs) — 145 BPM · origem: Hard Techno Schranz · pasta
 - [JoaoG-martiansexbaseJ19.rbs](Hard%20Techno%20Schranz/JoaoG-martiansexbaseJ19.rbs) — 145 BPM · origem: Hard Techno Schranz · pasta
 - [JOHNSON.rbs](Hard%20Techno%20Schranz/JOHNSON.rbs) · origem: Hard Techno Schranz · pasta
 - [Join now.rbs](Hard%20Techno%20Schranz/Join%20now.rbs) — 160 BPM · origem: Hard Techno Schranz · pasta
-- [JonE-sleaze_mysta.rbs](Hard%20Techno%20Schranz/JonE-sleaze_mysta.rbs) — 159 BPM · origem: Hard Techno Schranz · pasta
 - [Jook-Brokensky.rbs](Hard%20Techno%20Schranz/Jook-Brokensky.rbs) — 160 BPM · origem: Hard Techno Schranz · pasta
 - [Jossproject-Vortex.rbs](Hard%20Techno%20Schranz/Jossproject-Vortex.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [JourneyMan.rbs](Hard%20Techno%20Schranz/JourneyMan.rbs) · origem: Hard Techno Schranz · pasta
 - [Just 15.rbs](Hard%20Techno%20Schranz/Just%2015.rbs) · origem: Hard Techno Schranz · pasta
 - [Just For Fun.rbs](Hard%20Techno%20Schranz/Just%20For%20Fun.rbs) · origem: Hard Techno Schranz · pasta
-- [Kaeb-Saav.rbs](Hard%20Techno%20Schranz/Kaeb-Saav.rbs) — 130 BPM · origem: Hard Techno Schranz · pasta
 - [Kaizen-FORMLOSA.rbs](Hard%20Techno%20Schranz/Kaizen-FORMLOSA.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [Kandy funk.rbs](Hard%20Techno%20Schranz/Kandy%20funk.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [karma4_1.rbs](Hard%20Techno%20Schranz/karma4_1.rbs) · origem: Hard Techno Schranz · pasta
@@ -3178,7 +3104,6 @@ songs/
 - [Kelltech-OneSongMSMMix.rbs](Hard%20Techno%20Schranz/Kelltech-OneSongMSMMix.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [kemikal3550-kemikalandlawch.rbs](Hard%20Techno%20Schranz/kemikal3550-kemikalandlawch.rbs) — 144 BPM · origem: Hard Techno Schranz · pasta
 - [kemikal3550-kemikalremixlaw.rbs](Hard%20Techno%20Schranz/kemikal3550-kemikalremixlaw.rbs) — 144 BPM · origem: Hard Techno Schranz · pasta
-- [kenada-bigbeatboutie.rbs](Hard%20Techno%20Schranz/kenada-bigbeatboutie.rbs) — 137 BPM · origem: Hard Techno Schranz · pasta
 - [kenada-centerforworldtrade.rbs](Hard%20Techno%20Schranz/kenada-centerforworldtrade.rbs) — 146 BPM · origem: Hard Techno Schranz · pasta
 - [kenada-godeeper.rbs](Hard%20Techno%20Schranz/kenada-godeeper.rbs) — 146 BPM · origem: Hard Techno Schranz · pasta
 - [Kent H.rbs](Hard%20Techno%20Schranz/Kent%20H.rbs) · origem: Hard Techno Schranz · pasta
@@ -3186,8 +3111,6 @@ songs/
 - [Kicker.rbs](Hard%20Techno%20Schranz/Kicker.rbs) · origem: Hard Techno Schranz · pasta
 - [kidshaw-Fragglet.rbs](Hard%20Techno%20Schranz/kidshaw-Fragglet.rbs) — 131 BPM · origem: Hard Techno Schranz · pasta
 - [Killer (PBE mix).rbs](Hard%20Techno%20Schranz/Killer%20%28PBE%20mix%29.rbs) — 158 BPM · origem: Hard Techno Schranz · pasta
-- [Killer RB.rbs](Hard%20Techno%20Schranz/Killer%20RB.rbs) — 118 BPM · origem: Hard Techno Schranz · pasta
-- [Klang-lines.rbs](Hard%20Techno%20Schranz/Klang-lines.rbs) — 97 BPM · origem: Hard Techno Schranz · pasta
 - [Klang-True2U.rbs](Hard%20Techno%20Schranz/Klang-True2U.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [kokolai.rbs](Hard%20Techno%20Schranz/kokolai.rbs) · origem: Hard Techno Schranz · pasta
 - [kolobok.rbs](Hard%20Techno%20Schranz/kolobok.rbs) — 143 BPM · origem: Hard Techno Schranz · pasta
@@ -3204,18 +3127,13 @@ songs/
 - [lateni.rbs](Hard%20Techno%20Schranz/lateni.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [LAW-11thCommandment.rbs](Hard%20Techno%20Schranz/LAW-11thCommandment.rbs) — 151 BPM · origem: Hard Techno Schranz · pasta
 - [LAW-Immortal.rbs](Hard%20Techno%20Schranz/LAW-Immortal.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
-- [LAW-Transcend.rbs](Hard%20Techno%20Schranz/LAW-Transcend.rbs) — 151 BPM · origem: Hard Techno Schranz · pasta
-- [lawremixes-transcendremix.rbs](Hard%20Techno%20Schranz/lawremixes-transcendremix.rbs) — 151 BPM · origem: Hard Techno Schranz · pasta
 - [LazerBill-AdventisSomniumMi.rbs](Hard%20Techno%20Schranz/LazerBill-AdventisSomniumMi.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
 - [LazerBill-AfternoonInfernoM.rbs](Hard%20Techno%20Schranz/LazerBill-AfternoonInfernoM.rbs) — 170 BPM · origem: Hard Techno Schranz · pasta
 - [LazerBill-BeachedParty.rbs](Hard%20Techno%20Schranz/LazerBill-BeachedParty.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
 - [LazerBill-ImpossiblyDifficu.rbs](Hard%20Techno%20Schranz/LazerBill-ImpossiblyDifficu.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
-- [LazerBill-TheSelkie.rbs](Hard%20Techno%20Schranz/LazerBill-TheSelkie.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
 - [LazerBill-TripZone.rbs](Hard%20Techno%20Schranz/LazerBill-TripZone.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
 - [LazerBill-XanaduProbe.rbs](Hard%20Techno%20Schranz/LazerBill-XanaduProbe.rbs) — 155 BPM · origem: Hard Techno Schranz · pasta
 - [Lefajevy.rbs](Hard%20Techno%20Schranz/Lefajevy.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
-- [Legal34-Marshlands.rbs](Hard%20Techno%20Schranz/Legal34-Marshlands.rbs) — 134 BPM · origem: Hard Techno Schranz · pasta
-- [Legal34-YesIndeed.rbs](Hard%20Techno%20Schranz/Legal34-YesIndeed.rbs) — 155 BPM · origem: Hard Techno Schranz · pasta
 - [lenfantprodige-lamodblue.rbs](Hard%20Techno%20Schranz/lenfantprodige-lamodblue.rbs) — 135 BPM · origem: Hard Techno Schranz · pasta
 - [let down alone glissade.rbs](Hard%20Techno%20Schranz/let%20down%20alone%20glissade.rbs) — 130 BPM · origem: Hard Techno Schranz · pasta
 - [Letitsrb.rbs](Hard%20Techno%20Schranz/Letitsrb.rbs) — 165 BPM · origem: Hard Techno Schranz · pasta
@@ -3225,9 +3143,7 @@ songs/
 - [Lillis-Wigwam.rbs](Hard%20Techno%20Schranz/Lillis-Wigwam.rbs) — 155 BPM · origem: Hard Techno Schranz · pasta
 - [LiquidSpace.rbs](Hard%20Techno%20Schranz/LiquidSpace.rbs) · origem: Hard Techno Schranz · pasta
 - [Liverish.rbs](Hard%20Techno%20Schranz/Liverish.rbs) · origem: Hard Techno Schranz · pasta
-- [Living On The Ceiling.rbs](Hard%20Techno%20Schranz/Living%20On%20The%20Ceiling.rbs) — 122 BPM · origem: Hard Techno Schranz · pasta
 - [Lnpnew.rbs](Hard%20Techno%20Schranz/Lnpnew.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
-- [Lo-fi Sky High.rbs](Hard%20Techno%20Schranz/Lo-fi%20Sky%20High.rbs) · origem: Hard Techno Schranz · pasta
 - [Locker Bleiben.rbs](Hard%20Techno%20Schranz/Locker%20Bleiben.rbs) · origem: Hard Techno Schranz · pasta
 - [Lockikovski.rbs](Hard%20Techno%20Schranz/Lockikovski.rbs) · origem: Hard Techno Schranz · pasta
 - [Looney Tones.rbs](Hard%20Techno%20Schranz/Looney%20Tones.rbs) · origem: Hard Techno Schranz · pasta
@@ -3256,6 +3172,7 @@ songs/
 - [MARIOS.rbs](Hard%20Techno%20Schranz/MARIOS.rbs) · origem: Hard Techno Schranz · pasta
 - [mashsmelo-AnotherWorld.rbs](Hard%20Techno%20Schranz/mashsmelo-AnotherWorld.rbs) — 165 BPM · origem: Hard Techno Schranz · pasta
 - [mashsmelo-BadWater.rbs](Hard%20Techno%20Schranz/mashsmelo-BadWater.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
+- [mashsmelo-Carpia.rbs](Hard%20Techno%20Schranz/mashsmelo-Carpia.rbs) — 170 BPM · origem: Minimal Techno · pontuacao cruzada 20/12/2026
 - [mashsmelo-Colletion.rbs](Hard%20Techno%20Schranz/mashsmelo-Colletion.rbs) — 160 BPM · origem: Hard Techno Schranz · pasta
 - [mashsmelo-DreamingChildren.rbs](Hard%20Techno%20Schranz/mashsmelo-DreamingChildren.rbs) — 155 BPM · origem: Hard Techno Schranz · pasta
 - [mashsmelo-dvigatellpsymix.rbs](Hard%20Techno%20Schranz/mashsmelo-dvigatellpsymix.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
@@ -3263,11 +3180,9 @@ songs/
 - [mashsmelo-ESS.rbs](Hard%20Techno%20Schranz/mashsmelo-ESS.rbs) — 170 BPM · origem: Hard Techno Schranz · pasta
 - [mashsmelo-Givemeyourlife.rbs](Hard%20Techno%20Schranz/mashsmelo-Givemeyourlife.rbs) — 160 BPM · origem: Hard Techno Schranz · pasta
 - [mashsmelo-gravitronparticle.rbs](Hard%20Techno%20Schranz/mashsmelo-gravitronparticle.rbs) — 145 BPM · origem: Hard Techno Schranz · pasta
-- [mashsmelo-HappyNewYearmashe.rbs](Hard%20Techno%20Schranz/mashsmelo-HappyNewYearmashe.rbs) — 200 BPM · origem: Hard Techno Schranz · pasta
 - [mashsmelo-InSplintersOfLigh.rbs](Hard%20Techno%20Schranz/mashsmelo-InSplintersOfLigh.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
 - [mashsmelo-Inthewoodsalone.rbs](Hard%20Techno%20Schranz/mashsmelo-Inthewoodsalone.rbs) — 155 BPM · origem: Hard Techno Schranz · pasta
 - [mashsmelo-Jointpsychomix.rbs](Hard%20Techno%20Schranz/mashsmelo-Jointpsychomix.rbs) — 160 BPM · origem: Hard Techno Schranz · pasta
-- [mashsmelo-Jojospowermashedi.rbs](Hard%20Techno%20Schranz/mashsmelo-Jojospowermashedi.rbs) — 133 BPM · origem: Hard Techno Schranz · pasta
 - [mashsmelo-junglrobotomixmas.rbs](Hard%20Techno%20Schranz/mashsmelo-junglrobotomixmas.rbs) — 160 BPM · origem: Hard Techno Schranz · pasta
 - [mashsmelo-LockInTarget.rbs](Hard%20Techno%20Schranz/mashsmelo-LockInTarget.rbs) — 160 BPM · origem: Hard Techno Schranz · pasta
 - [mashsmelo-longremixHardLove.rbs](Hard%20Techno%20Schranz/mashsmelo-longremixHardLove.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
@@ -3287,7 +3202,6 @@ songs/
 - [masterEQ-STATIKSYs.rbs](Hard%20Techno%20Schranz/masterEQ-STATIKSYs.rbs) — 173 BPM · origem: Hard Techno Schranz · pasta
 - [Mastermind.rbs](Hard%20Techno%20Schranz/Mastermind.rbs) · origem: Hard Techno Schranz · pasta
 - [Mathematical.rbs](Hard%20Techno%20Schranz/Mathematical.rbs) · origem: Hard Techno Schranz · pasta
-- [MATRIX.rbs](Hard%20Techno%20Schranz/MATRIX.rbs) — 156 BPM · origem: Hard Techno Schranz · pasta
 - [Mattondamusic-BuddhaRose.rbs](Hard%20Techno%20Schranz/Mattondamusic-BuddhaRose.rbs) — 146 BPM · origem: Hard Techno Schranz · pasta
 - [Max07-episode0002.rbs](Hard%20Techno%20Schranz/Max07-episode0002.rbs) — 148 BPM · origem: Hard Techno Schranz · pasta
 - [May_be.rbs](Hard%20Techno%20Schranz/May_be.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
@@ -3310,9 +3224,6 @@ songs/
 - [MHTec-TheLastGate.rbs](Hard%20Techno%20Schranz/MHTec-TheLastGate.rbs) — 152 BPM · origem: Hard Techno Schranz · pasta
 - [Michelangelo-Nebula.rbs](Hard%20Techno%20Schranz/Michelangelo-Nebula.rbs) — 155 BPM · origem: Hard Techno Schranz · pasta
 - [Michelangelo-TheSpicemustfl.rbs](Hard%20Techno%20Schranz/Michelangelo-TheSpicemustfl.rbs) — 145 BPM · origem: Hard Techno Schranz · pasta
-- [Micromat-Decisions.rbs](Hard%20Techno%20Schranz/Micromat-Decisions.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
-- [Micromat-E.rbs](Hard%20Techno%20Schranz/Micromat-E.rbs) — 135 BPM · origem: Hard Techno Schranz · pasta
-- [Micromat-tiredbuthappy.rbs](Hard%20Techno%20Schranz/Micromat-tiredbuthappy.rbs) — 128 BPM · origem: Hard Techno Schranz · pasta
 - [Micromat-Troublemakers.rbs](Hard%20Techno%20Schranz/Micromat-Troublemakers.rbs) — 185 BPM · origem: Hard Techno Schranz · pasta
 - [MicroscopicDemons.rbs](Hard%20Techno%20Schranz/MicroscopicDemons.rbs) — 129 BPM · origem: Hard Techno Schranz · pasta
 - [Micx - Michael Schober.rbs](Hard%20Techno%20Schranz/Micx%20-%20Michael%20Schober.rbs) · origem: Hard Techno Schranz · pasta
@@ -3324,14 +3235,11 @@ songs/
 - [MikeMalone-IllusiveDreamMCB.rbs](Hard%20Techno%20Schranz/MikeMalone-IllusiveDreamMCB.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [mikey-bitattack.rbs](Hard%20Techno%20Schranz/mikey-bitattack.rbs) — 138 BPM · origem: Hard Techno Schranz · pasta
 - [MinD FLOWer.rbs](Hard%20Techno%20Schranz/MinD%20FLOWer.rbs) · origem: Hard Techno Schranz · pasta
-- [minimod IIIc.rbs](Hard%20Techno%20Schranz/minimod%20IIIc.rbs) — 132 BPM · origem: Hard Techno Schranz · pasta
 - [Miracle Cure.rbs](Hard%20Techno%20Schranz/Miracle%20Cure.rbs) · origem: Hard Techno Schranz · pasta
 - [miraculous_world.rbs](Hard%20Techno%20Schranz/miraculous_world.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
 - [mission possible.rbs](Hard%20Techno%20Schranz/mission%20possible.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
-- [MIv1.rbs](Hard%20Techno%20Schranz/MIv1.rbs) — 120 BPM · origem: Hard Techno Schranz · pasta
 - [MiWi-FunkyPunky.rbs](Hard%20Techno%20Schranz/MiWi-FunkyPunky.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [MiWi-Knallerbsenstrauch.rbs](Hard%20Techno%20Schranz/MiWi-Knallerbsenstrauch.rbs) — 143 BPM · origem: Hard Techno Schranz · pasta
-- [MiWi-LPARADE2000.rbs](Hard%20Techno%20Schranz/MiWi-LPARADE2000.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
 - [MIX-FILES.rbs](Hard%20Techno%20Schranz/MIX-FILES.rbs) · origem: Hard Techno Schranz · pasta
 - [MJGuillaume-Always13.rbs](Hard%20Techno%20Schranz/MJGuillaume-Always13.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
 - [MJGuillaume-DancersinWonder.rbs](Hard%20Techno%20Schranz/MJGuillaume-DancersinWonder.rbs) — 170 BPM · origem: Hard Techno Schranz · pasta
@@ -3354,7 +3262,6 @@ songs/
 - [Mr_nStuff-SidD.rbs](Hard%20Techno%20Schranz/Mr_nStuff-SidD.rbs) — 159 BPM · origem: Hard Techno Schranz · pasta
 - [Mr_nStuff-TinMan.rbs](Hard%20Techno%20Schranz/Mr_nStuff-TinMan.rbs) — 170 BPM · origem: Hard Techno Schranz · pasta
 - [MrPsycho-EmpireoftheSun.rbs](Hard%20Techno%20Schranz/MrPsycho-EmpireoftheSun.rbs) — 145 BPM · origem: Hard Techno Schranz · pasta
-- [MrPsycho-FeelTheBazz.rbs](Hard%20Techno%20Schranz/MrPsycho-FeelTheBazz.rbs) — 155 BPM · origem: Hard Techno Schranz · pasta
 - [MrPsycho-FirstWave.rbs](Hard%20Techno%20Schranz/MrPsycho-FirstWave.rbs) — 147 BPM · origem: Hard Techno Schranz · pasta
 - [MrPsycho-misbehaviour.rbs](Hard%20Techno%20Schranz/MrPsycho-misbehaviour.rbs) — 145 BPM · origem: Hard Techno Schranz · pasta
 - [MrPsycho-PaceMaker.rbs](Hard%20Techno%20Schranz/MrPsycho-PaceMaker.rbs) — 147 BPM · origem: Hard Techno Schranz · pasta
@@ -3374,9 +3281,7 @@ songs/
 - [MS860-Razy_Beat338.rbs](Hard%20Techno%20Schranz/MS860-Razy_Beat338.rbs) — 156 BPM · origem: Hard Techno Schranz · pasta
 - [MS920-ElecTrickStar.rbs](Hard%20Techno%20Schranz/MS920-ElecTrickStar.rbs) — 160 BPM · origem: Hard Techno Schranz · pasta
 - [mtak-R4502Deviltail.rbs](Hard%20Techno%20Schranz/mtak-R4502Deviltail.rbs) — 158 BPM · origem: Hard Techno Schranz · pasta
-- [mtak-R4600Flickertail.rbs](Hard%20Techno%20Schranz/mtak-R4600Flickertail.rbs) — 138 BPM · origem: Hard Techno Schranz · pasta
 - [mtak-REmix_The_gang_aliens.rbs](Hard%20Techno%20Schranz/mtak-REmix_The_gang_aliens.rbs) — 164 BPM · origem: Hard Techno Schranz · pasta
-- [Multiball Challenge.rbs](Hard%20Techno%20Schranz/Multiball%20Challenge.rbs) — 132 BPM · origem: Hard Techno Schranz · pasta
 - [murky.rbs](Hard%20Techno%20Schranz/murky.rbs) · origem: Hard Techno Schranz · pasta
 - [My Stupid Cat.rbs](Hard%20Techno%20Schranz/My%20Stupid%20Cat.rbs) · origem: Hard Techno Schranz · pasta
 - [My1st - Nowawes.rbs](Hard%20Techno%20Schranz/My1st%20-%20Nowawes.rbs) · origem: Hard Techno Schranz · pasta
@@ -3392,7 +3297,6 @@ songs/
 - [nateOHven-souporman.rbs](Hard%20Techno%20Schranz/nateOHven-souporman.rbs) — 170 BPM · origem: Hard Techno Schranz · pasta
 - [nateOHven-thenewrobot.rbs](Hard%20Techno%20Schranz/nateOHven-thenewrobot.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
 - [Neonlight-AfternoonInferno3.rbs](Hard%20Techno%20Schranz/Neonlight-AfternoonInferno3.rbs) — 164 BPM · origem: Hard Techno Schranz · pasta
-- [Neonlight-RetroDisco.rbs](Hard%20Techno%20Schranz/Neonlight-RetroDisco.rbs) — 124 BPM · origem: Hard Techno Schranz · pasta
 - [neuroticpl-gyruss.rbs](Hard%20Techno%20Schranz/neuroticpl-gyruss.rbs) — 153 BPM · origem: Hard Techno Schranz · pasta
 - [neuroticpl-xpansion.rbs](Hard%20Techno%20Schranz/neuroticpl-xpansion.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [Neurotribalism.rbs](Hard%20Techno%20Schranz/Neurotribalism.rbs) · origem: Hard Techno Schranz · pasta
@@ -3406,12 +3310,10 @@ songs/
 - [Night Watch.rbs](Hard%20Techno%20Schranz/Night%20Watch.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [Night_Way.rbs](Hard%20Techno%20Schranz/Night_Way.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
 - [Nightflight.rbs](Hard%20Techno%20Schranz/Nightflight.rbs) · origem: Hard Techno Schranz · pasta
-- [No misstake.rbs](Hard%20Techno%20Schranz/No%20misstake.rbs) — 160 BPM · origem: Hard Techno Schranz · pasta
 - [No More.rbs](Hard%20Techno%20Schranz/No%20More.rbs) · origem: Hard Techno Schranz · pasta
 - [No Sun.rbs](Hard%20Techno%20Schranz/No%20Sun.rbs) · origem: Hard Techno Schranz · pasta
 - [No Thrill - Thies 'I-Go' Edeling.rbs](Hard%20Techno%20Schranz/No%20Thrill%20-%20Thies%20%27I-Go%27%20Edeling.rbs) · origem: Hard Techno Schranz · pasta
 - [No XTC with 15.rbs](Hard%20Techno%20Schranz/No%20XTC%20with%2015.rbs) · origem: Hard Techno Schranz · pasta
-- [no_men_of_history.rbs](Hard%20Techno%20Schranz/no_men_of_history.rbs) — 130 BPM · origem: Hard Techno Schranz · pasta
 - [Noizy Bee.rbs](Hard%20Techno%20Schranz/Noizy%20Bee.rbs) — 170 BPM · origem: Hard Techno Schranz · pasta
 - [Nomad Princess.rbs](Hard%20Techno%20Schranz/Nomad%20Princess.rbs) · origem: Hard Techno Schranz · pasta
 - [Noncontrol.rbs](Hard%20Techno%20Schranz/Noncontrol.rbs) · origem: Hard Techno Schranz · pasta
@@ -3428,7 +3330,6 @@ songs/
 - [OdeAnLaraCroft.rbs](Hard%20Techno%20Schranz/OdeAnLaraCroft.rbs) · origem: Hard Techno Schranz · pasta
 - [Odesey - Tronix.rbs](Hard%20Techno%20Schranz/Odesey%20-%20Tronix.rbs) · origem: Hard Techno Schranz · pasta
 - [OINK-littledrumabassboy.rbs](Hard%20Techno%20Schranz/OINK-littledrumabassboy.rbs) — 120 BPM · origem: Hard Techno Schranz · pasta
-- [OINK-Prowler338.rbs](Hard%20Techno%20Schranz/OINK-Prowler338.rbs) — 111 BPM · origem: Hard Techno Schranz · pasta
 - [Old School Student.rbs](Hard%20Techno%20Schranz/Old%20School%20Student.rbs) — 127 BPM · origem: Hard Techno Schranz · pasta
 - [oLO-alertred.rbs](Hard%20Techno%20Schranz/oLO-alertred.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [oLO-amidnightmelody.rbs](Hard%20Techno%20Schranz/oLO-amidnightmelody.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
@@ -3463,24 +3364,18 @@ songs/
 - [oLO-Schwabcars.rbs](Hard%20Techno%20Schranz/oLO-Schwabcars.rbs) — 145 BPM · origem: Hard Techno Schranz · pasta
 - [oLO-SecurityStage1.rbs](Hard%20Techno%20Schranz/oLO-SecurityStage1.rbs) — 128 BPM · origem: Hard Techno Schranz · pasta
 - [oLO-Slushprecut.rbs](Hard%20Techno%20Schranz/oLO-Slushprecut.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
-- [oLO-theDutchexperience.rbs](Hard%20Techno%20Schranz/oLO-theDutchexperience.rbs) — 122 BPM · origem: Hard Techno Schranz · pasta
 - [oLO-Valeris.rbs](Hard%20Techno%20Schranz/oLO-Valeris.rbs) — 152 BPM · origem: Hard Techno Schranz · pasta
-- [oLO-Virtualrealms.rbs](Hard%20Techno%20Schranz/oLO-Virtualrealms.rbs) — 139 BPM · origem: Hard Techno Schranz · pasta
 - [oLO-wonderbar.rbs](Hard%20Techno%20Schranz/oLO-wonderbar.rbs) — 162 BPM · origem: Hard Techno Schranz · pasta
 - [omega.rbs](Hard%20Techno%20Schranz/omega.rbs) — 165 BPM · origem: Hard Techno Schranz · pasta
-- [omega777-timewarp.rbs](Hard%20Techno%20Schranz/omega777-timewarp.rbs) — 157 BPM · origem: Hard Techno Schranz · pasta
 - [Omen Xs.rbs](Hard%20Techno%20Schranz/Omen%20Xs.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
 - [Omen.rbs](Hard%20Techno%20Schranz/Omen.rbs) · origem: Hard Techno Schranz · pasta
 - [Omniphobia.rbs](Hard%20Techno%20Schranz/Omniphobia.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [On The Wings Of Love.rbs](Hard%20Techno%20Schranz/On%20The%20Wings%20Of%20Love.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
-- [One_Day [rebirth-hyperreal-org].rbs](Hard%20Techno%20Schranz/One_Day%20%5Brebirth-hyperreal-org%5D.rbs) — 136 BPM · origem: Hard Techno Schranz · pasta
 - [one_day.rbs](Hard%20Techno%20Schranz/one_day.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
 - [Orange Hyper Spc.rbs](Hard%20Techno%20Schranz/Orange%20Hyper%20Spc.rbs) · origem: Hard Techno Schranz · pasta
-- [Orator.rbs](Hard%20Techno%20Schranz/Orator.rbs) — 130 BPM · origem: Hard Techno Schranz · pasta
 - [orgAniCK.rbs](Hard%20Techno%20Schranz/orgAniCK.rbs) · origem: Hard Techno Schranz · pasta
 - [originalenerg-SonicExperien.rbs](Hard%20Techno%20Schranz/originalenerg-SonicExperien.rbs) — 145 BPM · origem: Hard Techno Schranz · pasta
 - [originalenergy-GrandMal.rbs](Hard%20Techno%20Schranz/originalenergy-GrandMal.rbs) — 142 BPM · origem: Hard Techno Schranz · pasta
-- [Orion - System 2000.rbs](Hard%20Techno%20Schranz/Orion%20-%20System%202000.rbs) — 160 BPM · origem: Hard Techno Schranz · pasta
 - [OS912-shimmer.rbs](Hard%20Techno%20Schranz/OS912-shimmer.rbs) — 151 BPM · origem: Hard Techno Schranz · pasta
 - [OsCiLLoSCopicO PanOraMico.rbs](Hard%20Techno%20Schranz/OsCiLLoSCopicO%20PanOraMico.rbs) · origem: Hard Techno Schranz · pasta
 - [Oslo 1.rbs](Hard%20Techno%20Schranz/Oslo%201.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
@@ -3488,10 +3383,7 @@ songs/
 - [ossoxx130+10.rbs](Hard%20Techno%20Schranz/ossoxx130%2B10.rbs) · origem: Hard Techno Schranz · pasta
 - [ossoxx130.rbs](Hard%20Techno%20Schranz/ossoxx130.rbs) · origem: Hard Techno Schranz · pasta
 - [OSSOXXREMIXX.rbs](Hard%20Techno%20Schranz/OSSOXXREMIXX.rbs) · origem: Hard Techno Schranz · pasta
-- [Our Dreams.rbs](Hard%20Techno%20Schranz/Our%20Dreams.rbs) — 128 BPM · origem: Hard Techno Schranz · pasta
-- [our_life.rbs](Hard%20Techno%20Schranz/our_life.rbs) — 115 BPM · origem: Hard Techno Schranz · pasta
 - [outsider.rbs](Hard%20Techno%20Schranz/outsider.rbs) — 170 BPM · origem: Hard Techno Schranz · pasta
-- [Palm Sunday Tape.rbs](Hard%20Techno%20Schranz/Palm%20Sunday%20Tape.rbs) — 130 BPM · origem: Hard Techno Schranz · pasta
 - [Pandomenia.rbs](Hard%20Techno%20Schranz/Pandomenia.rbs) — 160 BPM · origem: Hard Techno Schranz · pasta
 - [panic.rbs](Hard%20Techno%20Schranz/panic.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [paranoik.rbs](Hard%20Techno%20Schranz/paranoik.rbs) — 143 BPM · origem: Hard Techno Schranz · pasta
@@ -3512,10 +3404,7 @@ songs/
 - [pd136s3D.rbs](Hard%20Techno%20Schranz/pd136s3D.rbs) — 170 BPM · origem: Hard Techno Schranz · pasta
 - [PD201-Strip Slider.rbs](Hard%20Techno%20Schranz/PD201-Strip%20Slider.rbs) — 160 BPM · origem: Hard Techno Schranz · pasta
 - [Peaceful_Harmony2.rbs](Hard%20Techno%20Schranz/Peaceful_Harmony2.rbs) · origem: Hard Techno Schranz · pasta
-- [Peff-I0.rbs](Hard%20Techno%20Schranz/Peff-I0.rbs) — 166 BPM · origem: Hard Techno Schranz · pasta
 - [Peff-Phootoo.rbs](Hard%20Techno%20Schranz/Peff-Phootoo.rbs) — 163 BPM · origem: Hard Techno Schranz · pasta
-- [Peff-TransparentDarkness.rbs](Hard%20Techno%20Schranz/Peff-TransparentDarkness.rbs) — 166 BPM · origem: Hard Techno Schranz · pasta
-- [PeffEdition.rbs](Hard%20Techno%20Schranz/PeffEdition.rbs) — 166 BPM · origem: Hard Techno Schranz · pasta
 - [pentothal-infinity.rbs](Hard%20Techno%20Schranz/pentothal-infinity.rbs) — 153 BPM · origem: Hard Techno Schranz · pasta
 - [Percussive Atack II.rbs](Hard%20Techno%20Schranz/Percussive%20Atack%20II.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [Perfect Cosmic Fuel.rbs](Hard%20Techno%20Schranz/Perfect%20Cosmic%20Fuel.rbs) · origem: Hard Techno Schranz · pasta
@@ -3536,17 +3425,13 @@ songs/
 - [PlanetWobblePart3 - SLiCE & Ola Lindfeldt.rbs](Hard%20Techno%20Schranz/PlanetWobblePart3%20-%20SLiCE%20%26%20Ola%20Lindfeldt.rbs) · origem: Hard Techno Schranz · pasta
 - [Plansch.rbs](Hard%20Techno%20Schranz/Plansch.rbs) · origem: Hard Techno Schranz · pasta
 - [plastinumb-criticalmass.rbs](Hard%20Techno%20Schranz/plastinumb-criticalmass.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
-- [plastinumb-darkmatter.rbs](Hard%20Techno%20Schranz/plastinumb-darkmatter.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [plastinumb-sacer.rbs](Hard%20Techno%20Schranz/plastinumb-sacer.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
-- [plastinumb-supafragiplastil.rbs](Hard%20Techno%20Schranz/plastinumb-supafragiplastil.rbs) — 126 BPM · origem: Hard Techno Schranz · pasta
 - [Platonic Love - Richard Hoffmann.rbs](Hard%20Techno%20Schranz/Platonic%20Love%20-%20Richard%20Hoffmann.rbs) · origem: Hard Techno Schranz · pasta
 - [Plugland.rbs](Hard%20Techno%20Schranz/Plugland.rbs) · origem: Hard Techno Schranz · pasta
-- [Po'dunk.rbs](Hard%20Techno%20Schranz/Po%27dunk.rbs) — 90 BPM · origem: Hard Techno Schranz · pasta
 - [PointZero-UTurn.rbs](Hard%20Techno%20Schranz/PointZero-UTurn.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [PoisonBeat(cut).rbs](Hard%20Techno%20Schranz/PoisonBeat%28cut%29.rbs) — 151 BPM · origem: Hard Techno Schranz · pasta
 - [Popcorn.rbs](Hard%20Techno%20Schranz/Popcorn.rbs) · origem: Hard Techno Schranz · pasta
 - [PopWerk.rbs](Hard%20Techno%20Schranz/PopWerk.rbs) · origem: Hard Techno Schranz · pasta
-- [porquee.rbs](Hard%20Techno%20Schranz/porquee.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [Positron.rbs](Hard%20Techno%20Schranz/Positron.rbs) · origem: Hard Techno Schranz · pasta
 - [Power_Pause.rbs](Hard%20Techno%20Schranz/Power_Pause.rbs) · origem: Hard Techno Schranz · pasta
 - [PreLuDe tO ApoCaLypSe.rbs](Hard%20Techno%20Schranz/PreLuDe%20tO%20ApoCaLypSe.rbs) · origem: Hard Techno Schranz · pasta
@@ -3555,7 +3440,6 @@ songs/
 - [Prey.rbs](Hard%20Techno%20Schranz/Prey.rbs) — 158 BPM · origem: Hard Techno Schranz · pasta
 - [PrimalDistortion-BoneMaker.rbs](Hard%20Techno%20Schranz/PrimalDistortion-BoneMaker.rbs) — 145 BPM · origem: Hard Techno Schranz · pasta
 - [project2.rbs](Hard%20Techno%20Schranz/project2.rbs) — 135 BPM · origem: Hard Techno Schranz · pasta
-- [project3.rbs](Hard%20Techno%20Schranz/project3.rbs) — 135 BPM · origem: Hard Techno Schranz · pasta
 - [projectoperfecto-2.rbs](Hard%20Techno%20Schranz/projectoperfecto-2.rbs) — 135 BPM · origem: Hard Techno Schranz · pasta
 - [prometeo-nostalgia.rbs](Hard%20Techno%20Schranz/prometeo-nostalgia.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [property_of_the_matter.rbs](Hard%20Techno%20Schranz/property_of_the_matter.rbs) · origem: Hard Techno Schranz · pasta
@@ -3578,7 +3462,6 @@ songs/
 - [Pumpin.rbs](Hard%20Techno%20Schranz/Pumpin.rbs) · origem: Hard Techno Schranz · pasta
 - [Puppet Master.rbs](Hard%20Techno%20Schranz/Puppet%20Master.rbs) — 148 BPM · origem: Hard Techno Schranz · pasta
 - [PWEdemo.rbs](Hard%20Techno%20Schranz/PWEdemo.rbs) · origem: Hard Techno Schranz · pasta
-- [Quarantin.rbs](Hard%20Techno%20Schranz/Quarantin.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
 - [Quicktimes.rbs](Hard%20Techno%20Schranz/Quicktimes.rbs) · origem: Hard Techno Schranz · pasta
 - [Qwonty_Xorx.rbs](Hard%20Techno%20Schranz/Qwonty_Xorx.rbs) · origem: Hard Techno Schranz · pasta
 - [R92S.rbs](Hard%20Techno%20Schranz/R92S.rbs) · origem: Hard Techno Schranz · pasta
@@ -3586,12 +3469,10 @@ songs/
 - [R95S.rbs](Hard%20Techno%20Schranz/R95S.rbs) · origem: Hard Techno Schranz · pasta
 - [Radar.rbs](Hard%20Techno%20Schranz/Radar.rbs) · origem: Hard Techno Schranz · pasta
 - [Radian-Energizer.rbs](Hard%20Techno%20Schranz/Radian-Energizer.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
-- [Radian-PowerNode.rbs](Hard%20Techno%20Schranz/Radian-PowerNode.rbs) — 164 BPM · origem: Hard Techno Schranz · pasta
 - [radium-thankyou.rbs](Hard%20Techno%20Schranz/radium-thankyou.rbs) — 152 BPM · origem: Hard Techno Schranz · pasta
 - [Rage!!! (RB-339 edit).rbs](Hard%20Techno%20Schranz/Rage%21%21%21%20%28RB-339%20edit%29.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
 - [Rain !!!!.rbs](Hard%20Techno%20Schranz/Rain%20%21%21%21%21.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
 - [random-skinthemakingof.rbs](Hard%20Techno%20Schranz/random-skinthemakingof.rbs) — 130 BPM · origem: Hard Techno Schranz · pasta
-- [random-THEGREATUNKNOWNmsoun.rbs](Hard%20Techno%20Schranz/random-THEGREATUNKNOWNmsoun.rbs) — 200 BPM · origem: Hard Techno Schranz · pasta
 - [random-wehatethemusicalpara.rbs](Hard%20Techno%20Schranz/random-wehatethemusicalpara.rbs) — 126 BPM · origem: Hard Techno Schranz · pasta
 - [rattlesnares.rbs](Hard%20Techno%20Schranz/rattlesnares.rbs) — 158 BPM · origem: Hard Techno Schranz · pasta
 - [Raverside.rbs](Hard%20Techno%20Schranz/Raverside.rbs) · origem: Hard Techno Schranz · pasta
@@ -3607,7 +3488,6 @@ songs/
 - [rawadict-latrip.rbs](Hard%20Techno%20Schranz/rawadict-latrip.rbs) — 148 BPM · origem: Hard Techno Schranz · pasta
 - [rawadict-takethepaper.rbs](Hard%20Techno%20Schranz/rawadict-takethepaper.rbs) — 147 BPM · origem: Hard Techno Schranz · pasta
 - [RawAss.rbs](Hard%20Techno%20Schranz/RawAss.rbs) · origem: Hard Techno Schranz · pasta
-- [RawMeat.rbs](Hard%20Techno%20Schranz/RawMeat.rbs) — 128 BPM · origem: Hard Techno Schranz · pasta
 - [Razor Edge.rbs](Hard%20Techno%20Schranz/Razor%20Edge.rbs) · origem: Hard Techno Schranz · pasta
 - [Razor Topz.rbs](Hard%20Techno%20Schranz/Razor%20Topz.rbs) — 264 BPM · origem: Hard Techno Schranz · pasta
 - [RB-Sleike Theme.rbs](Hard%20Techno%20Schranz/RB-Sleike%20Theme.rbs) · origem: Hard Techno Schranz · pasta
@@ -3629,11 +3509,9 @@ songs/
 - [RB902-variation.rbs](Hard%20Techno%20Schranz/RB902-variation.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
 - [rbg.rbs](Hard%20Techno%20Schranz/rbg.rbs) · origem: Hard Techno Schranz · pasta
 - [rcon303-kittylitter.rbs](Hard%20Techno%20Schranz/rcon303-kittylitter.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
-- [RCU-nikily.rbs](Hard%20Techno%20Schranz/RCU-nikily.rbs) — 120 BPM · origem: Hard Techno Schranz · pasta
 - [re_mech_warriors.rbs](Hard%20Techno%20Schranz/re_mech_warriors.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [read_my_lips.rbs](Hard%20Techno%20Schranz/read_my_lips.rbs) — 134 BPM · origem: Hard Techno Schranz · pasta
 - [Real play.rbs](Hard%20Techno%20Schranz/Real%20play.rbs) — 132 BPM · origem: Hard Techno Schranz · pasta
-- [realm-Fusion.rbs](Hard%20Techno%20Schranz/realm-Fusion.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
 - [realm-Infliction.rbs](Hard%20Techno%20Schranz/realm-Infliction.rbs) — 155 BPM · origem: Hard Techno Schranz · pasta
 - [realm-speedworld.rbs](Hard%20Techno%20Schranz/realm-speedworld.rbs) — 155 BPM · origem: Hard Techno Schranz · pasta
 - [ReBas-X.rbs](Hard%20Techno%20Schranz/ReBas-X.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
@@ -3645,7 +3523,6 @@ songs/
 - [Redage.rbs](Hard%20Techno%20Schranz/Redage.rbs) · origem: Hard Techno Schranz · pasta
 - [RedruM.rbs](Hard%20Techno%20Schranz/RedruM.rbs) — 137 BPM · origem: Hard Techno Schranz · pasta
 - [ReFlection.rbs](Hard%20Techno%20Schranz/ReFlection.rbs) · origem: Hard Techno Schranz · pasta
-- [ReggieB-AUFTRAGSMORD.rbs](Hard%20Techno%20Schranz/ReggieB-AUFTRAGSMORD.rbs) — 125 BPM · origem: Hard Techno Schranz · pasta
 - [ReggieB-HALLOWEEN2000.rbs](Hard%20Techno%20Schranz/ReggieB-HALLOWEEN2000.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [ReggieB-Heimchenfnger.rbs](Hard%20Techno%20Schranz/ReggieB-Heimchenfnger.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [ReggieB-KOMAKELLE.rbs](Hard%20Techno%20Schranz/ReggieB-KOMAKELLE.rbs) · origem: Hard Techno Schranz · pasta
@@ -3653,7 +3530,6 @@ songs/
 - [ReggieB-SPERMAREGEN02.rbs](Hard%20Techno%20Schranz/ReggieB-SPERMAREGEN02.rbs) — 270 BPM · origem: Hard Techno Schranz · pasta
 - [ReggieB-TRIEBTTER03.rbs](Hard%20Techno%20Schranz/ReggieB-TRIEBTTER03.rbs) — 272 BPM · origem: Hard Techno Schranz · pasta
 - [ReInforcement.rbs](Hard%20Techno%20Schranz/ReInforcement.rbs) · origem: Hard Techno Schranz · pasta
-- [Rejuvenation.rbs](Hard%20Techno%20Schranz/Rejuvenation.rbs) — 125 BPM · origem: Hard Techno Schranz · pasta
 - [Remember.rbs](Hard%20Techno%20Schranz/Remember.rbs) — 146 BPM · origem: Hard Techno Schranz · pasta
 - [Replikate - Mkxiii.rbs](Hard%20Techno%20Schranz/Replikate%20-%20Mkxiii.rbs) · origem: Hard Techno Schranz · pasta
 - [Resoforma.rbs](Hard%20Techno%20Schranz/Resoforma.rbs) · origem: Hard Techno Schranz · pasta
@@ -3666,7 +3542,6 @@ songs/
 - [Rimy-Didgeridooclubmix.rbs](Hard%20Techno%20Schranz/Rimy-Didgeridooclubmix.rbs) — 136 BPM · origem: Hard Techno Schranz · pasta
 - [Rimy-Tachmahall.rbs](Hard%20Techno%20Schranz/Rimy-Tachmahall.rbs) — 138 BPM · origem: Hard Techno Schranz · pasta
 - [RingIn.rbs](Hard%20Techno%20Schranz/RingIn.rbs) · origem: Hard Techno Schranz · pasta
-- [Ritt.rbs](Hard%20Techno%20Schranz/Ritt.rbs) — 128 BPM · origem: Hard Techno Schranz · pasta
 - [River_of_Destiny.rbs](Hard%20Techno%20Schranz/River_of_Destiny.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [Rock Coach.rbs](Hard%20Techno%20Schranz/Rock%20Coach.rbs) · origem: Hard Techno Schranz · pasta
 - [RoseBirth2.rbs](Hard%20Techno%20Schranz/RoseBirth2.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
@@ -3684,10 +3559,8 @@ songs/
 - [sadness.rbs](Hard%20Techno%20Schranz/sadness.rbs) · origem: Hard Techno Schranz · pasta
 - [Sampland-NotAgain.rbs](Hard%20Techno%20Schranz/Sampland-NotAgain.rbs) — 145 BPM · origem: Hard Techno Schranz · pasta
 - [samsez-hardupforkatie.rbs](Hard%20Techno%20Schranz/samsez-hardupforkatie.rbs) — 145 BPM · origem: Hard Techno Schranz · pasta
-- [SantasLittleHelper.rbs](Hard%20Techno%20Schranz/SantasLittleHelper.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [sanzo02.rbs](Hard%20Techno%20Schranz/sanzo02.rbs) — 160 BPM · origem: Hard Techno Schranz · pasta
 - [sanzo05.rbs](Hard%20Techno%20Schranz/sanzo05.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
-- [sanzo09.rbs](Hard%20Techno%20Schranz/sanzo09.rbs) — 122 BPM · origem: Hard Techno Schranz · pasta
 - [Sascha Müller - Dr. NoiseM MOD Showcase.rbs](Hard%20Techno%20Schranz/Sascha%20M%C3%BCller%20-%20Dr.%20NoiseM%20MOD%20Showcase.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [saschahorst-cheepnoisepart1.rbs](Hard%20Techno%20Schranz/saschahorst-cheepnoisepart1.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [Satin_Spider.rbs](Hard%20Techno%20Schranz/Satin_Spider.rbs) · origem: Hard Techno Schranz · pasta
@@ -3730,7 +3603,6 @@ songs/
 - [sexmachinegun-feelitOrigina.rbs](Hard%20Techno%20Schranz/sexmachinegun-feelitOrigina.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [sexyjim-industrialcity.rbs](Hard%20Techno%20Schranz/sexyjim-industrialcity.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [SharpHarpsicho-HoosierDaddy.rbs](Hard%20Techno%20Schranz/SharpHarpsicho-HoosierDaddy.rbs) — 135 BPM · origem: Hard Techno Schranz · pasta
-- [ShockWaveCreati-WorldReborn.rbs](Hard%20Techno%20Schranz/ShockWaveCreati-WorldReborn.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
 - [SICK DEAMONS BEKONING OV SALTZ.rbs](Hard%20Techno%20Schranz/SICK%20DEAMONS%20BEKONING%20OV%20SALTZ.rbs) — 155 BPM · origem: Hard Techno Schranz · pasta
 - [Sickness.rbs](Hard%20Techno%20Schranz/Sickness.rbs) · origem: Hard Techno Schranz · pasta
 - [Silent_Default_Wrong.rbs](Hard%20Techno%20Schranz/Silent_Default_Wrong.rbs) · origem: Hard Techno Schranz · pasta
@@ -3753,7 +3625,6 @@ songs/
 - [skyline-raveworldnetpitchba.rbs](Hard%20Techno%20Schranz/skyline-raveworldnetpitchba.rbs) — 134 BPM · origem: Hard Techno Schranz · pasta
 - [SkyLinE-SCHWARZENEGGER.rbs](Hard%20Techno%20Schranz/SkyLinE-SCHWARZENEGGER.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [Skyline1.rbs](Hard%20Techno%20Schranz/Skyline1.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
-- [sladeanmarty-orionproject.rbs](Hard%20Techno%20Schranz/sladeanmarty-orionproject.rbs) — 164 BPM · origem: Hard Techno Schranz · pasta
 - [SLC -  Metallikon Showdown.rbs](Hard%20Techno%20Schranz/SLC%20-%20%20Metallikon%20Showdown.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [SLC - Tweak da Fish!.rbs](Hard%20Techno%20Schranz/SLC%20-%20Tweak%20da%20Fish%21.rbs) · origem: Hard Techno Schranz · pasta
 - [SLC-Deep Motions.rbs](Hard%20Techno%20Schranz/SLC-Deep%20Motions.rbs) · origem: Hard Techno Schranz · pasta
@@ -3782,7 +3653,6 @@ songs/
 - [spaceman.rbs](Hard%20Techno%20Schranz/spaceman.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [SpaceTrip.rbs](Hard%20Techno%20Schranz/SpaceTrip.rbs) · origem: Hard Techno Schranz · pasta
 - [speed.rbs](Hard%20Techno%20Schranz/speed.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
-- [Speed_Limit.rbs](Hard%20Techno%20Schranz/Speed_Limit.rbs) — 130 BPM · origem: Hard Techno Schranz · pasta
 - [speedyj.rbs](Hard%20Techno%20Schranz/speedyj.rbs) — 137 BPM · origem: Hard Techno Schranz · pasta
 - [SpherX-AnotherDimension.rbs](Hard%20Techno%20Schranz/SpherX-AnotherDimension.rbs) — 151 BPM · origem: Hard Techno Schranz · pasta
 - [SpherX-DigaTone.rbs](Hard%20Techno%20Schranz/SpherX-DigaTone.rbs) — 165 BPM · origem: Hard Techno Schranz · pasta
@@ -3794,7 +3664,6 @@ songs/
 - [spoil-brainache.rbs](Hard%20Techno%20Schranz/spoil-brainache.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [spoil-melancholy.rbs](Hard%20Techno%20Schranz/spoil-melancholy.rbs) — 143 BPM · origem: Hard Techno Schranz · pasta
 - [spoil-randompulsations.rbs](Hard%20Techno%20Schranz/spoil-randompulsations.rbs) — 170 BPM · origem: Hard Techno Schranz · pasta
-- [spoil-whitelight.rbs](Hard%20Techno%20Schranz/spoil-whitelight.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [Spooks - Dan Herlihy.rbs](Hard%20Techno%20Schranz/Spooks%20-%20Dan%20Herlihy.rbs) — 153 BPM · origem: Hard Techno Schranz · pasta
 - [Spring of Life.rbs](Hard%20Techno%20Schranz/Spring%20of%20Life.rbs) — 167 BPM · origem: Hard Techno Schranz · pasta
 - [SputniksSteckdose - DerSchlosser.rbs](Hard%20Techno%20Schranz/SputniksSteckdose%20-%20DerSchlosser.rbs) · origem: Hard Techno Schranz · pasta
@@ -3807,7 +3676,6 @@ songs/
 - [StarkRaving.rbs](Hard%20Techno%20Schranz/StarkRaving.rbs) · origem: Hard Techno Schranz · pasta
 - [Static - Tronix.rbs](Hard%20Techno%20Schranz/Static%20-%20Tronix.rbs) · origem: Hard Techno Schranz · pasta
 - [Static.rbs](Hard%20Techno%20Schranz/Static.rbs) · origem: Hard Techno Schranz · pasta
-- [STAYPUFF-Awakening.rbs](Hard%20Techno%20Schranz/STAYPUFF-Awakening.rbs) — 155 BPM · origem: Hard Techno Schranz · pasta
 - [STAYPUFF-IcemanCometh.rbs](Hard%20Techno%20Schranz/STAYPUFF-IcemanCometh.rbs) — 145 BPM · origem: Hard Techno Schranz · pasta
 - [STAYPUFF-Unreal.rbs](Hard%20Techno%20Schranz/STAYPUFF-Unreal.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [Steelworks Inc..rbs](Hard%20Techno%20Schranz/Steelworks%20Inc..rbs) · origem: Hard Techno Schranz · pasta
@@ -3828,11 +3696,8 @@ songs/
 - [Sun ce SJA - Soljaga Nikola.rbs](Hard%20Techno%20Schranz/Sun%20ce%20SJA%20-%20Soljaga%20Nikola.rbs) · origem: Hard Techno Schranz · pasta
 - [Sun.rbs](Hard%20Techno%20Schranz/Sun.rbs) · origem: Hard Techno Schranz · pasta
 - [Sunbeams - Stephan Zavodny.rbs](Hard%20Techno%20Schranz/Sunbeams%20-%20Stephan%20Zavodny.rbs) · origem: Hard Techno Schranz · pasta
-- [SunCreations-MelodySun.rbs](Hard%20Techno%20Schranz/SunCreations-MelodySun.rbs) — 105 BPM · origem: Hard Techno Schranz · pasta
 - [SunCreations-SecretSun.rbs](Hard%20Techno%20Schranz/SunCreations-SecretSun.rbs) — 132 BPM · origem: Hard Techno Schranz · pasta
-- [SunCreations-SeroMoves.rbs](Hard%20Techno%20Schranz/SunCreations-SeroMoves.rbs) — 105 BPM · origem: Hard Techno Schranz · pasta
 - [SunCreations-SunSeeker.rbs](Hard%20Techno%20Schranz/SunCreations-SunSeeker.rbs) — 136 BPM · origem: Hard Techno Schranz · pasta
-- [SunCreations-TeaAndChocolat.rbs](Hard%20Techno%20Schranz/SunCreations-TeaAndChocolat.rbs) — 95 BPM · origem: Hard Techno Schranz · pasta
 - [SunCreations-TheBrokenStrin.rbs](Hard%20Techno%20Schranz/SunCreations-TheBrokenStrin.rbs) — 105 BPM · origem: Hard Techno Schranz · pasta
 - [Sunday.rbs](Hard%20Techno%20Schranz/Sunday.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
 - [Sunrise.rbs](Hard%20Techno%20Schranz/Sunrise.rbs) · origem: Hard Techno Schranz · pasta
@@ -3850,13 +3715,10 @@ songs/
 - [T-1000.rbs](Hard%20Techno%20Schranz/T-1000.rbs) — 170 BPM · origem: Hard Techno Schranz · pasta
 - [T96S7.rbs](Hard%20Techno%20Schranz/T96S7.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
 - [TaftPunk-BringMichDoktor.rbs](Hard%20Techno%20Schranz/TaftPunk-BringMichDoktor.rbs) — 170 BPM · origem: Hard Techno Schranz · pasta
-- [TaftPunk-TaFunck.rbs](Hard%20Techno%20Schranz/TaftPunk-TaFunck.rbs) — 130 BPM · origem: Hard Techno Schranz · pasta
 - [TAT-Makespaceforthis.rbs](Hard%20Techno%20Schranz/TAT-Makespaceforthis.rbs) — 160 BPM · origem: Hard Techno Schranz · pasta
-- [TB-909e mkII b7x7.rbs](Hard%20Techno%20Schranz/TB-909e%20mkII%20b7x7.rbs) — 133 BPM · origem: Hard Techno Schranz · pasta
 - [Teak.rbs](Hard%20Techno%20Schranz/Teak.rbs) · origem: Hard Techno Schranz · pasta
 - [tealdreams[detune mix by Mute].rbs](Hard%20Techno%20Schranz/tealdreams%5Bdetune%20mix%20by%20Mute%5D.rbs) · origem: Hard Techno Schranz · pasta
 - [TEARITUP.rbs](Hard%20Techno%20Schranz/TEARITUP.rbs) · origem: Hard Techno Schranz · pasta
-- [Tech_Tunnel.rbs](Hard%20Techno%20Schranz/Tech_Tunnel.rbs) — 156 BPM · origem: Hard Techno Schranz · pasta
 - [tehno.rbs](Hard%20Techno%20Schranz/tehno.rbs) — 138 BPM · origem: Hard Techno Schranz · pasta
 - [TekChef-CircuitBreaker.rbs](Hard%20Techno%20Schranz/TekChef-CircuitBreaker.rbs) — 130 BPM · origem: Hard Techno Schranz · pasta
 - [Tense.rbs](Hard%20Techno%20Schranz/Tense.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
@@ -3870,7 +3732,6 @@ songs/
 - [ThaCnaT-TECHnatsherbidimix.rbs](Hard%20Techno%20Schranz/ThaCnaT-TECHnatsherbidimix.rbs) — 159 BPM · origem: Hard Techno Schranz · pasta
 - [thar thar distortion.rbs](Hard%20Techno%20Schranz/thar%20thar%20distortion.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
 - [thc by Armitage 6.rbs](Hard%20Techno%20Schranz/thc%20by%20Armitage%206.rbs) · origem: Hard Techno Schranz · pasta
-- [The Big Score.rbs](Hard%20Techno%20Schranz/The%20Big%20Score.rbs) — 112 BPM · origem: Hard Techno Schranz · pasta
 - [The Bullfrog.rbs](Hard%20Techno%20Schranz/The%20Bullfrog.rbs) — 274 BPM · origem: Hard Techno Schranz · pasta
 - [The cemical dancepool ll.rbs](Hard%20Techno%20Schranz/The%20cemical%20dancepool%20ll.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [The Christalizer - Tomas Lainas.rbs](Hard%20Techno%20Schranz/The%20Christalizer%20-%20Tomas%20Lainas.rbs) — 152 BPM · origem: Hard Techno Schranz · pasta
@@ -3905,7 +3766,6 @@ songs/
 - [TheHittites-SleepWellStJame.rbs](Hard%20Techno%20Schranz/TheHittites-SleepWellStJame.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [TheJourney.rbs](Hard%20Techno%20Schranz/TheJourney.rbs) · origem: Hard Techno Schranz · pasta
 - [thelastconventi-plasmadream.rbs](Hard%20Techno%20Schranz/thelastconventi-plasmadream.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
-- [thelastconventio-theconvent.rbs](Hard%20Techno%20Schranz/thelastconventio-theconvent.rbs) — 130 BPM · origem: Hard Techno Schranz · pasta
 - [thelastconvention-nocomment.rbs](Hard%20Techno%20Schranz/thelastconvention-nocomment.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [thelastconvention-reddreams.rbs](Hard%20Techno%20Schranz/thelastconvention-reddreams.rbs) — 145 BPM · origem: Hard Techno Schranz · pasta
 - [TheLOG-Hannah.rbs](Hard%20Techno%20Schranz/TheLOG-Hannah.rbs) — 142 BPM · origem: Hard Techno Schranz · pasta
@@ -3918,13 +3778,9 @@ songs/
 - [This_Springtime.rbs](Hard%20Techno%20Schranz/This_Springtime.rbs) — 139 BPM · origem: Hard Techno Schranz · pasta
 - [thom-fenix.rbs](Hard%20Techno%20Schranz/thom-fenix.rbs) — 141 BPM · origem: Hard Techno Schranz · pasta
 - [thom-grainofsand.rbs](Hard%20Techno%20Schranz/thom-grainofsand.rbs) — 125 BPM · origem: Hard Techno Schranz · pasta
-- [thom-lostinsound.rbs](Hard%20Techno%20Schranz/thom-lostinsound.rbs) — 127 BPM · origem: Hard Techno Schranz · pasta
-- [thom-pleyades.rbs](Hard%20Techno%20Schranz/thom-pleyades.rbs) — 118 BPM · origem: Hard Techno Schranz · pasta
 - [thom-sorrowfulborg.rbs](Hard%20Techno%20Schranz/thom-sorrowfulborg.rbs) — 129 BPM · origem: Hard Techno Schranz · pasta
 - [thom-theboyandthecranes.rbs](Hard%20Techno%20Schranz/thom-theboyandthecranes.rbs) — 136 BPM · origem: Hard Techno Schranz · pasta
 - [thom-trippinbacktomyself.rbs](Hard%20Techno%20Schranz/thom-trippinbacktomyself.rbs) — 114 BPM · origem: Hard Techno Schranz · pasta
-- [thonge-AproachingAmbiguity.rbs](Hard%20Techno%20Schranz/thonge-AproachingAmbiguity.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
-- [thrush.rbs](Hard%20Techno%20Schranz/thrush.rbs) — 130 BPM · origem: Hard Techno Schranz · pasta
 - [Thunder.rbs](Hard%20Techno%20Schranz/Thunder.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
 - [ticket.rbs](Hard%20Techno%20Schranz/ticket.rbs) · origem: Hard Techno Schranz · pasta
 - [TID-Dschungel.rbs](Hard%20Techno%20Schranz/TID-Dschungel.rbs) — 160 BPM · origem: Hard Techno Schranz · pasta
@@ -3939,7 +3795,6 @@ songs/
 - [titled song.rbs](Hard%20Techno%20Schranz/titled%20song.rbs) · origem: Hard Techno Schranz · pasta
 - [to tha beat.rbs](Hard%20Techno%20Schranz/to%20tha%20beat.rbs) — 153 BPM · origem: Hard Techno Schranz · pasta
 - [To_Sun.rbs](Hard%20Techno%20Schranz/To_Sun.rbs) — 137 BPM · origem: Hard Techno Schranz · pasta
-- [Toad-CLASTORTION.rbs](Hard%20Techno%20Schranz/Toad-CLASTORTION.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
 - [Tomcat-Supernova.rbs](Hard%20Techno%20Schranz/Tomcat-Supernova.rbs) — 145 BPM · origem: Hard Techno Schranz · pasta
 - [Tommy The Vampire.rbs](Hard%20Techno%20Schranz/Tommy%20The%20Vampire.rbs) · origem: Hard Techno Schranz · pasta
 - [Tone Exploitation.rbs](Hard%20Techno%20Schranz/Tone%20Exploitation.rbs) · origem: Hard Techno Schranz · pasta
@@ -3948,7 +3803,6 @@ songs/
 - [TRACK19.rbs](Hard%20Techno%20Schranz/TRACK19.rbs) · origem: Hard Techno Schranz · pasta
 - [trackersi-waitingforsummer.rbs](Hard%20Techno%20Schranz/trackersi-waitingforsummer.rbs) — 150 BPM · origem: Hard Techno Schranz · pasta
 - [TraFfic-DB2incarnaval.rbs](Hard%20Techno%20Schranz/TraFfic-DB2incarnaval.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
-- [Tragic Karma2.rbs](Hard%20Techno%20Schranz/Tragic%20Karma2.rbs) — 106 BPM · origem: Hard Techno Schranz · pasta
 - [Trancehousidental - Tronix.rbs](Hard%20Techno%20Schranz/Trancehousidental%20-%20Tronix.rbs) · origem: Hard Techno Schranz · pasta
 - [TrAnCeMiSsIoN (vol 1) - DJ Fresh Fil.rbs](Hard%20Techno%20Schranz/TrAnCeMiSsIoN%20%28vol%201%29%20-%20DJ%20Fresh%20Fil.rbs) · origem: Hard Techno Schranz · pasta
 - [Trancendental_Journey_SKAG_DEAL.rbs](Hard%20Techno%20Schranz/Trancendental_Journey_SKAG_DEAL.rbs) · origem: Hard Techno Schranz · pasta
@@ -3987,8 +3841,6 @@ songs/
 - [Upstairs (beta).rbs](Hard%20Techno%20Schranz/Upstairs%20%28beta%29.rbs) · origem: Hard Techno Schranz · pasta
 - [usage usage usage.rbs](Hard%20Techno%20Schranz/usage%20usage%20usage.rbs) — 143 BPM · origem: Hard Techno Schranz · pasta
 - [Vatican.rbs](Hard%20Techno%20Schranz/Vatican.rbs) · origem: Hard Techno Schranz · pasta
-- [VeeDi-Pmudtrincko.rbs](Hard%20Techno%20Schranz/VeeDi-Pmudtrincko.rbs) — 130 BPM · origem: Hard Techno Schranz · pasta
-- [verbal-big.rbs](Hard%20Techno%20Schranz/verbal-big.rbs) — 132 BPM · origem: Hard Techno Schranz · pasta
 - [verbal-thebreadsong.rbs](Hard%20Techno%20Schranz/verbal-thebreadsong.rbs) — 280 BPM · origem: Hard Techno Schranz · pasta
 - [viaje(tecno).rbs](Hard%20Techno%20Schranz/viaje%28tecno%29.rbs) · origem: Hard Techno Schranz · pasta
 - [vibor.rbs](Hard%20Techno%20Schranz/vibor.rbs) — 140 BPM · origem: Hard Techno Schranz · pasta
@@ -4029,7 +3881,6 @@ songs/
 - [wiblle5.rbs](Hard%20Techno%20Schranz/wiblle5.rbs) · origem: Hard Techno Schranz · pasta
 - [wiblle7.rbs](Hard%20Techno%20Schranz/wiblle7.rbs) · origem: Hard Techno Schranz · pasta
 - [wiblle8.rbs](Hard%20Techno%20Schranz/wiblle8.rbs) · origem: Hard Techno Schranz · pasta
-- [wickedweasel-theleafsdance.rbs](Hard%20Techno%20Schranz/wickedweasel-theleafsdance.rbs) — 68 BPM · origem: Hard Techno Schranz · pasta
 - [windmills.rbs](Hard%20Techno%20Schranz/windmills.rbs) — 141 BPM · origem: Hard Techno Schranz · pasta
 - [WISSING-BeatBreakerPoisonMi.rbs](Hard%20Techno%20Schranz/WISSING-BeatBreakerPoisonMi.rbs) — 152 BPM · origem: Hard Techno Schranz · pasta
 - [WISSING-CALIFORNIA.rbs](Hard%20Techno%20Schranz/WISSING-CALIFORNIA.rbs) — 160 BPM · origem: Hard Techno Schranz · pasta
@@ -4049,22 +3900,22 @@ songs/
 - [You're My Heart, You're My Soul.rbs](Hard%20Techno%20Schranz/You%27re%20My%20Heart%2C%20You%27re%20My%20Soul.rbs) — 160 BPM · origem: Hard Techno Schranz · pasta
 - [z22.rbs](Hard%20Techno%20Schranz/z22.rbs) — 70 BPM · origem: Hard Techno Schranz · pasta
 - [Zac.rbs](Hard%20Techno%20Schranz/Zac.rbs) · origem: Hard Techno Schranz · pasta
-- [Zendatta-IvyVibe.rbs](Hard%20Techno%20Schranz/Zendatta-IvyVibe.rbs) — 126 BPM · origem: Hard Techno Schranz · pasta
-- [Zendatta-Sheen.rbs](Hard%20Techno%20Schranz/Zendatta-Sheen.rbs) — 126 BPM · origem: Hard Techno Schranz · pasta
 - [Zilla Construction.rbs](Hard%20Techno%20Schranz/Zilla%20Construction.rbs) · origem: Hard Techno Schranz · pasta
 - [Zone333.rbs](Hard%20Techno%20Schranz/Zone333.rbs) · origem: Hard Techno Schranz · pasta
 - [Zyklophon.rbs](Hard%20Techno%20Schranz/Zyklophon.rbs) — 142 BPM · origem: Hard Techno Schranz · pasta
 - [»Raver´s Reverse«.rbs](Hard%20Techno%20Schranz/%C2%BBRaver%C2%B4s%20Reverse%C2%AB.rbs) · origem: Hard Techno Schranz · pasta
 - [№1.rbs](Hard%20Techno%20Schranz/%E2%84%961.rbs) — 155 BPM · origem: Hard Techno Schranz · pasta
 
-## Drum & Bass (660)
+## Drum & Bass (669)
+- [#008.rbs](Drum%20%26%20Bass/%23008.rbs) — 150 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [#011.rbs](Drum%20%26%20Bass/%23011.rbs) — 170 BPM · origem: Hard Techno Schranz · batida medida 20/12/2026
 - [#012.rbs](Drum%20%26%20Bass/%23012.rbs) — 145 BPM · origem: Drum & Bass · pasta
 - [-------ONE--TRACK--MIND---------.rbs](Drum%20%26%20Bass/-------ONE--TRACK--MIND---------.rbs) — 134 BPM · origem: Drum & Bass · pasta
 - [0.rbs](Drum%20%26%20Bass/0.rbs) — 100 BPM · origem: Drum & Bass · pasta
 - [125-epriori125mix.rbs](Drum%20%26%20Bass/125-epriori125mix.rbs) — 145 BPM · origem: Drum & Bass · pasta
 - [125-Presence.rbs](Drum%20%26%20Bass/125-Presence.rbs) — 143 BPM · origem: Drum & Bass · alta
-- [13AM-7daysand1week.rbs](Drum%20%26%20Bass/13AM-7daysand1week.rbs) — 100 BPM · origem: Drum & Bass · pasta
+- [13AM-13amstyle.rbs](Drum%20%26%20Bass/13AM-13amstyle.rbs) — 164 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [13AM-Air.rbs](Drum%20%26%20Bass/13AM-Air.rbs) — 145 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [13AM-Kick.rbs](Drum%20%26%20Bass/13AM-Kick.rbs) — 136 BPM · origem: Drum & Bass · pasta
 - [13AM-Sleepwell.rbs](Drum%20%26%20Bass/13AM-Sleepwell.rbs) — 140 BPM · origem: Drum & Bass · pasta
 - [13AM-Thesoundsoundsgood.rbs](Drum%20%26%20Bass/13AM-Thesoundsoundsgood.rbs) — 140 BPM · origem: Drum & Bass · pasta
@@ -4073,13 +3924,13 @@ songs/
 - [13AM-wwi.rbs](Drum%20%26%20Bass/13AM-wwi.rbs) — 143 BPM · origem: Drum & Bass · pasta
 - [2000school_remix.rbs](Drum%20%26%20Bass/2000school_remix.rbs) — 137 BPM · origem: Drum & Bass · pasta
 - [3rd Rail.rbs](Drum%20%26%20Bass/3rd%20Rail.rbs) — 136 BPM · origem: Drum & Bass · pasta
-- [40_g.rbs](Drum%20%26%20Bass/40_g.rbs) — 110 BPM · origem: Drum & Bass · pasta
 - [531-arachnid.rbs](Drum%20%26%20Bass/531-arachnid.rbs) — 140 BPM · origem: Drum & Bass · pasta
 - [531-feedme.rbs](Drum%20%26%20Bass/531-feedme.rbs) — 148 BPM · origem: Drum & Bass · pasta
+- [531-Thedrumandthebass.rbs](Drum%20%26%20Bass/531-Thedrumandthebass.rbs) — 174 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [74 in ONE.rbs](Drum%20%26%20Bass/74%20in%20ONE.rbs) — 140 BPM · origem: Drum & Bass · pasta
+- [99012701.rbs](Drum%20%26%20Bass/99012701.rbs) — 170 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [A Dream.rbs](Drum%20%26%20Bass/A%20Dream.rbs) · origem: Drum & Bass · pasta
 - [Acer.rbs](Drum%20%26%20Bass/Acer.rbs) — 146 BPM · origem: Drum & Bass · pasta
-- [After_storm.rbs](Drum%20%26%20Bass/After_storm.rbs) — 98 BPM · origem: Drum & Bass · pasta
 - [AlaskaMoon.rbs](Drum%20%26%20Bass/AlaskaMoon.rbs) · origem: Drum & Bass · pasta
 - [alex_mart-residuos.rbs](Drum%20%26%20Bass/alex_mart-residuos.rbs) — 162 BPM · origem: Hard Techno Schranz · batida medida 20/12/2026
 - [AlexanderHess-Heaven.rbs](Drum%20%26%20Bass/AlexanderHess-Heaven.rbs) — 143 BPM · origem: Drum & Bass · pasta
@@ -4092,6 +3943,7 @@ songs/
 - [ALIENNATIONlabel-EPILEPSY.rbs](Drum%20%26%20Bass/ALIENNATIONlabel-EPILEPSY.rbs) — 180 BPM · origem: Drum & Bass · pasta
 - [ALIENNATIONlabel-LUNATIC.rbs](Drum%20%26%20Bass/ALIENNATIONlabel-LUNATIC.rbs) — 180 BPM · origem: Drum & Bass · pasta
 - [Alpha 2.0.rbs](Drum%20%26%20Bass/Alpha%202.0.rbs) — 163 BPM · origem: Drum & Bass · alta
+- [Amplifire.rbs](Drum%20%26%20Bass/Amplifire.rbs) — 164 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Analogue_Bubblebath.rbs](Drum%20%26%20Bass/Analogue_Bubblebath.rbs) — 142 BPM · origem: Drum & Bass · pasta
 - [antidot.rbs](Drum%20%26%20Bass/antidot.rbs) — 185 BPM · origem: Drum & Bass · pasta
 - [Antoine-BoogieDown.rbs](Drum%20%26%20Bass/Antoine-BoogieDown.rbs) — 120 BPM · origem: Drum & Bass · pasta
@@ -4117,9 +3969,6 @@ songs/
 - [Becker-PinkeyAndTheBrainRMX.rbs](Drum%20%26%20Bass/Becker-PinkeyAndTheBrainRMX.rbs) — 170 BPM · origem: Trance · batida medida 20/12/2026
 - [Becker-RainSpirit.rbs](Drum%20%26%20Bass/Becker-RainSpirit.rbs) — 160 BPM · origem: Hard Techno Schranz · batida medida 20/12/2026
 - [BEDTIMES.rbs](Drum%20%26%20Bass/BEDTIMES.rbs) · origem: Drum & Bass · pasta
-- [BigH-colognecityblues.rbs](Drum%20%26%20Bass/BigH-colognecityblues.rbs) — 86 BPM · origem: Drum & Bass · pasta
-- [BigH-PressureDrop.rbs](Drum%20%26%20Bass/BigH-PressureDrop.rbs) — 114 BPM · origem: Drum & Bass · pasta
-- [BigH-QUESTIONS.rbs](Drum%20%26%20Bass/BigH-QUESTIONS.rbs) — 86 BPM · origem: Drum & Bass · pasta
 - [BigN-Estarban.rbs](Drum%20%26%20Bass/BigN-Estarban.rbs) — 140 BPM · origem: Drum & Bass · pasta
 - [Binary Finary.rbs](Drum%20%26%20Bass/Binary%20Finary.rbs) — 138 BPM · origem: Drum & Bass · pasta
 - [Black Hole (Short Edit)2,0.rbs](Drum%20%26%20Bass/Black%20Hole%20%28Short%20Edit%292%2C0.rbs) — 145 BPM · origem: Drum & Bass · pasta
@@ -4130,23 +3979,22 @@ songs/
 - [bleknlok-evolution.rbs](Drum%20%26%20Bass/bleknlok-evolution.rbs) — 235 BPM · origem: Drum & Bass · pasta
 - [Bone Vibes.rbs](Drum%20%26%20Bass/Bone%20Vibes.rbs) — 140 BPM · origem: Drum & Bass · pasta
 - [booster-11022002.rbs](Drum%20%26%20Bass/booster-11022002.rbs) — 85 BPM · origem: Drum & Bass · pasta
-- [BreakbeatParadox.rbs](Drum%20%26%20Bass/BreakbeatParadox.rbs) — 113 BPM · origem: Drum & Bass · pasta
 - [Broken and Bloodshot.rbs](Drum%20%26%20Bass/Broken%20and%20Bloodshot.rbs) — 142 BPM · origem: Drum & Bass · pasta
 - [Broken_dreams.rbs](Drum%20%26%20Bass/Broken_dreams.rbs) — 147 BPM · origem: Drum & Bass · pasta
 - [Broken_sky_(Part_2).rbs](Drum%20%26%20Bass/Broken_sky_%28Part_2%29.rbs) — 147 BPM · origem: Drum & Bass · alta
-- [BrutalBeats.rbs](Drum%20%26%20Bass/BrutalBeats.rbs) — 108 BPM · origem: Drum & Bass · pasta
 - [bubina.rbs](Drum%20%26%20Bass/bubina.rbs) — 213 BPM · origem: Drum & Bass · pasta
 - [Bumpam97.rbs](Drum%20%26%20Bass/Bumpam97.rbs) — 114 BPM · origem: Drum & Bass · pasta
-- [BuRbA-AMomentOfFreedom.rbs](Drum%20%26%20Bass/BuRbA-AMomentOfFreedom.rbs) — 90 BPM · origem: Drum & Bass · pasta
 - [Burn In Space.rbs](Drum%20%26%20Bass/Burn%20In%20Space.rbs) — 140 BPM · origem: Drum & Bass · pasta
 - [Carpe Diem orgmix.rbs](Drum%20%26%20Bass/Carpe%20Diem%20orgmix.rbs) — 138 BPM · origem: Drum & Bass · pasta
 - [cart_races.rbs](Drum%20%26%20Bass/cart_races.rbs) — 140 BPM · origem: Drum & Bass · pasta
+- [CATA.rbs](Drum%20%26%20Bass/CATA.rbs) — 188 BPM · origem: Techno · pontuacao cruzada 20/12/2026
 - [Catalys-Journey.rbs](Drum%20%26%20Bass/Catalys-Journey.rbs) — 140 BPM · origem: Drum & Bass · pasta
 - [Catalys-Spoilerltdrumnbassr.rbs](Drum%20%26%20Bass/Catalys-Spoilerltdrumnbassr.rbs) — 156 BPM · origem: Drum & Bass · alta
 - [Cave-NewMillenium.rbs](Drum%20%26%20Bass/Cave-NewMillenium.rbs) — 130 BPM · origem: Drum & Bass · pasta
 - [Cave-Psycho.rbs](Drum%20%26%20Bass/Cave-Psycho.rbs) — 60 BPM · origem: Drum & Bass · pasta
 - [CESTO-TERAGROG.rbs](Drum%20%26%20Bass/CESTO-TERAGROG.rbs) — 145 BPM · origem: Drum & Bass · pasta
 - [Chadwixx-Construction.rbs](Drum%20%26%20Bass/Chadwixx-Construction.rbs) — 140 BPM · origem: Drum & Bass · pasta
+- [CHEM 4-7.rbs](Drum%20%26%20Bass/CHEM%204-7.rbs) — 150 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Chocolate Chew (snack mix).rbs](Drum%20%26%20Bass/Chocolate%20Chew%20%28snack%20mix%29.rbs) · origem: Drum & Bass · pasta
 - [ChrisZblewsky-Psoriasis.rbs](Drum%20%26%20Bass/ChrisZblewsky-Psoriasis.rbs) — 142 BPM · origem: Drum & Bass · pasta
 - [chunky groove.rbs](Drum%20%26%20Bass/chunky%20groove.rbs) — 140 BPM · origem: Drum & Bass · pasta
@@ -4165,6 +4013,8 @@ songs/
 - [crash-orbitorigine.rbs](Drum%20%26%20Bass/crash-orbitorigine.rbs) — 140 BPM · origem: Drum & Bass · pasta
 - [crash-orbitremix.rbs](Drum%20%26%20Bass/crash-orbitremix.rbs) — 139 BPM · origem: Drum & Bass · pasta
 - [crash-watchingrussiangoose.rbs](Drum%20%26%20Bass/crash-watchingrussiangoose.rbs) — 135 BPM · origem: Drum & Bass · pasta
+- [crazy_party.rbs](Drum%20%26%20Bass/crazy_party.rbs) — 152 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [Crematory.rbs](Drum%20%26%20Bass/Crematory.rbs) — 145 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Crewcutbabesonamission - Tomas Lainas.rbs](Drum%20%26%20Bass/Crewcutbabesonamission%20-%20Tomas%20Lainas.rbs) — 148 BPM · origem: Drum & Bass · pasta
 - [Cyber Gods.rbs](Drum%20%26%20Bass/Cyber%20Gods.rbs) — 140 BPM · origem: Drum & Bass · pasta
 - [Cyber Metal.rbs](Drum%20%26%20Bass/Cyber%20Metal.rbs) — 135 BPM · origem: Drum & Bass · pasta
@@ -4173,7 +4023,6 @@ songs/
 - [Cyberchilla-DAMASSIVEBAZZTe.rbs](Drum%20%26%20Bass/Cyberchilla-DAMASSIVEBAZZTe.rbs) — 170 BPM · origem: Hard Techno Schranz · batida medida 20/12/2026
 - [Cyberchilla-NateOHven.rbs](Drum%20%26%20Bass/Cyberchilla-NateOHven.rbs) — 138 BPM · origem: Drum & Bass · alta
 - [Da Underground (Short Edit).rbs](Drum%20%26%20Bass/Da%20Underground%20%28Short%20Edit%29.rbs) — 128 BPM · origem: Drum & Bass · pasta
-- [dafonkyblackzepe-saveathome.rbs](Drum%20%26%20Bass/dafonkyblackzepe-saveathome.rbs) — 92 BPM · origem: Drum & Bass · pasta
 - [dafonkyblackzepel-innermost.rbs](Drum%20%26%20Bass/dafonkyblackzepel-innermost.rbs) — 92 BPM · origem: Drum & Bass · pasta
 - [dark_beyond.rbs](Drum%20%26%20Bass/dark_beyond.rbs) — 176 BPM · origem: Drum & Bass · pasta
 - [DarkStar.rbs](Drum%20%26%20Bass/DarkStar.rbs) — 140 BPM · origem: Drum & Bass · pasta
@@ -4203,6 +4052,7 @@ songs/
 - [DJCamscam-Mindseye.rbs](Drum%20%26%20Bass/DJCamscam-Mindseye.rbs) — 140 BPM · origem: Drum & Bass · pasta
 - [DJDaTurtle-Flames.rbs](Drum%20%26%20Bass/DJDaTurtle-Flames.rbs) — 175 BPM · origem: Drum & Bass · pasta
 - [DJDaTurtle-Halloween.rbs](Drum%20%26%20Bass/DJDaTurtle-Halloween.rbs) — 170 BPM · origem: Hard Techno Schranz · batida medida 20/12/2026
+- [DjElemental-PhobiaA.rbs](Drum%20%26%20Bass/DjElemental-PhobiaA.rbs) — 160 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [DJHUSH-Bangin.rbs](Drum%20%26%20Bass/DJHUSH-Bangin.rbs) — 102 BPM · origem: Drum & Bass · pasta
 - [DJHUSH-Experimental.rbs](Drum%20%26%20Bass/DJHUSH-Experimental.rbs) — 120 BPM · origem: Drum & Bass · pasta
 - [DJJuicy-ThaJuiceJoint.rbs](Drum%20%26%20Bass/DJJuicy-ThaJuiceJoint.rbs) — 140 BPM · origem: Drum & Bass · pasta
@@ -4223,7 +4073,6 @@ songs/
 - [DjSpit-Whoatemygoat.rbs](Drum%20%26%20Bass/DjSpit-Whoatemygoat.rbs) — 160 BPM · origem: Drum & Bass · pasta
 - [DjXXxtacy-InQubyss.rbs](Drum%20%26%20Bass/DjXXxtacy-InQubyss.rbs) — 143 BPM · origem: Drum & Bass · pasta
 - [DMmix.rbs](Drum%20%26%20Bass/DMmix.rbs) — 125 BPM · origem: Drum & Bass · pasta
-- [DoctorBadVibes.rbs](Drum%20%26%20Bass/DoctorBadVibes.rbs) — 100 BPM · origem: Drum & Bass · pasta
 - [Dr.Who goez 2 Hell1323.rbs](Drum%20%26%20Bass/Dr.Who%20goez%202%20Hell1323.rbs) — 140 BPM · origem: Drum & Bass · pasta
 - [dreambeat.rbs](Drum%20%26%20Bass/dreambeat.rbs) — 200 BPM · origem: Drum & Bass · alta
 - [Drk-DAMASSIVEBAZZTErmx.rbs](Drum%20%26%20Bass/Drk-DAMASSIVEBAZZTErmx.rbs) — 170 BPM · origem: Drum & Bass · alta
@@ -4236,13 +4085,14 @@ songs/
 - [drumagog.rbs](Drum%20%26%20Bass/drumagog.rbs) — 195 BPM · origem: Drum & Bass · alta
 - [DVious-AfterMath.rbs](Drum%20%26%20Bass/DVious-AfterMath.rbs) — 111 BPM · origem: Drum & Bass · pasta
 - [DVious-BreakMan.rbs](Drum%20%26%20Bass/DVious-BreakMan.rbs) — 133 BPM · origem: Drum & Bass · pasta
+- [Earth_3000.rbs](Drum%20%26%20Bass/Earth_3000.rbs) — 166 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [eDJmadFROG-AnalogDreams.rbs](Drum%20%26%20Bass/eDJmadFROG-AnalogDreams.rbs) — 143 BPM · origem: Drum & Bass · pasta
 - [eDJmadFROG-BelieveRMXantilo.rbs](Drum%20%26%20Bass/eDJmadFROG-BelieveRMXantilo.rbs) — 146 BPM · origem: Drum & Bass · pasta
 - [ehcsphyl.rbs](Drum%20%26%20Bass/ehcsphyl.rbs) — 127 BPM · origem: Drum & Bass · pasta
+- [ej404-death.rbs](Drum%20%26%20Bass/ej404-death.rbs) — 140 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [EK-OrbitDrive_I.rbs](Drum%20%26%20Bass/EK-OrbitDrive_I.rbs) — 142 BPM · origem: Drum & Bass · pasta
 - [el44-May10thafternoon.rbs](Drum%20%26%20Bass/el44-May10thafternoon.rbs) — 120 BPM · origem: Drum & Bass · pasta
 - [elektrik-therush.rbs](Drum%20%26%20Bass/elektrik-therush.rbs) — 145 BPM · origem: Drum & Bass · pasta
-- [Emdot-MistressDread.rbs](Drum%20%26%20Bass/Emdot-MistressDread.rbs) — 107 BPM · origem: Drum & Bass · pasta
 - [Emdot-PaternalMoss.rbs](Drum%20%26%20Bass/Emdot-PaternalMoss.rbs) — 140 BPM · origem: Drum & Bass · pasta
 - [Epilogue-Blink.rbs](Drum%20%26%20Bass/Epilogue-Blink.rbs) — 131 BPM · origem: Drum & Bass · pasta
 - [Epilogue-Metro.rbs](Drum%20%26%20Bass/Epilogue-Metro.rbs) — 122 BPM · origem: Drum & Bass · pasta
@@ -4250,8 +4100,10 @@ songs/
 - [Equal2000_rmX.rbs](Drum%20%26%20Bass/Equal2000_rmX.rbs) — 140 BPM · origem: Drum & Bass · pasta
 - [EreminEdik-Thirst.rbs](Drum%20%26%20Bass/EreminEdik-Thirst.rbs) — 140 BPM · origem: Drum & Bass · pasta
 - [Evil Aspirations PBE.rbs](Drum%20%26%20Bass/Evil%20Aspirations%20PBE.rbs) — 140 BPM · origem: Drum & Bass · pasta
+- [Ex2k-BeyondtheHorizon.rbs](Drum%20%26%20Bass/Ex2k-BeyondtheHorizon.rbs) — 150 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [Ex2k-Deliverance.rbs](Drum%20%26%20Bass/Ex2k-Deliverance.rbs) — 150 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [eXitus-SoulofaMachine.rbs](Drum%20%26%20Bass/eXitus-SoulofaMachine.rbs) — 160 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [extrava-alieninvasion.rbs](Drum%20%26%20Bass/extrava-alieninvasion.rbs) · origem: Drum & Bass · pasta
-- [extrava-orionsbeat.rbs](Drum%20%26%20Bass/extrava-orionsbeat.rbs) — 123 BPM · origem: Drum & Bass · pasta
 - [Face-pushin.rbs](Drum%20%26%20Bass/Face-pushin.rbs) — 135 BPM · origem: Drum & Bass · pasta
 - [FarFarAwayInAnotherGalaxy.rbs](Drum%20%26%20Bass/FarFarAwayInAnotherGalaxy.rbs) — 148 BPM · origem: Drum & Bass · pasta
 - [ferrari action.rbs](Drum%20%26%20Bass/ferrari%20action.rbs) — 138 BPM · origem: Drum & Bass · pasta
@@ -4262,19 +4114,23 @@ songs/
 - [FlipDog-Corrigangetsdrunkin.rbs](Drum%20%26%20Bass/FlipDog-Corrigangetsdrunkin.rbs) — 136 BPM · origem: Drum & Bass · pasta
 - [FlipDog-Corrigantravelabout.rbs](Drum%20%26%20Bass/FlipDog-Corrigantravelabout.rbs) — 138 BPM · origem: Drum & Bass · pasta
 - [Flying_Through_Infinity.rbs](Drum%20%26%20Bass/Flying_Through_Infinity.rbs) — 145 BPM · origem: Drum & Bass · pasta
+- [foulalander-DBkommt.rbs](Drum%20%26%20Bass/foulalander-DBkommt.rbs) — 152 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [foulalander-SOSSOSSOS.rbs](Drum%20%26%20Bass/foulalander-SOSSOSSOS.rbs) — 143 BPM · origem: Drum & Bass · pasta
 - [Four Seasons of Bass.rbs](Drum%20%26%20Bass/Four%20Seasons%20of%20Bass.rbs) — 140 BPM · origem: Drum & Bass · pasta
 - [FriendsofoLO-monolinguaeoLO.rbs](Drum%20%26%20Bass/FriendsofoLO-monolinguaeoLO.rbs) — 145 BPM · origem: Drum & Bass · pasta
-- [Fueled.rbs](Drum%20%26%20Bass/Fueled.rbs) — 110 BPM · origem: Drum & Bass · pasta
+- [Fusion-FeverishPace.rbs](Drum%20%26%20Bass/Fusion-FeverishPace.rbs) — 160 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Fusion-WithDeepRespect.rbs](Drum%20%26%20Bass/Fusion-WithDeepRespect.rbs) — 140 BPM · origem: Drum & Bass · pasta
 - [gamer.rbs](Drum%20%26%20Bass/gamer.rbs) — 140 BPM · origem: Drum & Bass · pasta
 - [Gamma Player (Drum and Bass Mix).rbs](Drum%20%26%20Bass/Gamma%20Player%20%28Drum%20and%20Bass%20Mix%29.rbs) · origem: Drum & Bass · alta
 - [gemoglobin.rbs](Drum%20%26%20Bass/gemoglobin.rbs) — 140 BPM · origem: Drum & Bass · pasta
-- [GeneralDeejays-SilentWater.rbs](Drum%20%26%20Bass/GeneralDeejays-SilentWater.rbs) — 110 BPM · origem: Drum & Bass · pasta
 - [GH8XXX-XXXGroove.rbs](Drum%20%26%20Bass/GH8XXX-XXXGroove.rbs) — 128 BPM · origem: Drum & Bass · pasta
 - [GHETTOALIEN-SILENCERMX.rbs](Drum%20%26%20Bass/GHETTOALIEN-SILENCERMX.rbs) — 137 BPM · origem: Drum & Bass · pasta
 - [GINYU-MarchOfTheModsK2mix.rbs](Drum%20%26%20Bass/GINYU-MarchOfTheModsK2mix.rbs) — 130 BPM · origem: Drum & Bass · pasta
 - [GiovanniC-entermyworld2nded.rbs](Drum%20%26%20Bass/GiovanniC-entermyworld2nded.rbs) — 140 BPM · origem: Drum & Bass · pasta
+- [gn0me-russianwinter.rbs](Drum%20%26%20Bass/gn0me-russianwinter.rbs) — 180 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [gn0me-theugly.rbs](Drum%20%26%20Bass/gn0me-theugly.rbs) — 191 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [gn0me-wakinghours.rbs](Drum%20%26%20Bass/gn0me-wakinghours.rbs) — 151 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [Goerch-BlackMoon.rbs](Drum%20%26%20Bass/Goerch-BlackMoon.rbs) — 155 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Goldentimes.rbs](Drum%20%26%20Bass/Goldentimes.rbs) — 116 BPM · origem: Drum & Bass · alta
 - [grammatix.rbs](Drum%20%26%20Bass/grammatix.rbs) — 140 BPM · origem: Drum & Bass · pasta
 - [GRataj-MadMantraJungleRemix.rbs](Drum%20%26%20Bass/GRataj-MadMantraJungleRemix.rbs) — 140 BPM · origem: Drum & Bass · alta
@@ -4283,13 +4139,12 @@ songs/
 - [groovechild-discordiasimple.rbs](Drum%20%26%20Bass/groovechild-discordiasimple.rbs) — 134 BPM · origem: Drum & Bass · pasta
 - [groovechild-peacethrumusic.rbs](Drum%20%26%20Bass/groovechild-peacethrumusic.rbs) — 125 BPM · origem: Drum & Bass · pasta
 - [groovechild-wonderingiceflo.rbs](Drum%20%26%20Bass/groovechild-wonderingiceflo.rbs) — 136 BPM · origem: Drum & Bass · pasta
-- [haaga79-keepitalive.rbs](Drum%20%26%20Bass/haaga79-keepitalive.rbs) — 109 BPM · origem: Drum & Bass · pasta
 - [Hallucination.rbs](Drum%20%26%20Bass/Hallucination.rbs) — 162 BPM · origem: Hard Techno Schranz · batida medida 20/12/2026
 - [Hard.rbs](Drum%20%26%20Bass/Hard.rbs) — 160 BPM · origem: Hard Techno Schranz · batida medida 20/12/2026
 - [HeatMiservsFreezeMiser.rbs](Drum%20%26%20Bass/HeatMiservsFreezeMiser.rbs) — 127 BPM · origem: Drum & Bass · pasta
 - [HIGH TIMES.rbs](Drum%20%26%20Bass/HIGH%20TIMES.rbs) — 128 BPM · origem: Drum & Bass · pasta
-- [Homeboy relaX.rbs](Drum%20%26%20Bass/Homeboy%20relaX.rbs) — 75 BPM · origem: Drum & Bass · pasta
 - [Hostile Debris.rbs](Drum%20%26%20Bass/Hostile%20Debris.rbs) — 140 BPM · origem: Drum & Bass · pasta
+- [Hour wasted.rbs](Drum%20%26%20Bass/Hour%20wasted.rbs) — 140 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Hunting the brothers.rbs](Drum%20%26%20Bass/Hunting%20the%20brothers.rbs) — 140 BPM · origem: Drum & Bass · pasta
 - [HUSH-openya.rbs](Drum%20%26%20Bass/HUSH-openya.rbs) — 140 BPM · origem: Drum & Bass · pasta
 - [I love Orbit.rbs](Drum%20%26%20Bass/I%20love%20Orbit.rbs) — 140 BPM · origem: Drum & Bass · pasta
@@ -4309,7 +4164,9 @@ songs/
 - [JackPlug-endless.rbs](Drum%20%26%20Bass/JackPlug-endless.rbs) — 168 BPM · origem: Drum & Bass · pasta
 - [JackPlug-nocturnal.rbs](Drum%20%26%20Bass/JackPlug-nocturnal.rbs) — 180 BPM · origem: Drum & Bass · alta
 - [JackPlug-PCFTerror.rbs](Drum%20%26%20Bass/JackPlug-PCFTerror.rbs) — 170 BPM · origem: Hardcore · batida medida 20/12/2026
+- [JackPlug-VeggieNoodles.rbs](Drum%20%26%20Bass/JackPlug-VeggieNoodles.rbs) — 160 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [jesuspark-gunjawbite.rbs](Drum%20%26%20Bass/jesuspark-gunjawbite.rbs) — 160 BPM · origem: Hard Techno Schranz · batida medida 20/12/2026
+- [jesuspark-suavenavaja.rbs](Drum%20%26%20Bass/jesuspark-suavenavaja.rbs) — 162 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Jetpack Monkey.rbs](Drum%20%26%20Bass/Jetpack%20Monkey.rbs) — 140 BPM · origem: Drum & Bass · pasta
 - [jewls (edit).rbs](Drum%20%26%20Bass/jewls%20%28edit%29.rbs) — 140 BPM · origem: Drum & Bass · alta
 - [Jonas-2000.rbs](Drum%20%26%20Bass/Jonas-2000.rbs) — 160 BPM · origem: Hard Techno Schranz · batida medida 20/12/2026
@@ -4317,11 +4174,11 @@ songs/
 - [Jonas-Fireworks.rbs](Drum%20%26%20Bass/Jonas-Fireworks.rbs) — 140 BPM · origem: Drum & Bass · pasta
 - [Jonas-LosMeniasDoBrasil.rbs](Drum%20%26%20Bass/Jonas-LosMeniasDoBrasil.rbs) — 125 BPM · origem: Drum & Bass · pasta
 - [Jonas-WhereAngelsFearToTrea.rbs](Drum%20%26%20Bass/Jonas-WhereAngelsFearToTrea.rbs) — 140 BPM · origem: Drum & Bass · alta
+- [JonE-sleaze_mysta.rbs](Drum%20%26%20Bass/JonE-sleaze_mysta.rbs) — 159 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Journey_2.rbs](Drum%20%26%20Bass/Journey_2.rbs) — 171 BPM · origem: Hard Techno Schranz · batida medida 20/12/2026
 - [JuicyFruit(orbit).rbs](Drum%20%26%20Bass/JuicyFruit%28orbit%29.rbs) — 140 BPM · origem: Drum & Bass · pasta
 - [Jungle Safari - Jason Davis.rbs](Drum%20%26%20Bass/Jungle%20Safari%20-%20Jason%20Davis.rbs) — 133 BPM · origem: Drum & Bass · alta
 - [Jungle.rbs](Drum%20%26%20Bass/Jungle.rbs) — 155 BPM · origem: Drum & Bass · alta
-- [jungle_fraction_battle.rbs](Drum%20%26%20Bass/jungle_fraction_battle.rbs) — 85 BPM · origem: Drum & Bass · alta
 - [Jungletreck.rbs](Drum%20%26%20Bass/Jungletreck.rbs) — 140 BPM · origem: Drum & Bass · alta
 - [just cruz'n'.rbs](Drum%20%26%20Bass/just%20cruz%27n%27.rbs) · origem: Drum & Bass · pasta
 - [JustNoiz(DjDenver remix).rbs](Drum%20%26%20Bass/JustNoiz%28DjDenver%20remix%29.rbs) — 140 BPM · origem: Drum & Bass · pasta
@@ -4343,6 +4200,8 @@ songs/
 - [LateAgain....rbs](Drum%20%26%20Bass/LateAgain....rbs) — 120 BPM · origem: Drum & Bass · pasta
 - [LAW-DoubleBarrel.rbs](Drum%20%26%20Bass/LAW-DoubleBarrel.rbs) — 168 BPM · origem: Drum & Bass · alta
 - [LAW-Quazer.rbs](Drum%20%26%20Bass/LAW-Quazer.rbs) — 140 BPM · origem: Drum & Bass · pasta
+- [LAW-Transcend.rbs](Drum%20%26%20Bass/LAW-Transcend.rbs) — 151 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [lawremixes-transcendremix.rbs](Drum%20%26%20Bass/lawremixes-transcendremix.rbs) — 151 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [LazerBill-CoolMemory.rbs](Drum%20%26%20Bass/LazerBill-CoolMemory.rbs) — 140 BPM · origem: Drum & Bass · pasta
 - [LazerBill-DasBootup.rbs](Drum%20%26%20Bass/LazerBill-DasBootup.rbs) — 170 BPM · origem: Hard Techno Schranz · batida medida 20/12/2026
 - [LazerBill-OnAJazzVibeTripDu.rbs](Drum%20%26%20Bass/LazerBill-OnAJazzVibeTripDu.rbs) — 85 BPM · origem: Drum & Bass · pasta
@@ -4350,7 +4209,7 @@ songs/
 - [LazerBill-SpiritManChillage.rbs](Drum%20%26%20Bass/LazerBill-SpiritManChillage.rbs) — 90 BPM · origem: Drum & Bass · pasta
 - [LazerBill-StickShiftChange.rbs](Drum%20%26%20Bass/LazerBill-StickShiftChange.rbs) — 124 BPM · origem: Drum & Bass · pasta
 - [LazerBill-WhoIsTheDoctor.rbs](Drum%20%26%20Bass/LazerBill-WhoIsTheDoctor.rbs) — 135 BPM · origem: Drum & Bass · pasta
-- [Legal34-Nice.rbs](Drum%20%26%20Bass/Legal34-Nice.rbs) — 90 BPM · origem: Drum & Bass · pasta
+- [Legal34-YesIndeed.rbs](Drum%20%26%20Bass/Legal34-YesIndeed.rbs) — 155 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [lildnboy.rbs](Drum%20%26%20Bass/lildnboy.rbs) — 151 BPM · origem: Drum & Bass · pasta
 - [Lillis-Catch.rbs](Drum%20%26%20Bass/Lillis-Catch.rbs) — 142 BPM · origem: Drum & Bass · pasta
 - [Liquid Birth II.rbs](Drum%20%26%20Bass/Liquid%20Birth%20II.rbs) — 141 BPM · origem: Drum & Bass · pasta
@@ -4367,7 +4226,6 @@ songs/
 - [MagnussonSchroede-Fonkatron.rbs](Drum%20%26%20Bass/MagnussonSchroede-Fonkatron.rbs) — 114 BPM · origem: Drum & Bass · pasta
 - [mania.rbs](Drum%20%26%20Bass/mania.rbs) — 176 BPM · origem: Drum & Bass · pasta
 - [maniacos.rbs](Drum%20%26%20Bass/maniacos.rbs) — 140 BPM · origem: Drum & Bass · pasta
-- [Manic Delay.rbs](Drum%20%26%20Bass/Manic%20Delay.rbs) — 110 BPM · origem: Drum & Bass · pasta
 - [mashsmelo-BirdFlight.rbs](Drum%20%26%20Bass/mashsmelo-BirdFlight.rbs) — 140 BPM · origem: Drum & Bass · pasta
 - [mashsmelo-DarkSideOfTheMoon.rbs](Drum%20%26%20Bass/mashsmelo-DarkSideOfTheMoon.rbs) — 120 BPM · origem: Drum & Bass · alta
 - [mashsmelo-Heavensgatemashmi.rbs](Drum%20%26%20Bass/mashsmelo-Heavensgatemashmi.rbs) — 140 BPM · origem: Drum & Bass · pasta
@@ -4384,19 +4242,16 @@ songs/
 - [Matija-BrekingbeatzofZagreb.rbs](Drum%20%26%20Bass/Matija-BrekingbeatzofZagreb.rbs) — 130 BPM · origem: Drum & Bass · pasta
 - [Matija-Inlove.rbs](Drum%20%26%20Bass/Matija-Inlove.rbs) — 166 BPM · origem: Drum & Bass · alta
 - [Matija-Jungleskydrive.rbs](Drum%20%26%20Bass/Matija-Jungleskydrive.rbs) — 134 BPM · origem: Drum & Bass · alta
+- [MATRIX.rbs](Drum%20%26%20Bass/MATRIX.rbs) — 156 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Mattondamusic-Application.rbs](Drum%20%26%20Bass/Mattondamusic-Application.rbs) — 140 BPM · origem: Drum & Bass · pasta
-- [Mattondamusic-Eutripia.rbs](Drum%20%26%20Bass/Mattondamusic-Eutripia.rbs) — 80 BPM · origem: Drum & Bass · pasta
 - [medium-rare.rbs](Drum%20%26%20Bass/medium-rare.rbs) — 140 BPM · origem: Drum & Bass · pasta
 - [Medium.rbs](Drum%20%26%20Bass/Medium.rbs) — 140 BPM · origem: Drum & Bass · pasta
 - [Metallicon+.rbs](Drum%20%26%20Bass/Metallicon%2B.rbs) — 120 BPM · origem: Drum & Bass · pasta
 - [Metallicon.rbs](Drum%20%26%20Bass/Metallicon.rbs) — 120 BPM · origem: Drum & Bass · pasta
 - [Micromat-Kreis039.rbs](Drum%20%26%20Bass/Micromat-Kreis039.rbs) — 177 BPM · origem: Trance · batida medida 20/12/2026
 - [Micromat-LeavingMars.rbs](Drum%20%26%20Bass/Micromat-LeavingMars.rbs) — 105 BPM · origem: Drum & Bass · pasta
-- [Micromat-MyShoulder.rbs](Drum%20%26%20Bass/Micromat-MyShoulder.rbs) — 122 BPM · origem: Drum & Bass · pasta
 - [Micromat-Nachtschwaermer.rbs](Drum%20%26%20Bass/Micromat-Nachtschwaermer.rbs) — 165 BPM · origem: Hard Techno Schranz · batida medida 20/12/2026
-- [Micromat-SongforLisa.rbs](Drum%20%26%20Bass/Micromat-SongforLisa.rbs) — 97 BPM · origem: Drum & Bass · pasta
 - [mikey-k2.rbs](Drum%20%26%20Bass/mikey-k2.rbs) — 144 BPM · origem: Drum & Bass · pasta
-- [mikey-orbitalcruise.rbs](Drum%20%26%20Bass/mikey-orbitalcruise.rbs) — 90 BPM · origem: Drum & Bass · pasta
 - [minimalconceptth-PLURdnbrmx.rbs](Drum%20%26%20Bass/minimalconceptth-PLURdnbrmx.rbs) — 190 BPM · origem: Drum & Bass · pasta
 - [MiWi-Daedalus.rbs](Drum%20%26%20Bass/MiWi-Daedalus.rbs) — 144 BPM · origem: Drum & Bass · pasta
 - [MiWi-Jungle.rbs](Drum%20%26%20Bass/MiWi-Jungle.rbs) — 95 BPM · origem: Drum & Bass · alta
@@ -4410,7 +4265,6 @@ songs/
 - [MrZteefaz-Heavensgate.rbs](Drum%20%26%20Bass/MrZteefaz-Heavensgate.rbs) — 140 BPM · origem: Drum & Bass · pasta
 - [MrZteefaz-Rednblack.rbs](Drum%20%26%20Bass/MrZteefaz-Rednblack.rbs) — 152 BPM · origem: Drum & Bass · pasta
 - [MrZteefaz-Silence2.rbs](Drum%20%26%20Bass/MrZteefaz-Silence2.rbs) — 137 BPM · origem: Drum & Bass · pasta
-- [MrZteefaz-Wantaname.rbs](Drum%20%26%20Bass/MrZteefaz-Wantaname.rbs) — 90 BPM · origem: Drum & Bass · pasta
 - [murka_double_remix.rbs](Drum%20%26%20Bass/murka_double_remix.rbs) — 140 BPM · origem: Drum & Bass · pasta
 - [Mutilated Species II.rbs](Drum%20%26%20Bass/Mutilated%20Species%20II.rbs) — 125 BPM · origem: Drum & Bass · pasta
 - [Mutliated Species.rbs](Drum%20%26%20Bass/Mutliated%20Species.rbs) — 125 BPM · origem: Drum & Bass · pasta
@@ -4420,8 +4274,8 @@ songs/
 - [newman-AxelfofJungle.rbs](Drum%20%26%20Bass/newman-AxelfofJungle.rbs) — 120 BPM · origem: Drum & Bass · alta
 - [NiclasLundqvi-SUNTempest_rm.rbs](Drum%20%26%20Bass/NiclasLundqvi-SUNTempest_rm.rbs) — 140 BPM · origem: Drum & Bass · pasta
 - [Night Dutch.rbs](Drum%20%26%20Bass/Night%20Dutch.rbs) — 180 BPM · origem: Drum & Bass · pasta
-- [Nirvana.rbs](Drum%20%26%20Bass/Nirvana.rbs) — 115 BPM · origem: Drum & Bass · pasta
 - [No Joke.rbs](Drum%20%26%20Bass/No%20Joke.rbs) — 140 BPM · origem: Drum & Bass · pasta
+- [No misstake.rbs](Drum%20%26%20Bass/No%20misstake.rbs) — 160 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [OINK-CharliesBlues.rbs](Drum%20%26%20Bass/OINK-CharliesBlues.rbs) — 137 BPM · origem: Drum & Bass · pasta
 - [oLO-dancenow.rbs](Drum%20%26%20Bass/oLO-dancenow.rbs) — 160 BPM · origem: Hard Techno Schranz · batida medida 20/12/2026
 - [oLO-EUrope.rbs](Drum%20%26%20Bass/oLO-EUrope.rbs) — 137 BPM · origem: Drum & Bass · pasta
@@ -4432,6 +4286,7 @@ songs/
 - [oLO-oLOsscary.rbs](Drum%20%26%20Bass/oLO-oLOsscary.rbs) — 139 BPM · origem: Drum & Bass · pasta
 - [oLO-openhearts.rbs](Drum%20%26%20Bass/oLO-openhearts.rbs) — 140 BPM · origem: Drum & Bass · pasta
 - [oLO-Similedue.rbs](Drum%20%26%20Bass/oLO-Similedue.rbs) — 144 BPM · origem: Drum & Bass · pasta
+- [omega777-timewarp.rbs](Drum%20%26%20Bass/omega777-timewarp.rbs) — 157 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Open Sky.rbs](Drum%20%26%20Bass/Open%20Sky.rbs) — 133 BPM · origem: Drum & Bass · pasta
 - [Open Wounds (Axiom RMX).rbs](Drum%20%26%20Bass/Open%20Wounds%20%28Axiom%20RMX%29.rbs) — 210 BPM · origem: Hard Techno Schranz · batida medida 20/12/2026
 - [opera dodici (equinox radio dub).rbs](Drum%20%26%20Bass/opera%20dodici%20%28equinox%20radio%20dub%29.rbs) — 120 BPM · origem: Drum & Bass · pasta
@@ -4443,22 +4298,25 @@ songs/
 - [orbitaliator.rbs](Drum%20%26%20Bass/orbitaliator.rbs) — 143 BPM · origem: Drum & Bass · pasta
 - [orbitlife.rbs](Drum%20%26%20Bass/orbitlife.rbs) — 100 BPM · origem: Drum & Bass · pasta
 - [Organ.rbs](Drum%20%26%20Bass/Organ.rbs) — 155 BPM · origem: Drum & Bass · alta
+- [Orion - System 2000.rbs](Drum%20%26%20Bass/Orion%20-%20System%202000.rbs) — 160 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [OS933-DnBX.rbs](Drum%20%26%20Bass/OS933-DnBX.rbs) — 169 BPM · origem: Drum & Bass · pasta
 - [OTCS(dmx-remix).rbs](Drum%20%26%20Bass/OTCS%28dmx-remix%29.rbs) — 75 BPM · origem: Drum & Bass · pasta
 - [otherox-hotpursue.rbs](Drum%20%26%20Bass/otherox-hotpursue.rbs) — 139 BPM · origem: Drum & Bass · pasta
 - [otherox-newlife.rbs](Drum%20%26%20Bass/otherox-newlife.rbs) — 140 BPM · origem: Drum & Bass · pasta
+- [Party_People_2.rbs](Drum%20%26%20Bass/Party_People_2.rbs) — 174 BPM · origem: Hardcore · pontuacao cruzada 20/12/2026
 - [PartyJUNGLE.rbs](Drum%20%26%20Bass/PartyJUNGLE.rbs) — 162 BPM · origem: Drum & Bass · alta
 - [PartyMarty-Wisdomality.rbs](Drum%20%26%20Bass/PartyMarty-Wisdomality.rbs) — 138 BPM · origem: Drum & Bass · pasta
-- [Pat-LightBlack.rbs](Drum%20%26%20Bass/Pat-LightBlack.rbs) — 100 BPM · origem: Drum & Bass · pasta
 - [peace4si.rbs](Drum%20%26%20Bass/peace4si.rbs) — 166 BPM · origem: Hard Techno Schranz · batida medida 20/12/2026
-- [Peff-BlockOUT.rbs](Drum%20%26%20Bass/Peff-BlockOUT.rbs) — 114 BPM · origem: Drum & Bass · pasta
 - [Peff-CanofVibe.rbs](Drum%20%26%20Bass/Peff-CanofVibe.rbs) — 129 BPM · origem: Drum & Bass · pasta
 - [Peff-canofvibeSR10.rbs](Drum%20%26%20Bass/Peff-canofvibeSR10.rbs) — 129 BPM · origem: Drum & Bass · pasta
 - [Peff-epriori.rbs](Drum%20%26%20Bass/Peff-epriori.rbs) — 317 BPM · origem: Drum & Bass · alta
+- [Peff-I0.rbs](Drum%20%26%20Bass/Peff-I0.rbs) — 166 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Peff-Phunxtacy12LongMix.rbs](Drum%20%26%20Bass/Peff-Phunxtacy12LongMix.rbs) — 136 BPM · origem: Drum & Bass · pasta
 - [Peff-PhunxtacyRadioEdit.rbs](Drum%20%26%20Bass/Peff-PhunxtacyRadioEdit.rbs) — 136 BPM · origem: Drum & Bass · pasta
+- [Peff-TransparentDarkness.rbs](Drum%20%26%20Bass/Peff-TransparentDarkness.rbs) — 166 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Peff-Ultrapan303a.rbs](Drum%20%26%20Bass/Peff-Ultrapan303a.rbs) — 160 BPM · origem: Drum & Bass · pasta
 - [Peff-UnfinishedMiniDemo.rbs](Drum%20%26%20Bass/Peff-UnfinishedMiniDemo.rbs) — 134 BPM · origem: Drum & Bass · pasta
+- [PeffEdition.rbs](Drum%20%26%20Bass/PeffEdition.rbs) — 166 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Phase1-APartofMe.rbs](Drum%20%26%20Bass/Phase1-APartofMe.rbs) — 140 BPM · origem: Drum & Bass · pasta
 - [Phase1-CruisinoverSidney.rbs](Drum%20%26%20Bass/Phase1-CruisinoverSidney.rbs) — 128 BPM · origem: Drum & Bass · pasta
 - [Phase1-Investigator.rbs](Drum%20%26%20Bass/Phase1-Investigator.rbs) — 138 BPM · origem: Drum & Bass · pasta
@@ -4472,14 +4330,13 @@ songs/
 - [Poor_Flowers_remix.rbs](Drum%20%26%20Bass/Poor_Flowers_remix.rbs) — 83 BPM · origem: Drum & Bass · pasta
 - [prometeo-serialkiller.rbs](Drum%20%26%20Bass/prometeo-serialkiller.rbs) — 140 BPM · origem: Drum & Bass · pasta
 - [psychobuilder-sunshine.rbs](Drum%20%26%20Bass/psychobuilder-sunshine.rbs) — 170 BPM · origem: Hard Techno Schranz · batida medida 20/12/2026
+- [Quarantin.rbs](Drum%20%26%20Bass/Quarantin.rbs) — 150 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Radian-OrboticPulsations.rbs](Drum%20%26%20Bass/Radian-OrboticPulsations.rbs) — 146 BPM · origem: Drum & Bass · pasta
+- [Radian-PowerNode.rbs](Drum%20%26%20Bass/Radian-PowerNode.rbs) — 164 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Radium.rbs](Drum%20%26%20Bass/Radium.rbs) — 170 BPM · origem: Drum & Bass · pasta
 - [Rage!!! (remix).rbs](Drum%20%26%20Bass/Rage%21%21%21%20%28remix%29.rbs) — 140 BPM · origem: Drum & Bass · pasta
 - [Rage-CALMLIKEABOMB.rbs](Drum%20%26%20Bass/Rage-CALMLIKEABOMB.rbs) — 140 BPM · origem: Drum & Bass · pasta
-- [random-icsEXP.rbs](Drum%20%26%20Bass/random-icsEXP.rbs) — 90 BPM · origem: Drum & Bass · pasta
 - [random-ourfreequences.rbs](Drum%20%26%20Bass/random-ourfreequences.rbs) — 110 BPM · origem: Drum & Bass · pasta
-- [random-TRILOGYepisodefromth.rbs](Drum%20%26%20Bass/random-TRILOGYepisodefromth.rbs) — 85 BPM · origem: Hard Techno Schranz · batida medida 20/12/2026
-- [random-TRILOGYpresentepisod.rbs](Drum%20%26%20Bass/random-TRILOGYpresentepisod.rbs) — 85 BPM · origem: Drum & Bass · pasta
 - [ravemission.rbs](Drum%20%26%20Bass/ravemission.rbs) — 140 BPM · origem: Drum & Bass · pasta
 - [RaVeRY-AGITATE.rbs](Drum%20%26%20Bass/RaVeRY-AGITATE.rbs) — 180 BPM · origem: Drum & Bass · pasta
 - [RaVeRY-Annihilation.rbs](Drum%20%26%20Bass/RaVeRY-Annihilation.rbs) — 180 BPM · origem: Drum & Bass · pasta
@@ -4517,6 +4374,7 @@ songs/
 - [RaVeRY-TRANSGRESSOR.rbs](Drum%20%26%20Bass/RaVeRY-TRANSGRESSOR.rbs) — 175 BPM · origem: Drum & Bass · pasta
 - [RaVeRY-Vault.rbs](Drum%20%26%20Bass/RaVeRY-Vault.rbs) — 185 BPM · origem: Drum & Bass · pasta
 - [RaVeRY-VICTORY.rbs](Drum%20%26%20Bass/RaVeRY-VICTORY.rbs) — 190 BPM · origem: Drum & Bass · pasta
+- [RaVeRY-WRATH.rbs](Drum%20%26%20Bass/RaVeRY-WRATH.rbs) — 189 BPM · origem: Trance · pontuacao cruzada 20/12/2026
 - [RaVeRY-WReCkSteppA.rbs](Drum%20%26%20Bass/RaVeRY-WReCkSteppA.rbs) — 200 BPM · origem: Drum & Bass · pasta
 - [rawadict-ktemine.rbs](Drum%20%26%20Bass/rawadict-ktemine.rbs) — 147 BPM · origem: Drum & Bass · pasta
 - [Raz-indajungle.rbs](Drum%20%26%20Bass/Raz-indajungle.rbs) — 140 BPM · origem: Drum & Bass · alta
@@ -4526,6 +4384,7 @@ songs/
 - [RCU-FailureRemix.rbs](Drum%20%26%20Bass/RCU-FailureRemix.rbs) — 120 BPM · origem: Drum & Bass · pasta
 - [REACTOR_2.rbs](Drum%20%26%20Bass/REACTOR_2.rbs) — 190 BPM · origem: Trance · batida medida 20/12/2026
 - [realm-Evolution.rbs](Drum%20%26%20Bass/realm-Evolution.rbs) — 140 BPM · origem: Drum & Bass · alta
+- [realm-Fusion.rbs](Drum%20%26%20Bass/realm-Fusion.rbs) — 150 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [realm-Iwannabreakthings.rbs](Drum%20%26%20Bass/realm-Iwannabreakthings.rbs) — 185 BPM · origem: Drum & Bass · pasta
 - [realm-junglebells.rbs](Drum%20%26%20Bass/realm-junglebells.rbs) — 160 BPM · origem: Drum & Bass · alta
 - [realm-LifeCycle.rbs](Drum%20%26%20Bass/realm-LifeCycle.rbs) — 180 BPM · origem: Drum & Bass · pasta
@@ -4533,7 +4392,6 @@ songs/
 - [realm-NewYorkMindState.rbs](Drum%20%26%20Bass/realm-NewYorkMindState.rbs) — 165 BPM · origem: Hard Techno Schranz · batida medida 20/12/2026
 - [realm-SuperNatural.rbs](Drum%20%26%20Bass/realm-SuperNatural.rbs) — 180 BPM · origem: Trance · batida medida 20/12/2026
 - [ReBellion.rbs](Drum%20%26%20Bass/ReBellion.rbs) — 140 BPM · origem: Drum & Bass · pasta
-- [ReBirthday.rbs](Drum%20%26%20Bass/ReBirthday.rbs) — 116 BPM · origem: Drum & Bass · pasta
 - [Red_Step.rbs](Drum%20%26%20Bass/Red_Step.rbs) — 180 BPM · origem: Trance · batida medida 20/12/2026
 - [ReFruity2.rbs](Drum%20%26%20Bass/ReFruity2.rbs) — 185 BPM · origem: Trance · batida medida 20/12/2026
 - [ReggieB-DerSuferderHurenboc.rbs](Drum%20%26%20Bass/ReggieB-DerSuferderHurenboc.rbs) — 140 BPM · origem: Drum & Bass · pasta
@@ -4564,6 +4422,7 @@ songs/
 - [sandor.rbs](Drum%20%26%20Bass/sandor.rbs) — 93 BPM · origem: Drum & Bass · pasta
 - [sanzo11.rbs](Drum%20%26%20Bass/sanzo11.rbs) — 157 BPM · origem: Drum & Bass · alta
 - [Saw Vs Square.rbs](Drum%20%26%20Bass/Saw%20Vs%20Square.rbs) — 140 BPM · origem: Drum & Bass · pasta
+- [schweeb_fux0redMORE__.rbs](Drum%20%26%20Bass/schweeb_fux0redMORE__.rbs) — 180 BPM · origem: Trance · pontuacao cruzada 20/12/2026
 - [scorge-illuminationscorgerm.rbs](Drum%20%26%20Bass/scorge-illuminationscorgerm.rbs) — 142 BPM · origem: Drum & Bass · pasta
 - [Scotticize.rbs](Drum%20%26%20Bass/Scotticize.rbs) — 144 BPM · origem: Drum & Bass · pasta
 - [Scriptiy-alloy.rbs](Drum%20%26%20Bass/Scriptiy-alloy.rbs) — 185 BPM · origem: Hard Techno Schranz · batida medida 20/12/2026
@@ -4572,9 +4431,10 @@ songs/
 - [Scriptiy-Strictly.rbs](Drum%20%26%20Bass/Scriptiy-Strictly.rbs) — 160 BPM · origem: Drum & Bass · pasta
 - [set mode +V.rbs](Drum%20%26%20Bass/set%20mode%20%2BV.rbs) — 54 BPM · origem: Drum & Bass · pasta
 - [Shlaufux-janet.rbs](Drum%20%26%20Bass/Shlaufux-janet.rbs) — 120 BPM · origem: Drum & Bass · pasta
+- [ShockWave-FluidSystem.rbs](Drum%20%26%20Bass/ShockWave-FluidSystem.rbs) — 180 BPM · origem: Techno · pontuacao cruzada 20/12/2026
 - [ShockWave-MusicMachineDnBed.rbs](Drum%20%26%20Bass/ShockWave-MusicMachineDnBed.rbs) — 165 BPM · origem: Drum & Bass · pasta
 - [ShockWaveCrea-TimeforNordBe.rbs](Drum%20%26%20Bass/ShockWaveCrea-TimeforNordBe.rbs) — 145 BPM · origem: Drum & Bass · pasta
-- [ShockWaveCreations-EcstatiK.rbs](Drum%20%26%20Bass/ShockWaveCreations-EcstatiK.rbs) — 70 BPM · origem: Drum & Bass · alta
+- [ShockWaveCreati-WorldReborn.rbs](Drum%20%26%20Bass/ShockWaveCreati-WorldReborn.rbs) — 150 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [SKOK-BebsysBounce.rbs](Drum%20%26%20Bass/SKOK-BebsysBounce.rbs) — 140 BPM · origem: Drum & Bass · pasta
 - [SKOK-DotsandDashes.rbs](Drum%20%26%20Bass/SKOK-DotsandDashes.rbs) — 130 BPM · origem: Drum & Bass · pasta
 - [SKOK-DotsandDashesIII.rbs](Drum%20%26%20Bass/SKOK-DotsandDashesIII.rbs) — 130 BPM · origem: Drum & Bass · pasta
@@ -4593,6 +4453,7 @@ songs/
 - [slade-PoisonRemix.rbs](Drum%20%26%20Bass/slade-PoisonRemix.rbs) — 141 BPM · origem: Drum & Bass · pasta
 - [slade-polarxsplar.rbs](Drum%20%26%20Bass/slade-polarxsplar.rbs) — 180 BPM · origem: Drum & Bass · pasta
 - [slade-stepuptothefuture.rbs](Drum%20%26%20Bass/slade-stepuptothefuture.rbs) — 141 BPM · origem: Drum & Bass · pasta
+- [sladeanmarty-orionproject.rbs](Drum%20%26%20Bass/sladeanmarty-orionproject.rbs) — 164 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [SladeDaTurtle-Scream.rbs](Drum%20%26%20Bass/SladeDaTurtle-Scream.rbs) — 175 BPM · origem: Trance · batida medida 20/12/2026
 - [SLADERaVeRy-kane2plasmaflow.rbs](Drum%20%26%20Bass/SLADERaVeRy-kane2plasmaflow.rbs) — 192 BPM · origem: Drum & Bass · pasta
 - [sladeRaVeRy-smalltimegangst.rbs](Drum%20%26%20Bass/sladeRaVeRy-smalltimegangst.rbs) — 170 BPM · origem: Drum & Bass · pasta
@@ -4614,11 +4475,10 @@ songs/
 - [Spoton-World war3inspace.rbs](Drum%20%26%20Bass/Spoton-World%20war3inspace.rbs) — 140 BPM · origem: Drum & Bass · pasta
 - [sputnik5.rbs](Drum%20%26%20Bass/sputnik5.rbs) — 145 BPM · origem: Drum & Bass · pasta
 - [SpyrosB-PureGeneration.rbs](Drum%20%26%20Bass/SpyrosB-PureGeneration.rbs) — 140 BPM · origem: Drum & Bass · pasta
-- [SquidSquad-LUNARECLIPSE.rbs](Drum%20%26%20Bass/SquidSquad-LUNARECLIPSE.rbs) — 63 BPM · origem: Drum & Bass · pasta
 - [Stardust-CubaLibre.rbs](Drum%20%26%20Bass/Stardust-CubaLibre.rbs) — 138 BPM · origem: Drum & Bass · pasta
 - [Stardust-TheDaydream.rbs](Drum%20%26%20Bass/Stardust-TheDaydream.rbs) — 146 BPM · origem: Drum & Bass · pasta
 - [startup sequenz.rbs](Drum%20%26%20Bass/startup%20sequenz.rbs) — 136 BPM · origem: Drum & Bass · pasta
-- [stop_on_the_step.rbs](Drum%20%26%20Bass/stop_on_the_step.rbs) — 80 BPM · origem: Drum & Bass · pasta
+- [STAYPUFF-Awakening.rbs](Drum%20%26%20Bass/STAYPUFF-Awakening.rbs) — 155 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Storms Under Red Skies.rbs](Drum%20%26%20Bass/Storms%20Under%20Red%20Skies.rbs) — 120 BPM · origem: Drum & Bass · pasta
 - [StrongAge.rbs](Drum%20%26%20Bass/StrongAge.rbs) — 175 BPM · origem: Trance · batida medida 20/12/2026
 - [Structures.rbs](Drum%20%26%20Bass/Structures.rbs) — 140 BPM · origem: Drum & Bass · pasta
@@ -4633,16 +4493,15 @@ songs/
 - [TakeOFF.rbs](Drum%20%26%20Bass/TakeOFF.rbs) — 135 BPM · origem: Drum & Bass · pasta
 - [Talnda-Aplover.rbs](Drum%20%26%20Bass/Talnda-Aplover.rbs) — 128 BPM · origem: Drum & Bass · pasta
 - [Talnda-FatPenguin.rbs](Drum%20%26%20Bass/Talnda-FatPenguin.rbs) — 135 BPM · origem: Drum & Bass · pasta
-- [Talnda-OutofSunshine.rbs](Drum%20%26%20Bass/Talnda-OutofSunshine.rbs) — 87 BPM · origem: Drum & Bass · pasta
 - [Talnda-Vomitingresend.rbs](Drum%20%26%20Bass/Talnda-Vomitingresend.rbs) — 140 BPM · origem: Drum & Bass · pasta
 - [TAT-Outofdarkness.rbs](Drum%20%26%20Bass/TAT-Outofdarkness.rbs) — 110 BPM · origem: Drum & Bass · pasta
 - [TAT-Roadtonowherermx.rbs](Drum%20%26%20Bass/TAT-Roadtonowherermx.rbs) — 150 BPM · origem: Drum & Bass · pasta
+- [Tech_Tunnel.rbs](Drum%20%26%20Bass/Tech_Tunnel.rbs) — 156 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [TerraSpace.rbs](Drum%20%26%20Bass/TerraSpace.rbs) — 137 BPM · origem: Drum & Bass · pasta
 - [Tesseract.rbs](Drum%20%26%20Bass/Tesseract.rbs) — 143 BPM · origem: Drum & Bass · pasta
 - [ThaCnaT-freddoforslowlyskiz.rbs](Drum%20%26%20Bass/ThaCnaT-freddoforslowlyskiz.rbs) — 160 BPM · origem: Hard Techno Schranz · batida medida 20/12/2026
 - [ThaCnaT-PacificPortoAntonio.rbs](Drum%20%26%20Bass/ThaCnaT-PacificPortoAntonio.rbs) — 120 BPM · origem: Drum & Bass · pasta
 - [ThaCnaT-ReDirt.rbs](Drum%20%26%20Bass/ThaCnaT-ReDirt.rbs) — 113 BPM · origem: Drum & Bass · pasta
-- [ThaCnaT-RedStripePeaceobliq.rbs](Drum%20%26%20Bass/ThaCnaT-RedStripePeaceobliq.rbs) — 81 BPM · origem: Drum & Bass · pasta
 - [ThaCnaT-strangedays.rbs](Drum%20%26%20Bass/ThaCnaT-strangedays.rbs) — 170 BPM · origem: Drum & Bass · alta
 - [ThaCnaT-UDRIVE.rbs](Drum%20%26%20Bass/ThaCnaT-UDRIVE.rbs) — 163 BPM · origem: Drum & Bass · pasta
 - [ThaCnaT-Y2KAMILLA.rbs](Drum%20%26%20Bass/ThaCnaT-Y2KAMILLA.rbs) — 147 BPM · origem: Drum & Bass · pasta
@@ -4655,7 +4514,6 @@ songs/
 - [The Vibe.rbs](Drum%20%26%20Bass/The%20Vibe.rbs) — 142 BPM · origem: Drum & Bass · pasta
 - [the war against time.rbs](Drum%20%26%20Bass/the%20war%20against%20time.rbs) — 134 BPM · origem: Drum & Bass · pasta
 - [the water controls.rbs](Drum%20%26%20Bass/the%20water%20controls.rbs) — 146 BPM · origem: Drum & Bass · pasta
-- [The_Darkside.rbs](Drum%20%26%20Bass/The_Darkside.rbs) — 115 BPM · origem: Drum & Bass · pasta
 - [The_Dawn_Summer_of_Love_Knyaz_remix.rbs](Drum%20%26%20Bass/The_Dawn_Summer_of_Love_Knyaz_remix.rbs) — 140 BPM · origem: Drum & Bass · pasta
 - [The_Power_Of_Sound.rbs](Drum%20%26%20Bass/The_Power_Of_Sound.rbs) — 138 BPM · origem: Drum & Bass · pasta
 - [TheBassFounda-SilvioEcomoNo.rbs](Drum%20%26%20Bass/TheBassFounda-SilvioEcomoNo.rbs) — 140 BPM · origem: Drum & Bass · pasta
@@ -4719,7 +4577,7 @@ songs/
 - [zlo.rbs](Drum%20%26%20Bass/zlo.rbs) — 190 BPM · origem: Drum & Bass · pasta
 - [zombie.rbs](Drum%20%26%20Bass/zombie.rbs) — 110 BPM · origem: Drum & Bass · pasta
 
-## Acid (582)
+## Acid (587)
 - [!Acid-Brain-2.rbs](Acid/%21Acid-Brain-2.rbs) — 149 BPM · origem: Acid · pasta
 - [---ACID DREAMS---.rbs](Acid/---ACID%20DREAMS---.rbs) — 136 BPM · origem: Acid · pasta
 - [13AM-Fireball.rbs](Acid/13AM-Fireball.rbs) — 140 BPM · origem: Acid · pasta
@@ -4811,7 +4669,6 @@ songs/
 - [Boilin' Acid (RB-339 edit).rbs](Acid/Boilin%27%20Acid%20%28RB-339%20edit%29.rbs) · origem: Acid · pasta
 - [Boilin' Acid (TB-909 edit).rbs](Acid/Boilin%27%20Acid%20%28TB-909%20edit%29.rbs) — 175 BPM · origem: Acid · pasta
 - [Boilin' Acid.rbs](Acid/Boilin%27%20Acid.rbs) · origem: Acid · pasta
-- [BOOsTER-MissesRichardsDream.rbs](Acid/BOOsTER-MissesRichardsDream.rbs) — 200 BPM · origem: Acid · pasta
 - [Breakin'Junkie.rbs](Acid/Breakin%27Junkie.rbs) — 142 BPM · origem: Acid · pasta
 - [Catalys-Catalys4.rbs](Acid/Catalys-Catalys4.rbs) — 135 BPM · origem: Acid · pasta
 - [Catalys-Leierbox.rbs](Acid/Catalys-Leierbox.rbs) — 140 BPM · origem: Acid · pasta
@@ -4837,7 +4694,7 @@ songs/
 - [Demelish - Mattias Ahlstroem.rbs](Acid/Demelish%20-%20Mattias%20Ahlstroem.rbs) — 130 BPM · origem: Acid · pasta
 - [desin.rbs](Acid/desin.rbs) · origem: Acid · pasta
 - [devil's passion (fallen angel mix).rbs](Acid/devil%27s%20passion%20%28fallen%20angel%20mix%29.rbs) — 146 BPM · origem: Acid · pasta
-- [digacx-OUTOFSIGHT.rbs](Acid/digacx-OUTOFSIGHT.rbs) — 175 BPM · origem: Acid · pasta
+- [DiBurn.rbs](Acid/DiBurn.rbs) — 126 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Divine_Radian-rollingthunde.rbs](Acid/Divine_Radian-rollingthunde.rbs) — 143 BPM · origem: Acid · pasta
 - [Divine_Radiance-Plasmatic.rbs](Acid/Divine_Radiance-Plasmatic.rbs) — 280 BPM · origem: Acid · pasta
 - [Divine_Radiance-TheStepster.rbs](Acid/Divine_Radiance-TheStepster.rbs) — 133 BPM · origem: Acid · pasta
@@ -4913,6 +4770,7 @@ songs/
 - [ENERGY_MIX_Album_Version.rbs](Acid/ENERGY_MIX_Album_Version.rbs) — 140 BPM · origem: Acid · pasta
 - [Epilogue-XyronHarshChemical.rbs](Acid/Epilogue-XyronHarshChemical.rbs) — 143 BPM · origem: Acid · pasta
 - [EreminEdik-Newmotion.rbs](Acid/EreminEdik-Newmotion.rbs) — 140 BPM · origem: Acid · pasta
+- [etronic-unlove.rbs](Acid/etronic-unlove.rbs) — 128 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [extreme.rbs](Acid/extreme.rbs) — 135 BPM · origem: Acid · pasta
 - [Fast Forward.rbs](Acid/Fast%20Forward.rbs) — 140 BPM · origem: Acid · pasta
 - [Father Forgive Me.rbs](Acid/Father%20Forgive%20Me.rbs) — 140 BPM · origem: Acid · pasta
@@ -4951,6 +4809,7 @@ songs/
 - [ikki-memorytresperfectedit.rbs](Acid/ikki-memorytresperfectedit.rbs) — 130 BPM · origem: Acid · pasta
 - [ikki-tunombreesmusica.rbs](Acid/ikki-tunombreesmusica.rbs) — 130 BPM · origem: Acid · pasta
 - [Inacid (LoOpTech mix).rbs](Acid/Inacid%20%28LoOpTech%20mix%29.rbs) — 138 BPM · origem: Acid · pasta
+- [INDIRECT1.rbs](Acid/INDIRECT1.rbs) — 125 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Industrial Beats.rbs](Acid/Industrial%20Beats.rbs) · origem: Acid · pasta
 - [Inferno.rbs](Acid/Inferno.rbs) · origem: Acid · pasta
 - [innerverse-Into.rbs](Acid/innerverse-Into.rbs) — 126 BPM · origem: Acid · pasta
@@ -4971,6 +4830,7 @@ songs/
 - [Journey of love (short mix).rbs](Acid/Journey%20of%20love%20%28short%20mix%29.rbs) — 145 BPM · origem: Acid · pasta
 - [Just A Dream (Hard Club Mix).rbs](Acid/Just%20A%20Dream%20%28Hard%20Club%20Mix%29.rbs) — 148 BPM · origem: Acid · pasta
 - [Kaizen-FORMLOSB.rbs](Acid/Kaizen-FORMLOSB.rbs) — 140 BPM · origem: Acid · pasta
+- [kAUSTiK-soDa.rbs](Acid/kAUSTiK-soDa.rbs) — 320 BPM · origem: Trance · pontuacao cruzada 20/12/2026
 - [kAUSTiK-TheMiniscus.rbs](Acid/kAUSTiK-TheMiniscus.rbs) — 118 BPM · origem: Acid · pasta
 - [keep out of reach of children.rbs](Acid/keep%20out%20of%20reach%20of%20children.rbs) — 134 BPM · origem: Acid · pasta
 - [Killerbeat.rbs](Acid/Killerbeat.rbs) — 172 BPM · origem: Acid · pasta
@@ -5036,6 +4896,7 @@ songs/
 - [moonlight mix.rbs](Acid/moonlight%20mix.rbs) — 140 BPM · origem: Acid · pasta
 - [move_it groove-it.rbs](Acid/move_it%20groove-it.rbs) — 130 BPM · origem: Acid · pasta
 - [MrZteefaz-EinzweiAluwerk.rbs](Acid/MrZteefaz-EinzweiAluwerk.rbs) — 180 BPM · origem: Acid · pasta
+- [Multiball Challenge.rbs](Acid/Multiball%20Challenge.rbs) — 132 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [My_Dreams_RMX.rbs](Acid/My_Dreams_RMX.rbs) — 136 BPM · origem: Acid · pasta
 - [MyTransformation.rbs](Acid/MyTransformation.rbs) — 146 BPM · origem: Acid · pasta
 - [National_Hymn_of_Ukraine.rbs](Acid/National_Hymn_of_Ukraine.rbs) — 134 BPM · origem: Acid · pasta
@@ -5045,6 +4906,7 @@ songs/
 - [Noise is Rhythm.rbs](Acid/Noise%20is%20Rhythm.rbs) — 132 BPM · origem: Acid · pasta
 - [ntm-80s.rbs](Acid/ntm-80s.rbs) — 115 BPM · origem: Acid · pasta
 - [ntm-SnM.rbs](Acid/ntm-SnM.rbs) — 95 BPM · origem: Acid · pasta
+- [OINK-Prowler338.rbs](Acid/OINK-Prowler338.rbs) — 111 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [oLO-adagioplacido.rbs](Acid/oLO-adagioplacido.rbs) — 148 BPM · origem: Acid · pasta
 - [oLO-JusticeMix.rbs](Acid/oLO-JusticeMix.rbs) — 140 BPM · origem: Acid · pasta
 - [Oscillator.rbs](Acid/Oscillator.rbs) — 155 BPM · origem: Acid · pasta
@@ -5149,6 +5011,7 @@ songs/
 - [Rx7-UnderTheTide.rbs](Acid/Rx7-UnderTheTide.rbs) — 146 BPM · origem: Acid · pasta
 - [Salam-Popolam!.rbs](Acid/Salam-Popolam%21.rbs) — 90 BPM · origem: Acid · pasta
 - [SANCHEZ-CYBERPUNK.rbs](Acid/SANCHEZ-CYBERPUNK.rbs) — 155 BPM · origem: Acid · pasta
+- [sanzo09.rbs](Acid/sanzo09.rbs) — 122 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [saschahorst-feeltheacid.rbs](Acid/saschahorst-feeltheacid.rbs) — 140 BPM · origem: Acid · pasta
 - [scratch  and punch.rbs](Acid/scratch%20%20and%20punch.rbs) — 135 BPM · origem: Acid · pasta
 - [Scriptiy-Impulse.rbs](Acid/Scriptiy-Impulse.rbs) — 140 BPM · origem: Acid · pasta
@@ -5230,7 +5093,6 @@ songs/
 - [TechKnowBe_s.rbs](Acid/TechKnowBe_s.rbs) · origem: Acid · pasta
 - [Techno_Force.rbs](Acid/Techno_Force.rbs) — 140 BPM · origem: Acid · alta
 - [tetra-composite.rbs](Acid/tetra-composite.rbs) — 83 BPM · origem: Acid · pasta
-- [TG_Virus_slide_mix.rbs](Acid/TG_Virus_slide_mix.rbs) — 180 BPM · origem: Acid · pasta
 - [ThaCnaT-HAMMOCKAcidHeadphon.rbs](Acid/ThaCnaT-HAMMOCKAcidHeadphon.rbs) — 128 BPM · origem: Acid · pasta
 - [The Devil's Passion (fusion mix).rbs](Acid/The%20Devil%27s%20Passion%20%28fusion%20mix%29.rbs) — 160 BPM · origem: Acid · pasta
 - [The Devil's Passion (HeLL Here, HeLL Yeah!) (2.0.1 Fix).rbs](Acid/The%20Devil%27s%20Passion%20%28HeLL%20Here%2C%20HeLL%20Yeah%21%29%20%282.0.1%20Fix%29.rbs) — 160 BPM · origem: Acid · pasta
@@ -5284,13 +5146,13 @@ songs/
 - [Trancio Parade Remix - Frank Chotai (Remixed by Zephyr).rbs](Acid/Trancio%20Parade%20Remix%20-%20Frank%20Chotai%20%28Remixed%20by%20Zephyr%29.rbs) · origem: Acid · pasta
 - [Trans~Europe~Express.rbs](Acid/Trans~Europe~Express.rbs) — 125 BPM · origem: Acid · pasta
 - [trip to acid universe.rbs](Acid/trip%20to%20acid%20universe.rbs) — 150 BPM · origem: Acid · pasta
-- [undeground.rbs](Acid/undeground.rbs) — 198 BPM · origem: Acid · pasta
 - [UnknownTalent-DerWeltraum.rbs](Acid/UnknownTalent-DerWeltraum.rbs) — 125 BPM · origem: Acid · pasta
 - [USK Acid TraX - Out There.rbs](Acid/USK%20Acid%20TraX%20-%20Out%20There.rbs) — 150 BPM · origem: Acid · pasta
 - [USK_Acid_TraX-Acid_Intoxication_(Remix).rbs](Acid/USK_Acid_TraX-Acid_Intoxication_%28Remix%29.rbs) — 154 BPM · origem: Acid · pasta
 - [USK_Acid_TraX-The_Sounds_of_MILLENNIUM.rbs](Acid/USK_Acid_TraX-The_Sounds_of_MILLENNIUM.rbs) — 141 BPM · origem: Acid · pasta
 - [VeeDi-AcidFlash.rbs](Acid/VeeDi-AcidFlash.rbs) — 131 BPM · origem: Acid · pasta
 - [Venom Surf.rbs](Acid/Venom%20Surf.rbs) — 140 BPM · origem: Acid · pasta
+- [verbal-big.rbs](Acid/verbal-big.rbs) — 132 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Vladivostok_2000.rbs](Acid/Vladivostok_2000.rbs) — 140 BPM · origem: Acid · pasta
 - [volume7.rbs](Acid/volume7.rbs) · origem: Acid · pasta
 - [volume9.rbs](Acid/volume9.rbs) · origem: Acid · pasta
@@ -5302,6 +5164,7 @@ songs/
 - [Workstation.rbs](Acid/Workstation.rbs) — 147 BPM · origem: Acid · pasta
 - [Wormhole.rbs](Acid/Wormhole.rbs) · origem: Acid · pasta
 - [You_Are_Stand_Alone.rbs](Acid/You_Are_Stand_Alone.rbs) — 138 BPM · origem: Acid · pasta
+- [Zendatta-Sheen.rbs](Acid/Zendatta-Sheen.rbs) — 126 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 
 ## Techno (392)
 - [03_SUDDENMOVES.rbs](Techno/03_SUDDENMOVES.rbs) — 140 BPM · origem: Techno · alta
@@ -5357,7 +5220,6 @@ songs/
 - [born to learn ......rbs](Techno/born%20to%20learn%20......rbs) — 134 BPM · origem: Techno · pasta
 - [Bosnia.rbs](Techno/Bosnia.rbs) — 145 BPM · origem: Techno · alta
 - [Carter.rbs](Techno/Carter.rbs) — 140 BPM · origem: Techno · alta
-- [CATA.rbs](Techno/CATA.rbs) — 188 BPM · origem: Techno · pasta
 - [Catalys-Amphetamine.rbs](Techno/Catalys-Amphetamine.rbs) — 150 BPM · origem: Techno · pasta
 - [Catalys-Delta9.rbs](Techno/Catalys-Delta9.rbs) — 140 BPM · origem: Techno · pasta
 - [Catalys-SuperNova.rbs](Techno/Catalys-SuperNova.rbs) — 148 BPM · origem: Techno · pasta
@@ -5414,6 +5276,7 @@ songs/
 - [digacx-MOONSHINE.rbs](Techno/digacx-MOONSHINE.rbs) — 145 BPM · origem: Techno · alta
 - [digacx-PILLAROFSTRENGTH.rbs](Techno/digacx-PILLAROFSTRENGTH.rbs) — 144 BPM · origem: Techno · pasta
 - [digacx-PrayerofLight.rbs](Techno/digacx-PrayerofLight.rbs) — 144 BPM · origem: Techno · pasta
+- [digacx-StoryToTell.rbs](Techno/digacx-StoryToTell.rbs) — 259 BPM · origem: Ambient · pontuacao cruzada 20/12/2026
 - [digacx-SUPERLIGHTrmxforSupe.rbs](Techno/digacx-SUPERLIGHTrmxforSupe.rbs) — 146 BPM · origem: Techno · pasta
 - [digacx-TWILIGHT.rbs](Techno/digacx-TWILIGHT.rbs) — 145 BPM · origem: Techno · alta
 - [digitald.rbs](Techno/digitald.rbs) — 144 BPM · origem: Techno · pasta
@@ -5580,6 +5443,7 @@ songs/
 - [MgSiO3.rbs](Techno/MgSiO3.rbs) — 128 BPM · origem: Techno · pasta
 - [Michelangelo-MysteryLand.rbs](Techno/Michelangelo-MysteryLand.rbs) — 142 BPM · origem: Techno · pasta
 - [microspore-ModelT7ep.rbs](Techno/microspore-ModelT7ep.rbs) — 144 BPM · origem: Techno · pasta
+- [MiWi-LPARADE2000.rbs](Techno/MiWi-LPARADE2000.rbs) — 150 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [MiWi-PowerStomp.rbs](Techno/MiWi-PowerStomp.rbs) — 144 BPM · origem: Techno · pasta
 - [MiWi-TheRush.rbs](Techno/MiWi-TheRush.rbs) — 140 BPM · origem: Techno · alta
 - [MK-MarsPathfinder.rbs](Techno/MK-MarsPathfinder.rbs) — 130 BPM · origem: Techno · alta
@@ -5625,7 +5489,6 @@ songs/
 - [secret_love_remix_3.rbs](Techno/secret_love_remix_3.rbs) — 146 BPM · origem: Techno · alta
 - [sender-loopative.rbs](Techno/sender-loopative.rbs) — 108 BPM · origem: Techno · pasta
 - [Sexy_Tongue.rbs](Techno/Sexy_Tongue.rbs) — 140 BPM · origem: Techno · pasta
-- [ShockWave-FluidSystem.rbs](Techno/ShockWave-FluidSystem.rbs) — 180 BPM · origem: Techno · pasta
 - [Sign.rbs](Techno/Sign.rbs) — 146 BPM · origem: Techno · pasta
 - [Sky_ReMix.rbs](Techno/Sky_ReMix.rbs) — 143 BPM · origem: Techno · pasta
 - [skyline-circuitbreaker_live.rbs](Techno/skyline-circuitbreaker_live.rbs) — 140 BPM · origem: Techno · alta
@@ -5697,7 +5560,7 @@ songs/
 - [YelloMégane-TB Edit.rbs](Techno/YelloM%C3%A9gane-TB%20Edit.rbs) — 138 BPM · origem: Techno · alta
 - [Zendatta-CosmicWindmill.rbs](Techno/Zendatta-CosmicWindmill.rbs) — 130 BPM · origem: Techno · pasta
 
-## Minimal Techno (262)
+## Minimal Techno (261)
 - [#Tiafala.rbs](Minimal%20Techno/%23Tiafala.rbs) — 140 BPM · origem: Minimal Techno · pasta
 - [24-7.rbs](Minimal%20Techno/24-7.rbs) — 140 BPM · origem: Minimal Techno · pasta
 - [ALIENNATIONlabel-WIZARD.rbs](Minimal%20Techno/ALIENNATIONlabel-WIZARD.rbs) — 152 BPM · origem: Minimal Techno · alta
@@ -5776,7 +5639,6 @@ songs/
 - [mashsmelo-AnsvarsMattaDust.rbs](Minimal%20Techno/mashsmelo-AnsvarsMattaDust.rbs) — 145 BPM · origem: Minimal Techno · pasta
 - [mashsmelo-BluffRuff.rbs](Minimal%20Techno/mashsmelo-BluffRuff.rbs) — 150 BPM · origem: Minimal Techno · alta
 - [mashsmelo-Bricks.rbs](Minimal%20Techno/mashsmelo-Bricks.rbs) — 140 BPM · origem: Minimal Techno · pasta
-- [mashsmelo-Carpia.rbs](Minimal%20Techno/mashsmelo-Carpia.rbs) — 170 BPM · origem: Minimal Techno · alta
 - [mashsmelo-FarAway.rbs](Minimal%20Techno/mashsmelo-FarAway.rbs) — 140 BPM · origem: Minimal Techno · pasta
 - [mashsmelo-Gate.rbs](Minimal%20Techno/mashsmelo-Gate.rbs) — 160 BPM · origem: Minimal Techno · alta
 - [mashsmelo-Glongo.rbs](Minimal%20Techno/mashsmelo-Glongo.rbs) — 140 BPM · origem: Minimal Techno · pasta
@@ -5961,26 +5823,39 @@ songs/
 - [Virus 303 - Chris Avery.rbs](Minimal%20Techno/Virus%20303%20-%20Chris%20Avery.rbs) — 134 BPM · origem: Minimal Techno · pasta
 - [Wing-BaconAndEggs.rbs](Minimal%20Techno/Wing-BaconAndEggs.rbs) — 150 BPM · origem: Minimal Techno · alta
 
-## House (207)
+## House (264)
+- [32XMAX.rbs](House/32XMAX.rbs) — 128 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [3APOGdEHuE.rbs](House/3APOGdEHuE.rbs) — 145 BPM · origem: House · pasta
 - [98092001.rbs](House/98092001.rbs) — 130 BPM · origem: House · alta
 - [98111001.rbs](House/98111001.rbs) — 112 BPM · origem: House · alta
+- [Acperience.rbs](House/Acperience.rbs) — 125 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [ALIENNATIONla-INTHEDEADOFNI.rbs](House/ALIENNATIONla-INTHEDEADOFNI.rbs) — 140 BPM · origem: House · alta
 - [Alloy Locomotive.rbs](House/Alloy%20Locomotive.rbs) — 94 BPM · origem: House · pasta
 - [AMBISENSEMiniMiX.rbs](House/AMBISENSEMiniMiX.rbs) — 106 BPM · origem: House · alta
+- [anonymousunion-binary.rbs](House/anonymousunion-binary.rbs) — 131 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [anonymousunion-pipepipe.rbs](House/anonymousunion-pipepipe.rbs) — 129 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [AQUAGEN-PhatBass(ReFruMix).rbs](House/AQUAGEN-PhatBass%28ReFruMix%29.rbs) — 138 BPM · origem: House · alta
 - [Astral projection.rbs](House/Astral%20projection.rbs) — 131 BPM · origem: House · pasta
+- [Banana.rbs](House/Banana.rbs) — 130 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [beuken.rbs](House/beuken.rbs) — 142 BPM · origem: House · pasta
 - [BigNvsTheLOG-HouseMastersat.rbs](House/BigNvsTheLOG-HouseMastersat.rbs) — 132 BPM · origem: House · alta
 - [Bird_House.rbs](House/Bird_House.rbs) — 130 BPM · origem: House · alta
+- [BOND VIRUS.rbs](House/BOND%20VIRUS.rbs) — 120 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [Boomerang.rbs](House/Boomerang.rbs) — 130 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Bright_Light.rbs](House/Bright_Light.rbs) — 140 BPM · origem: House · pasta
+- [Calm.rbs](House/Calm.rbs) — 130 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [Carpe Dance.rbs](House/Carpe%20Dance.rbs) — 125 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [CHANT.rbs](House/CHANT.rbs) — 137 BPM · origem: House · pasta
+- [Chigic-Pygic.rbs](House/Chigic-Pygic.rbs) — 116 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [City Lights.rbs](House/City%20Lights.rbs) — 132 BPM · origem: House · alta
 - [cjbooster-housegenerationrm.rbs](House/cjbooster-housegenerationrm.rbs) — 161 BPM · origem: House · pasta
 - [CJBorsch-LOVENEEDNOWORDS.rbs](House/CJBorsch-LOVENEEDNOWORDS.rbs) — 148 BPM · origem: House · pasta
 - [Coolnorth.rbs](House/Coolnorth.rbs) — 90 BPM · origem: House · pasta
+- [Course Mode.rbs](House/Course%20Mode.rbs) — 135 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [CqetisMasterIIIc.rbs](House/CqetisMasterIIIc.rbs) — 140 BPM · origem: House · pasta
+- [daftnoiz.rbs](House/daftnoiz.rbs) — 118 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [dance_in_air.rbs](House/dance_in_air.rbs) — 136 BPM · origem: House · alta
+- [DayKnight-CircularReasoning.rbs](House/DayKnight-CircularReasoning.rbs) — 110 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [deep.rbs](House/deep.rbs) — 142 BPM · origem: House · pasta
 - [DeepAcid.rbs](House/DeepAcid.rbs) — 136 BPM · origem: House · alta
 - [Degenerate Opinion.rbs](House/Degenerate%20Opinion.rbs) — 140 BPM · origem: House · pasta
@@ -5990,7 +5865,9 @@ songs/
 - [digacx-t8.rbs](House/digacx-t8.rbs) — 143 BPM · origem: House · pasta
 - [digacx-YESTERDAYASSAULT.rbs](House/digacx-YESTERDAYASSAULT.rbs) — 143 BPM · origem: House · pasta
 - [Digital_Systems.rbs](House/Digital_Systems.rbs) — 160 BPM · origem: House · alta
+- [Dizzybeat-The Pursuit of Ecstacy.rbs](House/Dizzybeat-The%20Pursuit%20of%20Ecstacy.rbs) — 136 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [DJLunacy-somethinwillhappen.rbs](House/DJLunacy-somethinwillhappen.rbs) — 138 BPM · origem: House · alta
+- [DJManne-SyntheticDreams.rbs](House/DJManne-SyntheticDreams.rbs) — 133 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [djmarlboro-heavenandearth.rbs](House/djmarlboro-heavenandearth.rbs) — 142 BPM · origem: House · pasta
 - [djmarlboro-houseofhousevslo.rbs](House/djmarlboro-houseofhousevslo.rbs) — 140 BPM · origem: House · alta
 - [DJPetrolium-2HIGH_SOCIETY.rbs](House/DJPetrolium-2HIGH_SOCIETY.rbs) — 140 BPM · origem: House · pasta
@@ -6002,22 +5879,31 @@ songs/
 - [drug.rbs](House/drug.rbs) — 145 BPM · origem: House · alta
 - [Electronic Punk - Melody of this Winter (ibiza mix edition).rbs](House/Electronic%20Punk%20-%20Melody%20of%20this%20Winter%20%28ibiza%20mix%20edition%29.rbs) — 138 BPM · origem: House · alta
 - [elektrodes-iwannabeaklubbhe.rbs](House/elektrodes-iwannabeaklubbhe.rbs) — 140 BPM · origem: House · alta
+- [emilnitrate-LetsSeeWhatHapp.rbs](House/emilnitrate-LetsSeeWhatHapp.rbs) — 125 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [emilnitrate-Phreak.rbs](House/emilnitrate-Phreak.rbs) — 125 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [et2000.rbs](House/et2000.rbs) — 126 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [etronic-NighttempoNoreturn.rbs](House/etronic-NighttempoNoreturn.rbs) — 137 BPM · origem: House · pasta
+- [etronic-Oslo8Solo.rbs](House/etronic-Oslo8Solo.rbs) — 132 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [FlipDog-LifeofCorrigan.rbs](House/FlipDog-LifeofCorrigan.rbs) — 132 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [fly_away_remix.rbs](House/fly_away_remix.rbs) — 150 BPM · origem: House · pasta
 - [foam bee - house of jiggy.rbs](House/foam%20bee%20-%20house%20of%20jiggy.rbs) · origem: House · alta
 - [Fonda Workout.rbs](House/Fonda%20Workout.rbs) — 140 BPM · origem: House · alta
 - [Foturk-1STRIKE.rbs](House/Foturk-1STRIKE.rbs) — 140 BPM · origem: House · pasta
+- [foulalander-Trium.rbs](House/foulalander-Trium.rbs) — 129 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [freaky_lyrics.rbs](House/freaky_lyrics.rbs) — 135 BPM · origem: House · pasta
+- [FriendsofoLO-SecretSunoLOsN.rbs](House/FriendsofoLO-SecretSunoLOsN.rbs) — 131 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Full House.rbs](House/Full%20House.rbs) — 134 BPM · origem: House · alta
 - [FUNKEE JUNKEE.rbs](House/FUNKEE%20JUNKEE.rbs) — 134 BPM · origem: House · alta
 - [Funny_Travelling.rbs](House/Funny_Travelling.rbs) — 144 BPM · origem: House · alta
 - [gavron-pophouse.rbs](House/gavron-pophouse.rbs) — 137 BPM · origem: House · pasta
 - [Get_Ready_mf!.rbs](House/Get_Ready_mf%21.rbs) — 140 BPM · origem: House · alta
 - [GH8XXX-AskForNothing.rbs](House/GH8XXX-AskForNothing.rbs) — 196 BPM · origem: House · alta
+- [glaxxo-fastsalbutamol.rbs](House/glaxxo-fastsalbutamol.rbs) — 124 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [gn0me-Fractality.rbs](House/gn0me-Fractality.rbs) — 100 BPM · origem: House · pasta
 - [God_is_the_DJ.rbs](House/God_is_the_DJ.rbs) — 140 BPM · origem: House · alta
 - [Gone.rbs](House/Gone.rbs) — 143 BPM · origem: House · alta
 - [Groove It Up a 2nd Time!.rbs](House/Groove%20It%20Up%20a%202nd%20Time%21.rbs) — 124 BPM · origem: House · alta
+- [groovechild-spaceface.rbs](House/groovechild-spaceface.rbs) — 129 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [groovechild-waywardstarhous.rbs](House/groovechild-waywardstarhous.rbs) — 126 BPM · origem: House · alta
 - [hai-15v55.rbs](House/hai-15v55.rbs) — 132 BPM · origem: House · alta
 - [HEART FROM GLASS.rbs](House/HEART%20FROM%20GLASS.rbs) — 143 BPM · origem: House · pasta
@@ -6030,9 +5916,11 @@ songs/
 - [Houser-I can't give it'up.rbs](House/Houser-I%20can%27t%20give%20it%27up.rbs) — 130 BPM · origem: House · alta
 - [Houser-It's the musical grooveness.rbs](House/Houser-It%27s%20the%20musical%20grooveness.rbs) — 130 BPM · origem: House · alta
 - [HySpin-EmergencyFlarez.rbs](House/HySpin-EmergencyFlarez.rbs) — 140 BPM · origem: House · pasta
+- [I'm out of sync.rbs](House/I%27m%20out%20of%20sync.rbs) — 126 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [I_pull_my_gun_twice.rbs](House/I_pull_my_gun_twice.rbs) — 140 BPM · origem: House · pasta
 - [I_wanna_be_a_KLUBBHEAD.rbs](House/I_wanna_be_a_KLUBBHEAD.rbs) — 140 BPM · origem: House · alta
 - [ice_world.rbs](House/ice_world.rbs) — 145 BPM · origem: House · alta
+- [idlebumski-Ponsonby.rbs](House/idlebumski-Ponsonby.rbs) — 130 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [ikki-alteredbeast.rbs](House/ikki-alteredbeast.rbs) — 128 BPM · origem: House · alta
 - [ikki-beat01.rbs](House/ikki-beat01.rbs) — 129 BPM · origem: House · alta
 - [ikki-diasdesoledadabsoluta.rbs](House/ikki-diasdesoledadabsoluta.rbs) — 124 BPM · origem: House · alta
@@ -6045,15 +5933,20 @@ songs/
 - [Impulse.rbs](House/Impulse.rbs) — 126 BPM · origem: House · alta
 - [Jonas-StompFunk.rbs](House/Jonas-StompFunk.rbs) — 140 BPM · origem: House · alta
 - [jump_into_future.rbs](House/jump_into_future.rbs) — 140 BPM · origem: House · alta
+- [kenada-bigbeatboutie.rbs](House/kenada-bigbeatboutie.rbs) — 137 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [Killer RB.rbs](House/Killer%20RB.rbs) — 118 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Kraftop.rbs](House/Kraftop.rbs) — 115 BPM · origem: House · pasta
 - [lairs_scream_part_II_some_funky_mix.rbs](House/lairs_scream_part_II_some_funky_mix.rbs) — 145 BPM · origem: House · pasta
 - [latin type thing.rbs](House/latin%20type%20thing.rbs) — 136 BPM · origem: House · alta
+- [Legal34-Marshlands.rbs](House/Legal34-Marshlands.rbs) — 134 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Little steps of House.rbs](House/Little%20steps%20of%20House.rbs) — 130 BPM · origem: House · alta
+- [Living On The Ceiling.rbs](House/Living%20On%20The%20Ceiling.rbs) — 122 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Loomi.rbs](House/Loomi.rbs) — 140 BPM · origem: House · pasta
 - [LordGanesh-AT.rbs](House/LordGanesh-AT.rbs) — 140 BPM · origem: House · pasta
 - [LordTransit-FullHouse99.rbs](House/LordTransit-FullHouse99.rbs) — 89 BPM · origem: House · pasta
 - [Losing It.rbs](House/Losing%20It.rbs) — 135 BPM · origem: House · pasta
 - [Lost_in_space.rbs](House/Lost_in_space.rbs) — 143 BPM · origem: House · pasta
+- [mashsmelo-Jojospowermashedi.rbs](House/mashsmelo-Jojospowermashedi.rbs) — 133 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [mashsmelo-MoVermashedit.rbs](House/mashsmelo-MoVermashedit.rbs) — 146 BPM · origem: House · pasta
 - [Massen-ThatsHowItIs.rbs](House/Massen-ThatsHowItIs.rbs) — 134 BPM · origem: House · pasta
 - [masterEQ-ExternalGrouP.rbs](House/masterEQ-ExternalGrouP.rbs) — 140 BPM · origem: House · alta
@@ -6091,27 +5984,44 @@ songs/
 - [mercury_switch.rbs](House/mercury_switch.rbs) — 128 BPM · origem: House · alta
 - [Metallicon present song for Virus.rbs](House/Metallicon%20present%20song%20for%20Virus.rbs) — 136 BPM · origem: House · pasta
 - [Michelangelo-HOUSEOFLOVE.rbs](House/Michelangelo-HOUSEOFLOVE.rbs) — 142 BPM · origem: House · pasta
+- [Micromat-tiredbuthappy.rbs](House/Micromat-tiredbuthappy.rbs) — 128 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [minimod IIIc.rbs](House/minimod%20IIIc.rbs) — 132 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [MIv1.rbs](House/MIv1.rbs) — 120 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [MJGuillaume-GhostHouse.rbs](House/MJGuillaume-GhostHouse.rbs) — 141 BPM · origem: House · alta
 - [Monochrome_Dreams.rbs](House/Monochrome_Dreams.rbs) — 140 BPM · origem: House · pasta
 - [My_Angel.rbs](House/My_Angel.rbs) — 145 BPM · origem: House · pasta
+- [Neonlight-RetroDisco.rbs](House/Neonlight-RetroDisco.rbs) — 124 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [no_men_of_history.rbs](House/no_men_of_history.rbs) — 130 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [nocturne_remix.rbs](House/nocturne_remix.rbs) — 132 BPM · origem: House · alta
 - [Nord Beat.rbs](House/Nord%20Beat.rbs) — 126 BPM · origem: House · alta
 - [Nova_String.rbs](House/Nova_String.rbs) — 136 BPM · origem: House · alta
 - [olo-housebau.rbs](House/olo-housebau.rbs) — 132 BPM · origem: House · pasta
 - [oLO-Nightshift.rbs](House/oLO-Nightshift.rbs) — 142 BPM · origem: House · pasta
+- [oLO-theDutchexperience.rbs](House/oLO-theDutchexperience.rbs) — 122 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [oLO-Virtualrealms.rbs](House/oLO-Virtualrealms.rbs) — 139 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [One_Day [rebirth-hyperreal-org].rbs](House/One_Day%20%5Brebirth-hyperreal-org%5D.rbs) — 136 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [Orator.rbs](House/Orator.rbs) — 130 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [Our Dreams.rbs](House/Our%20Dreams.rbs) — 128 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Out There (The Bilberry's Remix).rbs](House/Out%20There%20%28The%20Bilberry%27s%20Remix%29.rbs) — 142 BPM · origem: House · alta
+- [Palm Sunday Tape.rbs](House/Palm%20Sunday%20Tape.rbs) — 130 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [pilger_remix.rbs](House/pilger_remix.rbs) — 142 BPM · origem: House · alta
 - [Placid-CocoNutJam.rbs](House/Placid-CocoNutJam.rbs) — 140 BPM · origem: House · pasta
 - [Placid-SweetInTheMorning.rbs](House/Placid-SweetInTheMorning.rbs) — 131 BPM · origem: House · pasta
 - [POINT.rbs](House/POINT.rbs) — 140 BPM · origem: House · pasta
 - [PolyMix.rbs](House/PolyMix.rbs) — 141 BPM · origem: House · alta
+- [porquee.rbs](House/porquee.rbs) — 140 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [project3.rbs](House/project3.rbs) — 135 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Pyroclastic Flow.rbs](House/Pyroclastic%20Flow.rbs) — 143 BPM · origem: House · pasta
 - [rain.rbs](House/rain.rbs) — 125 BPM · origem: House · alta
+- [RawMeat.rbs](House/RawMeat.rbs) — 128 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [RCU-nikily.rbs](House/RCU-nikily.rbs) — 120 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Reactor.rbs](House/Reactor.rbs) — 125 BPM · origem: House · pasta
 - [Readmylipps.rbs](House/Readmylipps.rbs) — 128 BPM · origem: House · alta
+- [ReggieB-AUFTRAGSMORD.rbs](House/ReggieB-AUFTRAGSMORD.rbs) — 125 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Reset.rbs](House/Reset.rbs) — 146 BPM · origem: House · pasta
 - [Ride On!.rbs](House/Ride%20On%21.rbs) — 145 BPM · origem: House · alta
 - [riga-blacklight.rbs](House/riga-blacklight.rbs) — 138 BPM · origem: House · pasta
+- [Ritt.rbs](House/Ritt.rbs) — 128 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Rubix-FreeAmerica.rbs](House/Rubix-FreeAmerica.rbs) — 120 BPM · origem: House · alta
 - [Say why.rbs](House/Say%20why.rbs) — 140 BPM · origem: House · alta
 - [she_wants_you.rbs](House/she_wants_you.rbs) — 124 BPM · origem: House · pasta
@@ -6122,14 +6032,20 @@ songs/
 - [slade-outbreak.rbs](House/slade-outbreak.rbs) — 146 BPM · origem: House · pasta
 - [SNOMIS.rbs](House/SNOMIS.rbs) — 135 BPM · origem: House · pasta
 - [song5.rbs](House/song5.rbs) — 140 BPM · origem: House · alta
+- [Speed_Limit.rbs](House/Speed_Limit.rbs) — 130 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Spring_Love.rbs](House/Spring_Love.rbs) — 149 BPM · origem: House · alta
 - [springworld.rbs](House/springworld.rbs) — 144 BPM · origem: House · alta
+- [SunCreations-SeroMoves.rbs](House/SunCreations-SeroMoves.rbs) — 105 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [SunCreations-TeaAndChocolat.rbs](House/SunCreations-TeaAndChocolat.rbs) — 95 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [TaftPunk-TaFunck.rbs](House/TaftPunk-TaFunck.rbs) — 130 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Talnda-ThePenguinonafishboa.rbs](House/Talnda-ThePenguinonafishboa.rbs) — 134 BPM · origem: House · pasta
 - [TANZEN.rbs](House/TANZEN.rbs) — 142 BPM · origem: House · alta
+- [TB-909e mkII b7x7.rbs](House/TB-909e%20mkII%20b7x7.rbs) — 133 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [TechHouse_Mix.rbs](House/TechHouse_Mix.rbs) — 140 BPM · origem: House · alta
 - [TGViRUS-DeeperThanTheDeepes.rbs](House/TGViRUS-DeeperThanTheDeepes.rbs) — 132 BPM · origem: House · pasta
 - [TGViRUS-MetalliconCity.rbs](House/TGViRUS-MetalliconCity.rbs) — 120 BPM · origem: House · alta
 - [ThaCnaT-RachelGreenyearemix.rbs](House/ThaCnaT-RachelGreenyearemix.rbs) — 150 BPM · origem: House · alta
+- [The Big Score.rbs](House/The%20Big%20Score.rbs) — 112 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [The Mysterious House.rbs](House/The%20Mysterious%20House.rbs) — 130 BPM · origem: House · alta
 - [The80sboy-preludetothefutur.rbs](House/The80sboy-preludetothefutur.rbs) — 141 BPM · origem: House · pasta
 - [The_last_hope.rbs](House/The_last_hope.rbs) — 138 BPM · origem: House · pasta
@@ -6160,17 +6076,20 @@ songs/
 - [THEICEPHREAK-Vamp.rbs](House/THEICEPHREAK-Vamp.rbs) — 135 BPM · origem: House · alta
 - [THEICEPHREAK-VAMP2.rbs](House/THEICEPHREAK-VAMP2.rbs) — 140 BPM · origem: House · pasta
 - [THEICEPHREAK-WaveOneEarthMi.rbs](House/THEICEPHREAK-WaveOneEarthMi.rbs) — 140 BPM · origem: House · pasta
+- [thrush.rbs](House/thrush.rbs) — 130 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Tied_and_dead_to_you.rbs](House/Tied_and_dead_to_you.rbs) — 140 BPM · origem: House · pasta
 - [Times.rbs](House/Times.rbs) — 140 BPM · origem: House · pasta
 - [UnknownTalent-ReBornForTheL.rbs](House/UnknownTalent-ReBornForTheL.rbs) — 139 BPM · origem: House · pasta
+- [VeeDi-Pmudtrincko.rbs](House/VeeDi-Pmudtrincko.rbs) — 130 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [veridian-OP8.rbs](House/veridian-OP8.rbs) — 140 BPM · origem: House · alta
 - [WakeUp.rbs](House/WakeUp.rbs) — 134 BPM · origem: House · alta
 - [White Mountain.rbs](House/White%20Mountain.rbs) — 145 BPM · origem: House · alta
 - [WobBley HOuse(REMiX).rbs](House/WobBley%20HOuse%28REMiX%29.rbs) — 137 BPM · origem: House · alta
 - [WobBley HOuse.rbs](House/WobBley%20HOuse.rbs) — 128 BPM · origem: House · alta
 - [X-Musica.rbs](House/X-Musica.rbs) — 120 BPM · origem: House · pasta
+- [Zendatta-IvyVibe.rbs](House/Zendatta-IvyVibe.rbs) — 126 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 
-## Electro (135)
+## Electro (148)
 - [( = The Happy Song = ).rbs](Electro/%28%20%3D%20The%20Happy%20Song%20%3D%20%29.rbs) — 136 BPM · origem: Electro · pasta
 - [+ p o s i t i v e +.rbs](Electro/%2B%20p%20o%20s%20i%20t%20i%20v%20e%20%2B.rbs) — 134 BPM · origem: Electro · pasta
 - [2 - Forlorn Future.rbs](Electro/2%20-%20Forlorn%20Future.rbs) — 118 BPM · origem: Electro · pasta
@@ -6181,7 +6100,10 @@ songs/
 - [anonymous-electromotive.rbs](Electro/anonymous-electromotive.rbs) — 150 BPM · origem: Electro · pasta
 - [Arrival_and_Invasion.rbs](Electro/Arrival_and_Invasion.rbs) — 138 BPM · origem: Electro · alta
 - [Baila Con Acid.rbs](Electro/Baila%20Con%20Acid.rbs) — 140 BPM · origem: Electro · pasta
+- [cdp-highway101.rbs](Electro/cdp-highway101.rbs) — 140 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Centrifugal Division.rbs](Electro/Centrifugal%20Division.rbs) — 144 BPM · origem: Electro · pasta
+- [CrystalBlueEyes.rbs](Electro/CrystalBlueEyes.rbs) — 135 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [cyberlove.rbs](Electro/cyberlove.rbs) — 140 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Deex-ElectronicFuture.rbs](Electro/Deex-ElectronicFuture.rbs) — 145 BPM · origem: Electro · pasta
 - [digital insanity.rbs](Electro/digital%20insanity.rbs) — 108 BPM · origem: Electro · pasta
 - [DJ Never Seen Before - Electro Vault.rbs](Electro/DJ%20Never%20Seen%20Before%20-%20Electro%20Vault.rbs) — 145 BPM · origem: Electro · alta
@@ -6204,6 +6126,7 @@ songs/
 - [DjSaily-Pilze.rbs](Electro/DjSaily-Pilze.rbs) — 89 BPM · origem: Electro · pasta
 - [djsaily-psycedelicloveurave.rbs](Electro/djsaily-psycedelicloveurave.rbs) — 144 BPM · origem: Electro · pasta
 - [DjSaily-SpacePart1.rbs](Electro/DjSaily-SpacePart1.rbs) — 135 BPM · origem: Electro · pasta
+- [DjVision-IDontKnowWhatitis.rbs](Electro/DjVision-IDontKnowWhatitis.rbs) — 140 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [electricalpha-workdancers.rbs](Electro/electricalpha-workdancers.rbs) — 140 BPM · origem: Electro · pasta
 - [Electro bass_.rbs](Electro/Electro%20bass_.rbs) — 140 BPM · origem: Electro · alta
 - [electro-itch.rbs](Electro/electro-itch.rbs) — 110 BPM · origem: Electro · alta
@@ -6229,6 +6152,7 @@ songs/
 - [Euphoric Oscillations.rbs](Electro/Euphoric%20Oscillations.rbs) — 142 BPM · origem: Electro · pasta
 - [extrava-funkrythemfunk.rbs](Electro/extrava-funkrythemfunk.rbs) — 130 BPM · origem: Electro · pasta
 - [Eye that move.rbs](Electro/Eye%20that%20move.rbs) — 99 BPM · origem: Electro · pasta
+- [foulalander-Valron.rbs](Electro/foulalander-Valron.rbs) — 139 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Funky Green Machine.rbs](Electro/Funky%20Green%20Machine.rbs) — 105 BPM · origem: Electro · pasta
 - [Gallataca.rbs](Electro/Gallataca.rbs) — 138 BPM · origem: Electro · pasta
 - [HighSociety-EarthOnAcid.rbs](Electro/HighSociety-EarthOnAcid.rbs) — 140 BPM · origem: Electro · alta
@@ -6237,6 +6161,7 @@ songs/
 - [IDORU_Tranced.rbs](Electro/IDORU_Tranced.rbs) — 140 BPM · origem: Electro · alta
 - [ikki-ikuban.rbs](Electro/ikki-ikuban.rbs) — 130 BPM · origem: Electro · pasta
 - [ikki-invierno.rbs](Electro/ikki-invierno.rbs) — 119 BPM · origem: Electro · alta
+- [ikki-melodystar.rbs](Electro/ikki-melodystar.rbs) — 128 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Improvise.rbs](Electro/Improvise.rbs) — 140 BPM · origem: Electro · pasta
 - [Jam_X_mix.rbs](Electro/Jam_X_mix.rbs) — 135 BPM · origem: Electro · alta
 - [LazerBill-ElectroxRolzMix.rbs](Electro/LazerBill-ElectroxRolzMix.rbs) — 140 BPM · origem: Electro · pasta
@@ -6252,6 +6177,8 @@ songs/
 - [Matija-systemvssystemrmx.rbs](Electro/Matija-systemvssystemrmx.rbs) — 142 BPM · origem: Electro · alta
 - [Mattondamusic-nowordsforthe.rbs](Electro/Mattondamusic-nowordsforthe.rbs) — 113 BPM · origem: Electro · pasta
 - [ME-002B.rbs](Electro/ME-002B.rbs) — 136 BPM · origem: Electro · alta
+- [Micromat-Decisions.rbs](Electro/Micromat-Decisions.rbs) — 140 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [Micromat-E.rbs](Electro/Micromat-E.rbs) — 135 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [minimalconceptll-Schlagzeug.rbs](Electro/minimalconceptll-Schlagzeug.rbs) — 143 BPM · origem: Electro · pasta
 - [minimalconceptlll-Raum.rbs](Electro/minimalconceptlll-Raum.rbs) — 135 BPM · origem: Electro · pasta
 - [MiWi-The2ndWave.rbs](Electro/MiWi-The2ndWave.rbs) — 105 BPM · origem: Electro · pasta
@@ -6261,6 +6188,8 @@ songs/
 - [placidscop-dElEcTrOiD.rbs](Electro/placidscop-dElEcTrOiD.rbs) — 136 BPM · origem: Electro · pasta
 - [placidscop-EFS04.rbs](Electro/placidscop-EFS04.rbs) — 140 BPM · origem: Electro · pasta
 - [placidscop-MachineWhisperEF.rbs](Electro/placidscop-MachineWhisperEF.rbs) — 120 BPM · origem: Electro · pasta
+- [plastinumb-darkmatter.rbs](Electro/plastinumb-darkmatter.rbs) — 140 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [plastinumb-supafragiplastil.rbs](Electro/plastinumb-supafragiplastil.rbs) — 126 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [PowerPill-CircleQuirk.rbs](Electro/PowerPill-CircleQuirk.rbs) — 120 BPM · origem: Electro · pasta
 - [prometeo-inthenameofthefath.rbs](Electro/prometeo-inthenameofthefath.rbs) — 140 BPM · origem: Electro · pasta
 - [Protoculture.rbs](Electro/Protoculture.rbs) — 125 BPM · origem: Electro · pasta
@@ -6280,6 +6209,7 @@ songs/
 - [Rainbow twinkie.rbs](Electro/Rainbow%20twinkie.rbs) — 140 BPM · origem: Electro · pasta
 - [RCU-MachineMan.rbs](Electro/RCU-MachineMan.rbs) — 105 BPM · origem: Electro · pasta
 - [ReggieB-Alleswirdgut.rbs](Electro/ReggieB-Alleswirdgut.rbs) — 140 BPM · origem: Electro · alta
+- [Rejuvenation.rbs](Electro/Rejuvenation.rbs) — 125 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Robot_Computer_Energy.rbs](Electro/Robot_Computer_Energy.rbs) — 136 BPM · origem: Electro · alta
 - [SensualPhysics-high tide.rbs](Electro/SensualPhysics-high%20tide.rbs) — 122 BPM · origem: Electro · pasta
 - [Set You Free 2.0.rbs](Electro/Set%20You%20Free%202.0.rbs) — 136 BPM · origem: Electro · pasta
@@ -6291,6 +6221,7 @@ songs/
 - [TAT-BreakingBeatassociation.rbs](Electro/TAT-BreakingBeatassociation.rbs) — 115 BPM · origem: Electro · pasta
 - [Tele-FelineBreadology.rbs](Electro/Tele-FelineBreadology.rbs) — 110 BPM · origem: Electro · pasta
 - [The Purest Ecstasy (Tribal mix).rbs](Electro/The%20Purest%20Ecstasy%20%28Tribal%20mix%29.rbs) — 140 BPM · origem: Electro · alta
+- [thelastconventio-theconvent.rbs](Electro/thelastconventio-theconvent.rbs) — 130 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [TheMagicKlosi-Blau.rbs](Electro/TheMagicKlosi-Blau.rbs) — 127 BPM · origem: Electro · pasta
 - [TheMagicKlosi-Gelb.rbs](Electro/TheMagicKlosi-Gelb.rbs) — 132 BPM · origem: Electro · pasta
 - [TheMagicKlosi-Gruen.rbs](Electro/TheMagicKlosi-Gruen.rbs) — 135 BPM · origem: Electro · pasta
@@ -6302,12 +6233,13 @@ songs/
 - [ThirdEyeCandy(sprinklesRmx).rbs](Electro/ThirdEyeCandy%28sprinklesRmx%29.rbs) — 140 BPM · origem: Electro · alta
 - [TimeFly-ElectronicBirdOfPar.rbs](Electro/TimeFly-ElectronicBirdOfPar.rbs) — 120 BPM · origem: Electro · pasta
 - [TimeFly-MMKreis039TimeFlyLi.rbs](Electro/TimeFly-MMKreis039TimeFlyLi.rbs) — 177 BPM · origem: Electro · pasta
+- [Toad-CLASTORTION.rbs](Electro/Toad-CLASTORTION.rbs) — 140 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Trip Me Up.rbs](Electro/Trip%20Me%20Up.rbs) — 142 BPM · origem: Electro · pasta
 - [Ventricle.rbs](Electro/Ventricle.rbs) — 133 BPM · origem: Electro · pasta
 - [vig-vigelmz.rbs](Electro/vig-vigelmz.rbs) — 140 BPM · origem: Electro · pasta
 - [vig-vigfruityelmz.rbs](Electro/vig-vigfruityelmz.rbs) — 140 BPM · origem: Electro · pasta
 
-## Goa Psytrance (102)
+## Goa Psytrance (105)
 - [ALIENNATIONla-TRANCEFUSIONS.rbs](Goa%20Psytrance/ALIENNATIONla-TRANCEFUSIONS.rbs) — 146 BPM · origem: Goa Psytrance · alta
 - [ALIENNATIONlab-TRANCEFUSION.rbs](Goa%20Psytrance/ALIENNATIONlab-TRANCEFUSION.rbs) — 146 BPM · origem: Goa Psytrance · alta
 - [Analasia-Beginning.rbs](Goa%20Psytrance/Analasia-Beginning.rbs) — 145 BPM · origem: Goa Psytrance · pasta
@@ -6319,6 +6251,7 @@ songs/
 - [confessionoffaith-nofear.rbs](Goa%20Psytrance/confessionoffaith-nofear.rbs) — 140 BPM · origem: Goa Psytrance · pasta
 - [Debreif out.rbs](Goa%20Psytrance/Debreif%20out.rbs) — 140 BPM · origem: Goa Psytrance · alta
 - [Destination.rbs](Goa%20Psytrance/Destination.rbs) — 140 BPM · origem: Goa Psytrance · alta
+- [Dextervsghett-abottleofpill.rbs](Goa%20Psytrance/Dextervsghett-abottleofpill.rbs) — 138 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Dhamika-DarkSideOfTheMoon [propellerheads-se-2000-2].rbs](Goa%20Psytrance/Dhamika-DarkSideOfTheMoon%20%5Bpropellerheads-se-2000-2%5D.rbs) — 110 BPM · origem: Goa Psytrance · pasta
 - [Dhamika-DarkSideOfTheMoon.rbs](Goa%20Psytrance/Dhamika-DarkSideOfTheMoon.rbs) — 120 BPM · origem: Goa Psytrance · pasta
 - [Dj Mike - The Musical Bump.rbs](Goa%20Psytrance/Dj%20Mike%20-%20The%20Musical%20Bump.rbs) — 131 BPM · origem: Goa Psytrance · alta
@@ -6364,6 +6297,7 @@ songs/
 - [EreminEdik-Yogadance.rbs](Goa%20Psytrance/EreminEdik-Yogadance.rbs) — 140 BPM · origem: Goa Psytrance · alta
 - [Exploration_of_Space.rbs](Goa%20Psytrance/Exploration_of_Space.rbs) — 140 BPM · origem: Goa Psytrance · pasta
 - [Fly_Away.rbs](Goa%20Psytrance/Fly_Away.rbs) — 145 BPM · origem: Goa Psytrance · alta
+- [foulalander-monojunk.rbs](Goa%20Psytrance/foulalander-monojunk.rbs) — 137 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [GHETTOALIEN-TRANCEFUSIONRMX.rbs](Goa%20Psytrance/GHETTOALIEN-TRANCEFUSIONRMX.rbs) — 146 BPM · origem: Goa Psytrance · alta
 - [Gizmo-DreamingChild.rbs](Goa%20Psytrance/Gizmo-DreamingChild.rbs) — 140 BPM · origem: Goa Psytrance · alta
 - [Goa Style.rbs](Goa%20Psytrance/Goa%20Style.rbs) · origem: Goa Psytrance · alta
@@ -6381,6 +6315,7 @@ songs/
 - [GoamanX-RideTheLight.rbs](Goa%20Psytrance/GoamanX-RideTheLight.rbs) — 140 BPM · origem: Goa Psytrance · pasta
 - [GoamanX-ShivaNataraja.rbs](Goa%20Psytrance/GoamanX-ShivaNataraja.rbs) — 142 BPM · origem: Goa Psytrance · pasta
 - [GoamanX-Subspace.rbs](Goa%20Psytrance/GoamanX-Subspace.rbs) — 140 BPM · origem: Goa Psytrance · pasta
+- [hostile [suedhang].rbs](Goa%20Psytrance/hostile%20%5Bsuedhang%5D.rbs) — 140 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [JackPlug-retrance.rbs](Goa%20Psytrance/JackPlug-retrance.rbs) — 140 BPM · origem: Goa Psytrance · alta
 - [Journey.rbs](Goa%20Psytrance/Journey.rbs) — 139 BPM · origem: Goa Psytrance · alta
 - [LazerBill-SusieMoonCheese.rbs](Goa%20Psytrance/LazerBill-SusieMoonCheese.rbs) — 140 BPM · origem: Goa Psytrance · alta
@@ -6433,7 +6368,6 @@ songs/
 - [digacx-EssenceofTime.rbs](Ambient/digacx-EssenceofTime.rbs) — 92 BPM · origem: Ambient · alta
 - [digacx-LonelyOne.rbs](Ambient/digacx-LonelyOne.rbs) — 87 BPM · origem: Ambient · alta
 - [digacx-OneStep.rbs](Ambient/digacx-OneStep.rbs) — 86 BPM · origem: Ambient · alta
-- [digacx-StoryToTell.rbs](Ambient/digacx-StoryToTell.rbs) — 259 BPM · origem: Ambient · alta
 - [digacx-TwoStepsBack.rbs](Ambient/digacx-TwoStepsBack.rbs) — 85 BPM · origem: Ambient · alta
 - [digacx-why.rbs](Ambient/digacx-why.rbs) — 92 BPM · origem: Ambient · alta
 - [digacx-whyNordRmx.rbs](Ambient/digacx-whyNordRmx.rbs) — 92 BPM · origem: Ambient · alta
@@ -6486,6 +6420,7 @@ songs/
 - [ThaCnaT-GOLGAaxiompeacevers.rbs](Ambient/ThaCnaT-GOLGAaxiompeacevers.rbs) — 140 BPM · origem: Ambient · pasta
 - [TimeFly-OrIoNNeBuLaFreakFSp.rbs](Ambient/TimeFly-OrIoNNeBuLaFreakFSp.rbs) — 272 BPM · origem: Ambient · pasta
 - [timefly-timeflyisbackagain.rbs](Ambient/timefly-timeflyisbackagain.rbs) — 140 BPM · origem: Ambient · pasta
+- [Tragic Karma2.rbs](Ambient/Tragic%20Karma2.rbs) — 106 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Trekkor-DetroitSkyline.rbs](Ambient/Trekkor-DetroitSkyline.rbs) — 135 BPM · origem: Ambient · pasta
 - [TSAOhm-Ambientavalenta.rbs](Ambient/TSAOhm-Ambientavalenta.rbs) — 115 BPM · origem: Ambient · pasta
 - [two basslines are never alone.rbs](Ambient/two%20basslines%20are%20never%20alone.rbs) — 134 BPM · origem: Ambient · pasta
@@ -6493,7 +6428,7 @@ songs/
 - [When_You_Are_Staying_Alone.rbs](Ambient/When_You_Are_Staying_Alone.rbs) — 100 BPM · origem: Ambient · alta
 - [Zaiaihr_e.rbs](Ambient/Zaiaihr_e.rbs) — 145 BPM · origem: Ambient · pasta
 
-## Hardcore (72)
+## Hardcore (83)
 - [08_GHETTOCORE.rbs](Hardcore/08_GHETTOCORE.rbs) — 170 BPM · origem: Hardcore · pasta
 - [acid_dj_remix.rbs](Hardcore/acid_dj_remix.rbs) — 105 BPM · origem: Hardcore · alta
 - [acid_rain.rbs](Hardcore/acid_rain.rbs) — 172 BPM · origem: Hardcore · pasta
@@ -6501,6 +6436,7 @@ songs/
 - [Becker-Terrorist.rbs](Hardcore/Becker-Terrorist.rbs) — 148 BPM · origem: Hardcore · pasta
 - [bleknlok-mozartisbach.rbs](Hardcore/bleknlok-mozartisbach.rbs) — 371 BPM · origem: Techno · batida medida 20/12/2026
 - [Blood_Bath.rbs](Hardcore/Blood_Bath.rbs) — 190 BPM · origem: Hard Techno Schranz · batida medida 20/12/2026
+- [BOOsTER-MissesRichardsDream.rbs](Hardcore/BOOsTER-MissesRichardsDream.rbs) — 200 BPM · origem: Acid · pontuacao cruzada 20/12/2026
 - [brain_beat.rbs](Hardcore/brain_beat.rbs) — 140 BPM · origem: Hardcore · pasta
 - [BrokenBrains-Beginningedit2.rbs](Hardcore/BrokenBrains-Beginningedit2.rbs) — 199 BPM · origem: Hardcore · alta
 - [BrokenBrains-Buildup.rbs](Hardcore/BrokenBrains-Buildup.rbs) — 125 BPM · origem: Hardcore · alta
@@ -6538,12 +6474,16 @@ songs/
 - [I Love You (303 edit).rbs](Hardcore/I%20Love%20You%20%28303%20edit%29.rbs) — 147 BPM · origem: Hardcore · pasta
 - [ikki-estoeshardcore.rbs](Hardcore/ikki-estoeshardcore.rbs) — 280 BPM · origem: Hardcore · alta
 - [ikki-mrnightmare.rbs](Hardcore/ikki-mrnightmare.rbs) — 110 BPM · origem: Hardcore · pasta
+- [jerado-wedowhatwewant.rbs](Hardcore/jerado-wedowhatwewant.rbs) — 180 BPM · origem: Trance · pontuacao cruzada 20/12/2026
 - [KarlH-EventHorizon.rbs](Hardcore/KarlH-EventHorizon.rbs) — 160 BPM · origem: Hardcore · pasta
 - [LazerBill-Mustard.rbs](Hardcore/LazerBill-Mustard.rbs) — 290 BPM · origem: Ambient · batida medida 20/12/2026
 - [les_lezards.rbs](Hardcore/les_lezards.rbs) — 143 BPM · origem: Hardcore · pasta
 - [Machine gun love.rbs](Hardcore/Machine%20gun%20love.rbs) — 220 BPM · origem: Hard Techno Schranz · batida medida 20/12/2026
+- [madcreator-ghostofdarkness.rbs](Hardcore/madcreator-ghostofdarkness.rbs) — 201 BPM · origem: Trance · pontuacao cruzada 20/12/2026
 - [madcreator-madscientist.rbs](Hardcore/madcreator-madscientist.rbs) — 189 BPM · origem: Hardcore · alta
+- [mashsmelo-EinzweiAluwerkmas.rbs](Hardcore/mashsmelo-EinzweiAluwerkmas.rbs) — 180 BPM · origem: Trance · pontuacao cruzada 20/12/2026
 - [mashsmelo-gRooVeManNiA.rbs](Hardcore/mashsmelo-gRooVeManNiA.rbs) — 160 BPM · origem: Hardcore · alta
+- [mashsmelo-HappyNewYearmashe.rbs](Hardcore/mashsmelo-HappyNewYearmashe.rbs) — 200 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [mashsmelo-Shrink.rbs](Hardcore/mashsmelo-Shrink.rbs) — 200 BPM · origem: Trance · batida medida 20/12/2026
 - [My_stupid_friends.rbs](Hardcore/My_stupid_friends.rbs) — 165 BPM · origem: Hardcore · alta
 - [ntm-RaveMaster.rbs](Hardcore/ntm-RaveMaster.rbs) — 158 BPM · origem: Hardcore · alta
@@ -6551,8 +6491,9 @@ songs/
 - [OktoberFestRemix.rbs](Hardcore/OktoberFestRemix.rbs) — 180 BPM · origem: Hardcore · alta
 - [oLO-condolence91101.rbs](Hardcore/oLO-condolence91101.rbs) — 144 BPM · origem: Hardcore · pasta
 - [Party_People.rbs](Hardcore/Party_People.rbs) — 174 BPM · origem: Hardcore · pasta
-- [Party_People_2.rbs](Hardcore/Party_People_2.rbs) — 174 BPM · origem: Hardcore · pasta
 - [PRXA-Lapromenadeentraineau.rbs](Hardcore/PRXA-Lapromenadeentraineau.rbs) — 400 BPM · origem: Trance · batida medida 20/12/2026
+- [RamDeF.rbs](Hardcore/RamDeF.rbs) — 175 BPM · origem: Trance · pontuacao cruzada 20/12/2026
+- [random-THEGREATUNKNOWNmsoun.rbs](Hardcore/random-THEGREATUNKNOWNmsoun.rbs) — 200 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [RB270-SuperTrip.rbs](Hardcore/RB270-SuperTrip.rbs) — 200 BPM · origem: Hardcore · alta
 - [RB310-SuperTrip.rbs](Hardcore/RB310-SuperTrip.rbs) — 180 BPM · origem: Hardcore · alta
 - [ReggieB-REIGNOFTERRORNIGHTM.rbs](Hardcore/ReggieB-REIGNOFTERRORNIGHTM.rbs) — 275 BPM · origem: Hardcore · pasta
@@ -6560,14 +6501,19 @@ songs/
 - [Sky Warrior.rbs](Hardcore/Sky%20Warrior.rbs) — 120 BPM · origem: Hardcore · pasta
 - [SonicG-ThruTheSoundWall.rbs](Hardcore/SonicG-ThruTheSoundWall.rbs) — 165 BPM · origem: Hardcore · pasta
 - [Storm 01.rbs](Hardcore/Storm%2001.rbs) — 200 BPM · origem: Acid · batida medida 20/12/2026
+- [TB-909e-SLC-HardTrancy-TB.rbs](Hardcore/TB-909e-SLC-HardTrancy-TB.rbs) — 172 BPM · origem: Trance · pontuacao cruzada 20/12/2026
+- [TG_Virus_slide_mix.rbs](Hardcore/TG_Virus_slide_mix.rbs) — 180 BPM · origem: Acid · pontuacao cruzada 20/12/2026
 - [ThaCnaT-DOMINATRIX.rbs](Hardcore/ThaCnaT-DOMINATRIX.rbs) — 117 BPM · origem: Hardcore · alta
+- [ThaCnaT-fiordalisoelettrico.rbs](Hardcore/ThaCnaT-fiordalisoelettrico.rbs) — 178 BPM · origem: Trance · pontuacao cruzada 20/12/2026
 - [The Brain.rbs](Hardcore/The%20Brain.rbs) — 100 BPM · origem: Hardcore · pasta
+- [tranceattack.rbs](Hardcore/tranceattack.rbs) — 200 BPM · origem: Trance · pontuacao cruzada 20/12/2026
+- [undeground.rbs](Hardcore/undeground.rbs) — 198 BPM · origem: Acid · pontuacao cruzada 20/12/2026
 - [USK Acid TraX - Nirvana (RMX) and bolo.rbs](Hardcore/USK%20Acid%20TraX%20-%20Nirvana%20%28RMX%29%20and%20bolo.rbs) — 140 BPM · origem: Hardcore · pasta
 - [Words Of Love.rbs](Hardcore/Words%20Of%20Love.rbs) — 145 BPM · origem: Hardcore · pasta
 - [XXX_Rated.rbs](Hardcore/XXX_Rated.rbs) — 193 BPM · origem: Hardcore · alta
 - [Your_Error_ReMix.rbs](Hardcore/Your_Error_ReMix.rbs) — 148 BPM · origem: Hardcore · pasta
 
-## Hard Techno (209)
+## Hard Techno (210)
 - [ArrowMarks.rbs](Hard%20Techno/ArrowMarks.rbs) — 143 BPM · origem: Hard Techno · alta
 - [CqetisEccos.rbs](Hard%20Techno/CqetisEccos.rbs) — 140 BPM · origem: Hard Techno · alta
 - [Defunk-simpleyetdark.rbs](Hard%20Techno/Defunk-simpleyetdark.rbs) — 153 BPM · origem: Hard Techno · alta
@@ -6771,6 +6717,7 @@ songs/
 - [Demo - Black Tie - Zero Bomb.rbs](Hard%20Techno/Demo%20-%20Black%20Tie%20-%20Zero%20Bomb.rbs) — 151 BPM · origem: Hard Techno · demo Black Tie
 - [Demo - Black Tie - Zero Signal.rbs](Hard%20Techno/Demo%20-%20Black%20Tie%20-%20Zero%20Signal.rbs) — 152 BPM · origem: Hard Techno · demo Black Tie
 - [Demo - Black Tie - Zero Volcano.rbs](Hard%20Techno/Demo%20-%20Black%20Tie%20-%20Zero%20Volcano.rbs) — 157 BPM · origem: Hard Techno · demo Black Tie
+- [digacx-OUTOFSIGHT.rbs](Hard%20Techno/digacx-OUTOFSIGHT.rbs) — 175 BPM · origem: Acid · pontuacao cruzada 20/12/2026
 - [EvilTech.rbs](Hard%20Techno/EvilTech.rbs) — 138 BPM · origem: Hard Techno · alta
 - [Matija-Topoftheworld.rbs](Hard%20Techno/Matija-Topoftheworld.rbs) — 143 BPM · origem: Hard Techno · alta
 - [Matija-UpBeats.rbs](Hard%20Techno/Matija-UpBeats.rbs) — 143 BPM · origem: Hard Techno · alta
@@ -6778,29 +6725,83 @@ songs/
 - [mEHO-UmeK.rbs](Hard%20Techno/mEHO-UmeK.rbs) — 142 BPM · origem: Hard Techno · pasta
 - [TimeFlyFeatLa-THREEOTribalG.rbs](Hard%20Techno/TimeFlyFeatLa-THREEOTribalG.rbs) — 140 BPM · origem: Hard Techno · alta
 
-## Hip-Hop (9)
+## Hip-Hop (63)
+- [100.rbs](Hip-Hop/100.rbs) — 100 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [13AM-7daysand1week.rbs](Hip-Hop/13AM-7daysand1week.rbs) — 100 BPM · origem: Drum & Bass · pontuacao cruzada 20/12/2026
+- [3 April.rbs](Hip-Hop/3%20April.rbs) — 110 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [40_g.rbs](Hip-Hop/40_g.rbs) — 110 BPM · origem: Drum & Bass · pontuacao cruzada 20/12/2026
+- [After_storm.rbs](Hip-Hop/After_storm.rbs) — 98 BPM · origem: Drum & Bass · pontuacao cruzada 20/12/2026
+- [AMB for Lamb.rbs](Hip-Hop/AMB%20for%20Lamb.rbs) — 103 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [BigH-colognecityblues.rbs](Hip-Hop/BigH-colognecityblues.rbs) — 86 BPM · origem: Drum & Bass · pontuacao cruzada 20/12/2026
+- [BigH-PressureDrop.rbs](Hip-Hop/BigH-PressureDrop.rbs) — 114 BPM · origem: Drum & Bass · pontuacao cruzada 20/12/2026
+- [BigH-QUESTIONS.rbs](Hip-Hop/BigH-QUESTIONS.rbs) — 86 BPM · origem: Drum & Bass · pontuacao cruzada 20/12/2026
+- [Blue_Mars.rbs](Hip-Hop/Blue_Mars.rbs) — 114 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [BreakbeatParadox.rbs](Hip-Hop/BreakbeatParadox.rbs) — 113 BPM · origem: Drum & Bass · pontuacao cruzada 20/12/2026
+- [BrutalBeats.rbs](Hip-Hop/BrutalBeats.rbs) — 108 BPM · origem: Drum & Bass · pontuacao cruzada 20/12/2026
+- [BuRbA-AMomentOfFreedom.rbs](Hip-Hop/BuRbA-AMomentOfFreedom.rbs) — 90 BPM · origem: Drum & Bass · pontuacao cruzada 20/12/2026
+- [dafonkyblackzepe-saveathome.rbs](Hip-Hop/dafonkyblackzepe-saveathome.rbs) — 92 BPM · origem: Drum & Bass · pontuacao cruzada 20/12/2026
+- [dEPa-1diciannove9.rbs](Hip-Hop/dEPa-1diciannove9.rbs) — 118 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [DoctorBadVibes.rbs](Hip-Hop/DoctorBadVibes.rbs) — 100 BPM · origem: Drum & Bass · pontuacao cruzada 20/12/2026
 - [el44-Wired.rbs](Hip-Hop/el44-Wired.rbs) — 120 BPM · origem: Hip-Hop · alta
+- [Emdot-MistressDread.rbs](Hip-Hop/Emdot-MistressDread.rbs) — 107 BPM · origem: Drum & Bass · pontuacao cruzada 20/12/2026
+- [Emdot-Spelunktishous.rbs](Hip-Hop/Emdot-Spelunktishous.rbs) — 108 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [extrava-orionsbeat.rbs](Hip-Hop/extrava-orionsbeat.rbs) — 123 BPM · origem: Drum & Bass · pontuacao cruzada 20/12/2026
 - [Freestyle Breakers.rbs](Hip-Hop/Freestyle%20Breakers.rbs) — 127 BPM · origem: Hip-Hop · alta
+- [Fueled.rbs](Hip-Hop/Fueled.rbs) — 110 BPM · origem: Drum & Bass · pontuacao cruzada 20/12/2026
+- [Funkie Fresh.rbs](Hip-Hop/Funkie%20Fresh.rbs) — 116 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 - [Geese_remix.rbs](Hip-Hop/Geese_remix.rbs) — 140 BPM · origem: Hip-Hop · pasta
+- [GeneralDeejays-SilentWater.rbs](Hip-Hop/GeneralDeejays-SilentWater.rbs) — 110 BPM · origem: Drum & Bass · pontuacao cruzada 20/12/2026
+- [GINYU-SpacetafarianK2mix.rbs](Hip-Hop/GINYU-SpacetafarianK2mix.rbs) — 85 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [gonna_make_you_sweat.rbs](Hip-Hop/gonna_make_you_sweat.rbs) — 114 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [haaga79-keepitalive.rbs](Hip-Hop/haaga79-keepitalive.rbs) — 109 BPM · origem: Drum & Bass · pontuacao cruzada 20/12/2026
+- [Homeboy relaX.rbs](Hip-Hop/Homeboy%20relaX.rbs) — 75 BPM · origem: Drum & Bass · pontuacao cruzada 20/12/2026
+- [jungle_fraction_battle.rbs](Hip-Hop/jungle_fraction_battle.rbs) — 85 BPM · origem: Drum & Bass · pontuacao cruzada 20/12/2026
+- [Klang-lines.rbs](Hip-Hop/Klang-lines.rbs) — 97 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [Legal34-Nice.rbs](Hip-Hop/Legal34-Nice.rbs) — 90 BPM · origem: Drum & Bass · pontuacao cruzada 20/12/2026
+- [Lo-fi Sky High.rbs](Hip-Hop/Lo-fi%20Sky%20High.rbs) · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [Manic Delay.rbs](Hip-Hop/Manic%20Delay.rbs) — 110 BPM · origem: Drum & Bass · pontuacao cruzada 20/12/2026
+- [Mattondamusic-Eutripia.rbs](Hip-Hop/Mattondamusic-Eutripia.rbs) — 80 BPM · origem: Drum & Bass · pontuacao cruzada 20/12/2026
+- [Micromat-MyShoulder.rbs](Hip-Hop/Micromat-MyShoulder.rbs) — 122 BPM · origem: Drum & Bass · pontuacao cruzada 20/12/2026
+- [Micromat-SongforLisa.rbs](Hip-Hop/Micromat-SongforLisa.rbs) — 97 BPM · origem: Drum & Bass · pontuacao cruzada 20/12/2026
+- [mikey-orbitalcruise.rbs](Hip-Hop/mikey-orbitalcruise.rbs) — 90 BPM · origem: Drum & Bass · pontuacao cruzada 20/12/2026
+- [MrZteefaz-Wantaname.rbs](Hip-Hop/MrZteefaz-Wantaname.rbs) — 90 BPM · origem: Drum & Bass · pontuacao cruzada 20/12/2026
+- [Nirvana.rbs](Hip-Hop/Nirvana.rbs) — 115 BPM · origem: Drum & Bass · pontuacao cruzada 20/12/2026
+- [our_life.rbs](Hip-Hop/our_life.rbs) — 115 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [Pat-LightBlack.rbs](Hip-Hop/Pat-LightBlack.rbs) — 100 BPM · origem: Drum & Bass · pontuacao cruzada 20/12/2026
+- [Peff-BlockOUT.rbs](Hip-Hop/Peff-BlockOUT.rbs) — 114 BPM · origem: Drum & Bass · pontuacao cruzada 20/12/2026
+- [Po'dunk.rbs](Hip-Hop/Po%27dunk.rbs) — 90 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [random-icsEXP.rbs](Hip-Hop/random-icsEXP.rbs) — 90 BPM · origem: Drum & Bass · pontuacao cruzada 20/12/2026
+- [random-TRILOGYepisodefromth.rbs](Hip-Hop/random-TRILOGYepisodefromth.rbs) — 85 BPM · origem: Drum & Bass · pontuacao cruzada 20/12/2026
+- [random-TRILOGYpresentepisod.rbs](Hip-Hop/random-TRILOGYpresentepisod.rbs) — 85 BPM · origem: Drum & Bass · pontuacao cruzada 20/12/2026
+- [ReBirthday.rbs](Hip-Hop/ReBirthday.rbs) — 116 BPM · origem: Drum & Bass · pontuacao cruzada 20/12/2026
+- [ShockWaveCreations-EcstatiK.rbs](Hip-Hop/ShockWaveCreations-EcstatiK.rbs) — 70 BPM · origem: Drum & Bass · pontuacao cruzada 20/12/2026
+- [SquidSquad-LUNARECLIPSE.rbs](Hip-Hop/SquidSquad-LUNARECLIPSE.rbs) — 63 BPM · origem: Drum & Bass · pontuacao cruzada 20/12/2026
+- [stop_on_the_step.rbs](Hip-Hop/stop_on_the_step.rbs) — 80 BPM · origem: Drum & Bass · pontuacao cruzada 20/12/2026
 - [Stuck.rbs](Hip-Hop/Stuck.rbs) — 100 BPM · origem: Hip-Hop · alta
+- [SunCreations-MelodySun.rbs](Hip-Hop/SunCreations-MelodySun.rbs) — 105 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [Talnda-OutofSunshine.rbs](Hip-Hop/Talnda-OutofSunshine.rbs) — 87 BPM · origem: Drum & Bass · pontuacao cruzada 20/12/2026
 - [ThaCnaT-buonimotiviillumine.rbs](Hip-Hop/ThaCnaT-buonimotiviillumine.rbs) — 100 BPM · origem: Hip-Hop · pasta
 - [ThaCnaT-cczoocc1t.rbs](Hip-Hop/ThaCnaT-cczoocc1t.rbs) — 110 BPM · origem: Hip-Hop · pasta
 - [ThaCnaT-PantiesHipHop2001.rbs](Hip-Hop/ThaCnaT-PantiesHipHop2001.rbs) — 105 BPM · origem: Hip-Hop · alta
+- [ThaCnaT-RedStripePeaceobliq.rbs](Hip-Hop/ThaCnaT-RedStripePeaceobliq.rbs) — 81 BPM · origem: Drum & Bass · pontuacao cruzada 20/12/2026
 - [ThaCnaT-Sentori2001.rbs](Hip-Hop/ThaCnaT-Sentori2001.rbs) — 87 BPM · origem: Hip-Hop · alta
 - [ThaCnaT-SONATA.rbs](Hip-Hop/ThaCnaT-SONATA.rbs) — 100 BPM · origem: Hip-Hop · alta
+- [The_Darkside.rbs](Hip-Hop/The_Darkside.rbs) — 115 BPM · origem: Drum & Bass · pontuacao cruzada 20/12/2026
+- [thom-pleyades.rbs](Hip-Hop/thom-pleyades.rbs) — 118 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
+- [wickedweasel-theleafsdance.rbs](Hip-Hop/wickedweasel-theleafsdance.rbs) — 68 BPM · origem: Hard Techno Schranz · pontuacao cruzada 20/12/2026
 
 ## Downtempo (2)
 - [cjbooster-anotherdowntempo.rbs](Downtempo/cjbooster-anotherdowntempo.rbs) — 96 BPM · origem: Downtempo · alta
 - [ThaCnaT-CQETISnewjerseyremi.rbs](Downtempo/ThaCnaT-CQETISnewjerseyremi.rbs) — 118 BPM · origem: Downtempo · alta
 
 ## Conflitos de keyword (84) — não chutados
-- [digacx-OUTOFSIGHT.rbs](Acid/digacx-OUTOFSIGHT.rbs) — Hard Techno, Techno · origem: Acid
+- [digacx-OUTOFSIGHT.rbs](Hard%20Techno/digacx-OUTOFSIGHT.rbs) — Hard Techno, Techno · origem: Acid
 - [98110602.rbs](Ambient/98110602.rbs) — Ambient, Techno · origem: Ambient
 - [JackPlug-evenSong.rbs](Ambient/JackPlug-evenSong.rbs) — Ambient, Techno · origem: Ambient
 - [DJ Never Seen Before - Do not overlook(forget) me when.rbs](Drum%20%26%20Bass/DJ%20Never%20Seen%20Before%20-%20Do%20not%20overlook%28forget%29%20me%20when.rbs) — Electro, Techno · origem: Drum & Bass
 - [groovechild-wonderingiceflo.rbs](Drum%20%26%20Bass/groovechild-wonderingiceflo.rbs) — House, Techno · origem: Drum & Bass
 - [JackPlug-endless.rbs](Drum%20%26%20Bass/JackPlug-endless.rbs) — Drum & Bass, Trance · origem: Drum & Bass
-- [Mattondamusic-Eutripia.rbs](Drum%20%26%20Bass/Mattondamusic-Eutripia.rbs) — Downtempo, Drum & Bass, House · origem: Drum & Bass
+- [Mattondamusic-Eutripia.rbs](Hip-Hop/Mattondamusic-Eutripia.rbs) — Downtempo, Drum & Bass, House · origem: Drum & Bass
 - [sladeRaVeRy-smalltimegangst.rbs](Drum%20%26%20Bass/sladeRaVeRy-smalltimegangst.rbs) — Drum & Bass, Hardcore · origem: Drum & Bass
 - [TAT-Roadtonowherermx.rbs](Drum%20%26%20Bass/TAT-Roadtonowherermx.rbs) — Drum & Bass, Techno · origem: Drum & Bass
 - [DjSaily-Area51.rbs](Electro/DjSaily-Area51.rbs) — Hip-Hop, (genero misto/tracklist) · origem: Electro
