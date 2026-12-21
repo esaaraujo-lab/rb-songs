@@ -2,6 +2,29 @@
 
 6735 músicas. `Elton Matic` primeiro e intacta; estilo explícito (USRI/nome) vence a pasta; BPM é só apoio; resíduo no fim, sem chute. Links relativos a `songs/`.
 
+Backup dos originais (antes da 2ª reclassificação e da remasterização da biblioteca, 20/12/2026): branch e tag `backup/pre-reclassificacao-remasterizacao-20261220` no commit `fd62381` — todas as RBS recuperáveis byte a byte.
+
+Árvore de pastas (todas as músicas dentro de pasta de estilo, nenhuma solta, nenhuma vazia):
+
+```
+songs/
+├── Elton Matic/ (118) ── BlackTie/ (16) · Terracota/ (1)
+├── Trance/ (2199)
+├── Hard Techno Schranz/ (1706)
+├── Drum & Bass/ (660)
+├── Acid/ (582)
+├── Techno/ (392)
+├── Minimal Techno/ (262)
+├── Hard Techno/ (209, inclui 200 demos Black Tie)
+├── House/ (207)
+├── Electro/ (135)
+├── Goa Psytrance/ (102)
+├── Ambient/ (80)
+├── Hardcore/ (72)
+├── Hip-Hop/ (9) — destino Rap/Hip-Hop da reclassificação
+└── Downtempo/ (2)
+```
+
 
 
 
