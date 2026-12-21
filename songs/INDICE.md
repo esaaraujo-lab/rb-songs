@@ -6,6 +6,8 @@ INFO (20/12/2026): título da Song no USRI = nome do arquivo em todas as RB40 (c
 
 Backup dos originais (antes da 2ª reclassificação e da remasterização da biblioteca, 20/12/2026): branch e tag `backup/pre-reclassificacao-remasterizacao-20261220` no commit `fd62381` — todas as RBS recuperáveis byte a byte.
 
+Remasterização da biblioteca (20/12/2026): 5.509 faixas com preset do estilo classificado gravado nos chunks MBUS (master bus) + MSTR (strips por canal/máquina) + VSTR (strips por voz 808/909), sem tocar patterns/kits/BPM/INFO; stock ReBirth ignora os chunks. Preservadas: Elton Matic (119, masterização própria) e 200 demos Black Tie. Puladas: 908 MIDI/Reason sem notas. Hardcore usa valores do preset vizinho Hardstyle (sem preset próprio no motor) e Hip-Hop os valores da skill de masterização, declarados no aplicador.
+
 Árvore de pastas (todas as músicas dentro de pasta de estilo, nenhuma solta, nenhuma vazia):
 
 ```
