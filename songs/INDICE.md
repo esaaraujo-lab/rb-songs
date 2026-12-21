@@ -1,6 +1,6 @@
 # Índice RBS por estilo — rb-songs
 
-6735 músicas. `Elton Matic` primeiro e intacta; estilo explícito (USRI/nome) vence a pasta; BPM é só apoio; resíduo no fim, sem chute. Links relativos a `songs/`.
+6736 músicas. `Elton Matic` primeiro e intacta; estilo explícito (USRI/nome) vence a pasta; BPM é só apoio; resíduo no fim, sem chute. Links relativos a `songs/`.
 
 Backup dos originais (antes da 2ª reclassificação e da remasterização da biblioteca, 20/12/2026): branch e tag `backup/pre-reclassificacao-remasterizacao-20261220` no commit `fd62381` — todas as RBS recuperáveis byte a byte.
 
@@ -8,7 +8,7 @@ Backup dos originais (antes da 2ª reclassificação e da remasterização da bi
 
 ```
 songs/
-├── Elton Matic/ (118) ── BlackTie/ (16) · Terracota/ (1)
+├── Elton Matic/ (119) ── BlackTie/ (16) · Terracota/ (2)
 ├── Trance/ (2205)
 ├── Hard Techno Schranz/ (1548)
 ├── Drum & Bass/ (669)
@@ -143,6 +143,7 @@ songs/
 - [Piano Bar.rbs](Elton%20Matic/Piano%20Bar.rbs) — 170 BPM
 - [Plateu .rbs](Elton%20Matic/Plateu%20.rbs) — 184 BPM
 - [São Paulo.rbs](Elton%20Matic/S%C3%A3o%20Paulo.rbs) — 144 BPM
+- [Terracota - Circuito Fechado.rbs](Elton%20Matic/Terracota/Terracota%20-%20Circuito%20Fechado.rbs) — 166 BPM · origem: Elton Matic · pasta
 - [Terracota.rbs](Elton%20Matic/Terracota/Terracota.rbs) — 170 BPM · origem: Elton Matic · pasta
 - [Terracotta 4-Binha v2.rbs](Elton%20Matic/Terracotta%204-Binha%20v2.rbs) — 170 BPM
 - [Terracotta 4-Binha.rbs](Elton%20Matic/Terracotta%204-Binha.rbs) — 170 BPM
